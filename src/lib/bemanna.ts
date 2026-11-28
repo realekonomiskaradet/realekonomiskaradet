@@ -1,4 +1,4 @@
-// Mekanisk räkning: vad händer om staten finansierar behoven i fliken Behov?
+// Mekanisk räkning: vad händer om staten genomför behoven i fliken Behov?
 // Används både av fliken Behov (förifyllt med hela behovet) och av räknaren /fakta/bemanna-behoven/.
 export type Mult = { bnp: number; u: number };
 export type Post = { id: string; namn: string; heltidsarPerAr: number; instrument: string; uppskattad?: boolean };

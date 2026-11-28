@@ -13,11 +13,11 @@ const elSist = el.ar[el.ar.length - 1];
 const elNetto = (elSist.export - elSist.import) / 1000;
 const klient = { d, elNetto, elAr: elSist.ar, elOkning: beg.el.ar2040[0] - beg.el.idagTWh };
 ---
-<Bas titel="Bemanna behoven" beskrivning="Vad händer med arbetslösheten och statens budget om staten finansierar de behov som myndigheterna själva har räknat på?">
+<Bas titel="Bemanna behoven" beskrivning="Vad händer om staten genomför de behov som myndigheterna själva har räknat på? Räcker arbetskraften, importen och elen?">
 <div class="sub"><div class="band"><div class="wrap">
 <a class="back" href="/#beh">← Behov</a>
 <h1>Bemanna behoven</h1>
-<p class="lead" style="opacity:1;margin:0">Vad händer om staten betalar för bostäderna, vården, försvaret, VA och underhållet som myndigheterna säger behövs? Hur mycket sjunker arbetslösheten, vad kostar det och räcker arbetskraften, importen och elen?</p>
+<p class="lead" style="opacity:1;margin:0">Vad händer om staten betalar för bostäderna, vården, försvaret, VA och underhållet som myndigheterna säger behövs? Räcker arbetskraften, importen och elen?</p>
 </div></div></div>
 <div class="band"><div class="wrap">
 <div class="calc bemanna" aria-labelledby="b-h">
@@ -80,6 +80,11 @@ const klient = { d, elNetto, elAr: elSist.ar, elOkning: beg.el.ar2040[0] - beg.e
 <p style="max-width:70ch">Arbetskraften är den viktigaste begränsningen, men inte den enda. Staplarna visar hur stor del av marginalen som behoven använder. Strecket är taket. Det som går över taket måste frigöras från annat håll eller byggas ut. Staplarna följer reglagen ovan.</p>
 <div class="tak" id="b-tak" aria-live="polite"></div>
 <p class="note" style="margin:6px 0 28px">Skalan går till 200 procent. Längre staplar klipps.</p>
+<div class="broms" style="max-width:70ch;margin-bottom:28px">
+<p style="margin:0 0 8px"><strong>Om resurserna räcker, varför görs det inte?</strong></p>
+<p style="margin:0 0 8px">Hindret är inte arbetskraften eller materialet. Hindret är reglerna för statens budget. Saldomålet och utgiftstaket sätter en gräns i kronor, och den gränsen gäller oavsett hur många som står utan arbete. Därför frågar budgeten vad något kostar, när frågan borde vara om det finns människor och material att göra det med.</p>
+<p style="margin:0"><a href="/ramverket/">Läs hur kronan och statens budget fungerar</a> eller <a href="/policylab/realekonomiskt-ramverk/">se vårt förslag om resurstak i stället för utgiftstak</a>.</p>
+</div>
 <div class="grid3 beg">
 <div>
 <h3>Import</h3>
