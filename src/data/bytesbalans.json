@@ -1,6 +1,6 @@
 {
   "kalla": "SCB, betalningsbalansen, tabell FM0001BetBalAr. Bytesbalansens saldo (bytesbalans, netto), miljarder kronor, löpande priser.",
-  "hamtad": "2026-11-28",
+  "hamtad": "2026-12-07",
   "ar": [
     [
       1996,
@@ -112,15 +112,15 @@
     ],
     [
       2023,
-      382.2
+      334.6
     ],
     [
       2024,
-      471.9
+      403.5
     ],
     [
       2025,
-      434.6
+      321.5
     ]
   ]
 }
