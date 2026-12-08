@@ -20,17 +20,18 @@ jobs:
         with:
           node-version: 22
       # Varje källa hämtas för sig. Om en källa inte svarar behålls de gamla siffrorna för den.
-      - name: Utforska SCB (tillfälligt)
-        continue-on-error: true
-        run: node scripts/utforska-scb.mjs
       - name: Arbetslöshet (SCB, AKU)
         id: aku
         continue-on-error: true
         run: node scripts/hamta-scb.mjs
-      - name: Företagens kapacitet (KI)
-        id: ki
+      - name: Outnyttjad arbetskraft (SCB, AKU)
+        id: utbud
         continue-on-error: true
-        run: node scripts/hamta-ki.mjs
+        run: node scripts/hamta-scb-utbud.mjs
+      - name: Anställda per sektor (SCB, AKU)
+        id: sektor
+        continue-on-error: true
+        run: node scripts/hamta-scb-sektor.mjs
       - name: El (SCB)
         id: el
         continue-on-error: true
@@ -53,11 +54,11 @@ jobs:
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add src/data
-            git commit -m "Uppdatera data från SCB och KI"
+            git commit -m "Uppdatera data från SCB"
             git push
           fi
       - name: Varna om någon källa misslyckades
-        if: steps.aku.outcome == 'failure' || steps.ki.outcome == 'failure' || steps.el.outcome == 'failure' || steps.handel.outcome == 'failure' || steps.bop.outcome == 'failure'
+        if: steps.aku.outcome == 'failure' || steps.utbud.outcome == 'failure' || steps.sektor.outcome == 'failure' || steps.el.outcome == 'failure' || steps.handel.outcome == 'failure' || steps.bop.outcome == 'failure'
         run: |
-          echo "::error::Minst en källa kunde inte hämtas: AKU=${{ steps.aku.outcome }}, KI=${{ steps.ki.outcome }}, El=${{ steps.el.outcome }}, Handel=${{ steps.handel.outcome }}, Bytesbalans=${{ steps.bop.outcome }}"
+          echo "::error::Minst en källa kunde inte hämtas: AKU=${{ steps.aku.outcome }}, Utbud=${{ steps.utbud.outcome }}, Sektor=${{ steps.sektor.outcome }}, El=${{ steps.el.outcome }}, Handel=${{ steps.handel.outcome }}, Bytesbalans=${{ steps.bop.outcome }}"
           exit 1
