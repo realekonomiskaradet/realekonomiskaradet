@@ -20,6 +20,9 @@ jobs:
         with:
           node-version: 22
       # Varje källa hämtas för sig. Om en källa inte svarar behålls de gamla siffrorna för den.
+      - name: Utforska SCB (tillfälligt)
+        continue-on-error: true
+        run: node scripts/utforska-scb.mjs
       - name: Arbetslöshet (SCB, AKU)
         id: aku
         continue-on-error: true
