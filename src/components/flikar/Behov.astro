@@ -6,7 +6,7 @@ const nf = (n: number) => Math.round(n).toLocaleString('sv-SE');
 const tusen = (n: number) => nf(Math.round(n / 1000) * 1000);
 const milj = (n: number) => (n / 1e6).toLocaleString('sv-SE', { maximumFractionDigits: 1 });
 const pc = (x: number) => x.toLocaleString('sv-SE', { maximumFractionDigits: 1 });
-const andel = Math.round((summaTioAr / gapTioAr) * 100);
+const uDirekt = (tioAr: number) => Math.round((aku.arbetsloshet - (tioAr / AR / aku.arbetskraft) * 100) * 10) / 10;
 const d0 = indata();
 const full = bemanna(d0, andelarFull(d0), 'passiv');
 const ordning = ['bost', 'vard', 'fors', 'va', 'jvg', 'vag'];
@@ -22,7 +22,7 @@ const upp = (p: any) => p.typ === 'engang' ? 'en gång' : p.personer ? `${nf(p.p
 <div class="unit">heltidsår går förlorade varje år om arbetslösheten ligger kvar på {pc(aku.arbetsloshet)} procent</div>
 <p>Det är {tusen(gap)} personer utöver friktionsnivån på {pc(fr)} procent. Ett heltidsår är en person som arbetar heltid i ett år. På tio år blir det {milj(gapTioAr)} miljoner heltidsår.</p>
 <p>Samtidigt får vi höra att vi inte har råd. För få bostäder byggs, underhållet skjuts upp, VA-näten förnyas för långsamt och försvarets upprustning sägs kräva lån. Här ställer vi de behov som myndigheterna själva har räknat på mot den arbetstid som inte används.</p>
-<p>Behoven de kommande tio åren kräver i snitt omkring {tusen(summaTioAr / AR)} heltidsår per år. Det är {andel} procent av den arbetstid som går förlorad. Klimatet och pensionerna kommer till. Där finns bara uppskattningar från organisationer och utredningar. Med dem blir behovet omkring {tusen(summaInklUpp / AR)} heltidsår per år, eller {Math.round((summaInklUpp / gapTioAr) * 100)} procent av den förlorade arbetstiden.</p>
+<p>Behoven de kommande tio åren kräver i snitt omkring {tusen(summaTioAr / AR)} heltidsår per år. Om alla som behövs anställdes från arbetslöshetskön skulle arbetslösheten sjunka från {pc(aku.arbetsloshet)} till ungefär {pc(uDirekt(summaTioAr))} procent. Klimatet och pensionerna kommer till. Där finns bara uppskattningar från organisationer och utredningar. Med dem behövs omkring {tusen(summaInklUpp / AR)} heltidsår per år, och arbetslösheten skulle sjunka till ungefär {pc(uDirekt(summaInklUpp))} procent. Friktionsnivån är {pc(fr)} procent.</p>
 <p>Resurserna finns, om vi tillåter oss att använda dem. Alla kan inte göra allt, och det tar tid att utbilda en sjuksköterska eller en banarbetare. Därför behövs en plan för utbildning och omställning.</p>
 <p class="lyft">Om allt detta genomfördes skulle arbetslösheten sjunka till ungefär {pc(Math.round(full.nyU * 10) / 10)} procent, enligt Konjunkturinstitutets beräkningar. Arbetskraften skulle räcka. <a href="/fakta/bemanna-behoven/">Räkna själv på om arbetskraften, importen och elen räcker</a>.</p>
 <p class="broms">Arbetskraften finns. Det som stoppar är att utgifterna måste rymmas i en budget som styrs av saldomålet och utgiftstaket. <a href="/ramverket/">Läs ramverket</a> eller <a href="/fakta/underskott/">räkna på vad mer utgifter skulle ge</a>.</p>
