@@ -1,7 +1,7 @@
 // Tillfälligt: listar tabeller och variabler i SCB:s AKU.
 const bas = 'https://api.scb.se/OV0104/v1/doris/sv/ssd/AM/AM0401/';
 const vanta = (ms) => new Promise((r) => setTimeout(r, ms));
-for (const mapp of ['', 'AM0401A/', 'AM0401B/', 'AM0401C/', 'AM0401D/', 'AM0401E/', 'AM0401N/', 'AM0401U/']) {
+for (const mapp of ['AM0401O/', 'AM0401I/', 'AM0401M/']) {
   await vanta(700);
   const r = await fetch(bas + mapp); if (!r.ok) { console.log(mapp, r.status); continue; }
   const lista = await r.json();
