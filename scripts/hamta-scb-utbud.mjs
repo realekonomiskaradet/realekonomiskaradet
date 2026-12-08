@@ -9,6 +9,7 @@ const UT = new URL('../src/data/utbud.json', import.meta.url);
 const rader = await hamta(URL_UTBUD, {
   Arbetskraftsutbud: ['1', '3', '5', 'totalt'], Kon: ['1+2'], Alder: ['tot15-74'], ContentsCode: ['AM0401UL'], Tid: { top: 36 },
 });
+console.log(rader.slice(0, 6), rader.length);
 const namn = { 1: 'arbetslosa', 3: 'undersysselsatta', 5: 'latenta', totalt: 'totalt' };
 const serie = {};
 for (const r of rader) if (r.varde != null) (serie[namn[r.Arbetskraftsutbud]] ??= []).push([r.Tid, r.varde]);
