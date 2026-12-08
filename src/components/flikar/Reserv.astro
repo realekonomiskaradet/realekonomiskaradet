@@ -1,0 +1,44 @@
+---
+// Fler som vill arbeta än de arbetslösa, och var jobben uppstod senast arbetslösheten sjönk.
+// Data: src/data/utbud.json och src/data/sektor.json (SCB, AKU, hämtas automatiskt).
+import utbud from '../../data/utbud.json';
+import sektor from '../../data/sektor.json';
+const nf = (n: number) => Math.round(n).toLocaleString('sv-SE');
+const tusen = (n: number) => nf(Math.round(n / 1000) * 1000);
+const MAN = ['januari','februari','mars','april','maj','juni','juli','augusti','september','oktober','november','december'];
+const manad = (p: string) => `${MAN[Number(p.slice(5)) - 1]} ${p.slice(0, 4)}`;
+const [fran, till] = utbud.period.split('–');
+const grupper = [
+  ['Arbetslösa', utbud.arbetslosa, 'Utan arbete, söker och kan börja inom två veckor.'],
+  ['Undersysselsatta', utbud.undersysselsatta, 'Har arbete men vill och kan arbeta fler timmar.'],
+  ['Latent arbetssökande', utbud.latenta, 'Vill och kan arbeta men söker inte, eller söker men kan inte börja direkt.'],
+] as const;
+// Senaste längre perioden då arbetslösheten sjönk: 2010–2019.
+const AR0 = '2010', AR1 = '2019';
+const a = (sektor.ar as any)[AR0], b = (sektor.ar as any)[AR1];
+const okning = { privat: (b['206'] - a['206']) * 1000, kommunal: (b['2'] - a['2']) * 1000, statlig: (b['1'] - a['1']) * 1000 };
+const totOk = okning.privat + okning.kommunal + okning.statlig;
+const andelPrivat = Math.round((okning.privat / totOk) * 100);
+const sist = Object.keys(sektor.ar).sort().at(-1)!;
+const privatAndelNu = Math.round(((sektor.ar as any)[sist]['206'] / (sektor.ar as any)[sist]['6']) * 100);
+const max = utbud.totalt;
+---
+<div class="calc reserv" style="display:block;margin-top:20px">
+<h2 style="font-size:20px;margin-bottom:6px">Fler vill arbeta än de som räknas som arbetslösa</h2>
+<p style="max-width:70ch">Arbetslösheten räknar bara den som saknar arbete och söker aktivt. Många fler vill arbeta, eller arbeta mer. Tillsammans är de omkring {tusen(utbud.totalt)} personer.</p>
+<div class="staplar" style="max-width:760px">
+{grupper.map(([n, v, t]) => <div class="stapel"><span>{n}</span><div class="track"><div class="fill" style={`width:${(v / max) * 100}%`}></div></div><span class="v">{tusen(v)}</span></div>)}
+<div class="stapel sum"><span><strong>Totalt</strong></span><div class="track"><div class="fill" style="width:100%"></div></div><span class="v"><strong>{tusen(utbud.totalt)}</strong></span></div>
+</div>
+<ul style="font-size:14px;padding-left:18px;max-width:70ch">
+{grupper.map(([n, , t]) => <li><strong>{n}.</strong> {t}</li>)}
+</ul>
+<p class="note">De undersysselsatta har redan ett arbete och vill oftast inte arbeta heltid till. Siffrorna är personer, inte heltidsår. Genomsnitt för {manad(fran)} till {manad(till)}. Källa: {utbud.kalla}</p>
+
+<h3 style="font-size:17px;margin:26px 0 6px">Var uppstår jobben när arbetslösheten sjunker?</h3>
+<p style="max-width:70ch">Mellan {AR0} och {AR1} sjönk arbetslösheten. Antalet anställda ökade med omkring {tusen(totOk)}. Av dem anställdes {tusen(okning.privat)}, eller {andelPrivat} procent, i privat sektor. Kommunerna och regionerna anställde {tusen(okning.kommunal)} fler och staten {tusen(okning.statlig)} fler. I dag arbetar {privatAndelNu} procent av alla anställda i privat sektor. När efterfrågan ökar anställer alltså främst företagen.</p>
+<div class="staplar" style="max-width:760px">
+{[['Privat sektor', okning.privat], ['Kommuner och regioner', okning.kommunal], ['Staten', okning.statlig]].map(([n, v]) => <div class="stapel"><span>{n}</span><div class="track"><div class="fill" style={`width:${((v as number) / totOk) * 100}%`}></div></div><span class="v">+{tusen(v as number)}</span></div>)}
+</div>
+<p class="note">Anställda 15–74 år, årsgenomsnitt {AR0} och {AR1}. Källa: {sektor.kalla}</p>
+</div>
