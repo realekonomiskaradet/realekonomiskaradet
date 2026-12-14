@@ -1,6 +1,6 @@
 {
   "kalla": "SCB, tabellerna EN0105A/ElProdAr (tillförsel efter produktionsslag) och EN0108A/ElimpexpM (överföring till och från andra länder). GWh.",
-  "hamtad": "2026-11-27",
+  "hamtad": "2026-12-14",
   "ar": [
     {
       "ar": 2019,
@@ -35,7 +35,7 @@
     {
       "ar": 2024,
       "produktion": 169265,
-      "export": 39087,
+      "export": 39076,
       "import": 5704
     },
     {
