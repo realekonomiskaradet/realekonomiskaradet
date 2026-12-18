@@ -1,11 +1,11 @@
 ---
 import Bas from '../layouts/Bas.astro';
 import GlappRaknare from '../components/GlappRaknare.astro';
-import Kapacitet from '../components/flikar/Kapacitet.astro';
+import Reserv from '../components/flikar/Reserv.astro';
 import El from '../components/flikar/El.astro';
 import Export from '../components/flikar/Export.astro';
 import Behov from '../components/flikar/Behov.astro';
-const flikar = [['ak', 'Arbetskraft'], ['beh', 'Behov'], ['kap', 'Företagens kapacitet'], ['el', 'El'], ['exp', 'Export']];
+const flikar = [['ak', 'Arbetskraft'], ['beh', 'Behov'], ['el', 'El'], ['exp', 'Export']];
 ---
 <Bas>
 <div class="hero band"><div class="wrap">
@@ -14,9 +14,8 @@ const flikar = [['ak', 'Arbetskraft'], ['beh', 'Behov'], ['kap', 'Företagens ka
 <div class="flikar" role="tablist" aria-label="Resurser">
 {flikar.map(([id, namn], i) => <button type="button" role="tab" id={`t-${id}`} aria-controls={`p-${id}`} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1} data-flik={id}>{namn}</button>)}
 </div>
-<div role="tabpanel" id="p-ak" aria-labelledby="t-ak"><GlappRaknare /></div>
+<div role="tabpanel" id="p-ak" aria-labelledby="t-ak"><GlappRaknare /><Reserv /></div>
 <Behov />
-<Kapacitet />
 <El />
 <Export />
 </div></div>
