@@ -220,3 +220,4 @@ details.note p{margin:4px 0}
 .prose img{display:block;max-width:100%;height:auto;margin:1.4em 0;border-radius:6px}
 .startsiffra{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:start}.startsiffra p{max-width:60ch;margin:0 0 12px}
 @media (max-width:700px){.startsiffra{grid-template-columns:1fr}}
+.starthuvud{padding-block:clamp(20px,3vw,36px)}.starthuvud h1{margin:0}
