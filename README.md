@@ -76,7 +76,8 @@ Texten skrivs här, med ### för mellanrubriker.
 ```
 
 - `typ` är en av `inlagg`, `artikel`, `extern`, `rapport` och `bok`. Typen visas som etikett och används i filtret.
-- För ett inlägg från sociala medier, skriv `svarPa:` med en mening om vad inlägget svarar på, och `kalla:` med länken till originalet. Ingressen kan då tas bort.
+- För ett inlägg från sociala medier, skriv `sammanhang:` med en hel mening om vad inlägget svarar på eller kommenterar, `original:` med länken till det inlägget och `kalla:` med länken till ditt eget inlägg. Ingressen kan då tas bort.
+- En bild läggs i `public/bilder/publicerat/` och anges med `bild: /bilder/publicerat/filnamn.png`, `bildAlt:` (beskrivning för skärmläsare) och vid behov `bildtext:`. För ett inlägg passar en skärmbild av det inlägg som kommenteras.
 - För en text i ett annat medium, använd `typ: extern` och lägg till `publicerad: Dagens Nyheter` och `externLank: https://...`. Då länkar listan dit.
 - `ramverk` anger vilka punkter i Ramverket texten bygger på. Raden kan tas bort.
 - `utvald: true` lyfter texten till raden Utvalt överst, högst tre texter.

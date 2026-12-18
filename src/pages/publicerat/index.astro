@@ -46,7 +46,7 @@ const lank = (t: any) => t.externLank ?? t.url;
     <div>
       <span class="tag">{typ(t.typ).namn}</span>
       <h3 style="margin-top:6px"><a href={lank(t)}>{t.titel}</a></h3>
-      <p>{t.ingress ?? (t.svarPa && `Svar på ${t.svarPa}`)}</p>
+      <p>{t.ingress ?? t.sammanhang}</p>
     </div>
     <div class="meta">{t.publicerad ? `${t.publicerad}, ` : ''}{datum(t.datum)}</div>
   </article>

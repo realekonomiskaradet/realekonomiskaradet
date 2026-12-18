@@ -5,16 +5,24 @@ import { typ, datum } from '../lib/texttyper';
 const { frontmatter: f } = Astro.props;
 const t = typ(f.typ);
 ---
-<Bas titel={f.titel} beskrivning={f.ingress ?? f.svarPa}>
+<Bas titel={f.titel} beskrivning={f.ingress ?? f.sammanhang}>
 <div class="sub"><div class="band"><div class="wrap">
 <a class="back" href="/publicerat/">← Publicerat</a>
 <h1>{f.titel}</h1>
 {f.ingress && <p class="lead" style="opacity:1;margin:0">{f.ingress}</p>}
-<p style="margin:12px 0 0;font-size:14px;opacity:.85">{t.namn} · {f.forfattare ?? 'Erik Arnell'} · {datum(f.datum)}{f.publicerad && ` · Publicerad i ${f.publicerad}`}</p>
+<p style="margin:12px 0 0;font-size:14px;opacity:.85">{t.namn} · {f.forfattare ?? 'Erik Arnell'} · {datum(f.datum)}{f.publicerad && ` · Publicerad i ${f.publicerad}`}{f.kalla && <> · <a href={f.kalla} rel="noopener" style="color:inherit">Originalet</a></>}</p>
 </div></div></div>
 <div class="band"><div class="wrap prose">
-{f.svarPa && (
-  <p class="sammanhang">Svar på {f.svarPa}{f.kalla && <> <a href={f.kalla} rel="noopener">Se inlägget på X</a>.</>}</p>
+{(f.sammanhang || f.bild) && (
+  <div class="sammanhang">
+    {f.sammanhang && <p>{f.sammanhang}{f.original && <> <a href={f.original} rel="noopener">Se inlägget på X</a>.</>}</p>}
+    {f.bild && (
+      <figure>
+        {f.original ? <a href={f.original} rel="noopener"><img src={f.bild} alt={f.bildAlt ?? ''} loading="lazy"></a> : <img src={f.bild} alt={f.bildAlt ?? ''} loading="lazy">}
+        {f.bildtext && <figcaption>{f.bildtext}</figcaption>}
+      </figure>
+    )}
+  </div>
 )}
 <slot />
 {f.ramverk && <p class="note" style="margin-top:32px">Bygger på <a href="/ramverket/">ramverket</a>, punkt {f.ramverk.join(', ')}.</p>}
