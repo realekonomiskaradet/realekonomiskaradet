@@ -5,7 +5,7 @@ interface Props {
   titel?: string;
   beskrivning?: string;
 }
-const { titel, beskrivning = 'Vi mäter Sveriges förmåga, inte bara vår bokföring.' } = Astro.props;
+const { titel, beskrivning = 'Från siffror till verklighet. Oberoende granskning av vad Sverige kan uträtta.' } = Astro.props;
 const fullTitel = titel ? `${titel} – Realekonomiska rådet` : 'Realekonomiska rådet';
 const sokvag = Astro.url.pathname;
 const meny = [
