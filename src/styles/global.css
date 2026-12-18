@@ -230,3 +230,11 @@ a.knapp,.prose a.knapp{color:#fff}
 .belopp button.valfritt{grid-column:span 2;font-weight:600}
 .belopp button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
 .bidrag .knapp{width:100%;justify-content:center;margin-top:12px;font-size:18px}.bidrag .knapp[aria-disabled]{opacity:.5;cursor:not-allowed}
+.framlyft,.prose a.framlyft{color:var(--ink);font-family:"Public Sans",system-ui,sans-serif;font-size:16px}
+.framlyft{display:grid;grid-template-columns:minmax(0,220px) 1fr;gap:20px;align-items:center;max-width:76ch;margin:24px 0 8px;padding:16px;border:1px solid var(--line,#ddd);border-left:4px solid var(--acc);border-radius:4px;text-decoration:none;color:inherit}
+.framlyft img{width:100%;height:auto;display:block;border-radius:2px}
+.framlyft strong{display:block;font-size:20px;margin-bottom:4px;color:var(--main)}
+.framlyft:hover strong{text-decoration:underline}
+@media (max-width:600px){.framlyft{grid-template-columns:1fr}}
+.uppdrag{columns:2;column-gap:32px;padding-left:20px}
+@media (max-width:600px){.uppdrag{columns:1}}

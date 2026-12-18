@@ -4,21 +4,43 @@ import Bas from '../layouts/Bas.astro';
 import s from '../data/stotta.json';
 type Val = { belopp: string; url: string };
 const lista = (o: Record<string, string>): Val[] => Object.entries(o).map(([belopp, url]) => ({ belopp, url }));
-const engang = lista(s.engang);
-const manad = lista(s.manad);
+const alla = [...lista(s.engang), ...lista(s.manad)];
+const oppen = alla.some((v) => v.url);
+// När minst en länk finns visas bara belopp med länk.
+const synlig = (v: Val) => !oppen || v.url;
+const engang = lista(s.engang).filter(synlig);
+const manad = lista(s.manad).filter(synlig);
 const finns = engang.length + manad.length > 0;
-const oppen = [...engang, ...manad].some((v) => v.url);
 const kr = (b: string) => (b === 'valfritt' ? 'Valfritt belopp' : `${Number(b).toLocaleString('sv-SE')} kr`);
 ---
-<Bas titel="Stötta RER" beskrivning="Stötta Realekonomiska rådets arbete med analyser, statistik och granskning.">
+<Bas titel="Anlita och stötta RER" beskrivning="Anlita Realekonomiska rådet för analyser, föredrag och rapporter, eller stötta arbetet med ett bidrag.">
 <div class="sub"><div class="band"><div class="wrap">
-<h1>Stötta RER</h1>
-<p class="lead" style="opacity:1;margin:0">Allt på sajten är gratis och fritt att citera. Ditt bidrag gör det möjligt att fortsätta granska den ekonomiska politiken, hålla statistiken uppdaterad och skriva nya analyser.</p>
+<h1>Anlita och stötta RER</h1>
+<p class="lead" style="opacity:1;margin:0">Du kan anlita RER för ett uppdrag eller stötta arbetet med ett bidrag. Båda gör det möjligt att fortsätta granska den ekonomiska politiken, hålla statistiken uppdaterad och skriva nya analyser.</p>
 </div></div></div>
 <div class="band"><div class="wrap prose" style="font-family:inherit;font-size:17px">
+<h2 id="anlita" style="margin-top:0">Anlita RER</h2>
+<p>RER tar uppdrag från föreningar, fackförbund, politiska partier, tankesmedjor, företag, myndigheter och redaktioner. Vi ger ett annat perspektiv på makroekonomi, statsfinanser och det monetära systemet. Utgångspunkten är hur betalningarna mellan staten, Riksbanken och bankerna faktiskt går till.</p>
+<p>Exempel på uppdrag:</p>
+<ul class="uppdrag">
+<li>Analyser och underlag</li>
+<li>Föredrag, seminarier och samtal</li>
+<li>Kapitel och avsnitt i rapporter</li>
+<li>Granskning av förslag och kalkyler</li>
+<li>Utbildning för förtroendevalda och anställda</li>
+<li>Kommentarer och intervjuer</li>
+</ul>
+{s.epost ? (
+  <p><a class="knapp" href={`mailto:${s.epost}`}>Skicka en förfrågan</a></p>
+) : (
+  <p class="lyft">Kontaktuppgifter för uppdrag kommer inom kort.</p>
+)}
+<p>Beskriv kort vad du behöver, för vem och när. Alla uppdragsgivare redovisas med namn på sajten, och slutsatserna är alltid RER:s egna.</p>
+<h2 id="stotta">Stötta RER</h2>
+<p>Allt på sajten är gratis och fritt att citera. Ett bidrag gör det möjligt att fortsätta arbetet utan uppdragsgivare.</p>
 {finns ? (
   <div class="bidrag" id="bidrag">
-    <h2 style="margin-top:0">Välj belopp</h2>
+    <h3 style="margin-top:0">Välj belopp</h3>
     {engang.length > 0 && manad.length > 0 && (
       <div class="seg" role="group" aria-label="Hur ofta" style="margin-bottom:16px">
         <button type="button" data-typ="engang" aria-pressed="true">En gång</button>
@@ -41,9 +63,9 @@ const kr = (b: string) => (b === 'valfritt' ? 'Valfritt belopp' : `${Number(b).t
   <p class="lyft">Möjligheten att ge bidrag öppnar inom kort.</p>
 )}
 <h2>Vart pengarna går</h2>
-<p>Bidragen går till arbetet med analyser, statistik och sajten. RER drivs av Erik Arnell som enskild firma.</p>
+<p>Uppdrag och bidrag går till arbetet med analyser, statistik och sajten. RER drivs av Erik Arnell som enskild firma.</p>
 <h2>Oberoende</h2>
-<p>RER tar inte emot pengar från politiska partier. Ingen givare får ge mer än ett fastställt tak per år. Bidrag från organisationer redovisas med namn, och antalet givare och den totala summan redovisas varje år. Läs mer på sidan <a href="/om/">Om RER</a>.</p>
+<p>RER tar inte emot bidrag från politiska partier. Partier kan anlita RER för uppdrag på samma villkor som andra. Ingen givare får ge mer än ett fastställt tak per år. Uppdragsgivare och organisationer som ger bidrag redovisas med namn, och antalet givare och den totala summan redovisas varje år. Läs mer på sidan <a href="/om/">Om RER</a>.</p>
 </div></div>
 <script>
 const ruta = document.getElementById('bidrag');

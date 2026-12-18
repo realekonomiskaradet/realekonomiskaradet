@@ -1,5 +1,6 @@
 {
-  "_hjalp": "Klistra in Stripes betallänkar. Tomma fält visas inte. 'valfritt' ska vara en länk där kunden väljer belopp själv (bara engång).",
+  "_hjalp": "Klistra in Stripes betallänkar. Belopp utan länk visas inte när minst en länk finns. 'valfritt' ska vara en länk där kunden väljer belopp själv (bara engång). 'epost' är adressen för förfrågningar om uppdrag.",
+  "epost": "",
   "engang": {
     "100": "",
     "200": "",
