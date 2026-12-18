@@ -222,6 +222,11 @@ details.note p{margin:4px 0}
 @media (max-width:700px){.startsiffra{grid-template-columns:1fr}}
 .starthuvud{padding-block:clamp(20px,3vw,36px)}.starthuvud h1{margin:0}
 nav a.stotta{background:var(--acc);color:#fff;margin-left:6px}nav a.stotta:hover{filter:brightness(1.08)}
-.stotta-val{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:32px;margin-bottom:24px}
 a.knapp,.prose a.knapp{color:#fff}
 .knapp{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;border-radius:6px;background:var(--acc);color:#fff;font-weight:700;text-decoration:none}
+.bidrag{max-width:520px;background:var(--soft);border-radius:8px;padding:clamp(18px,3vw,28px);margin-bottom:32px}
+.belopp{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.belopp[hidden]{display:none}
+.belopp button{font:inherit;font-weight:700;font-size:17px;min-height:56px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);cursor:pointer}
+.belopp button.valfritt{grid-column:span 2;font-weight:600}
+.belopp button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+.bidrag .knapp{width:100%;justify-content:center;margin-top:12px;font-size:18px}.bidrag .knapp[aria-disabled]{opacity:.5;cursor:not-allowed}
