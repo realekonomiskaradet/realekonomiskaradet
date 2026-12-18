@@ -14,5 +14,5 @@ Underlaget är Riksbankens, Riksgäldens och Ekonomistyrningsverkets egna beskri
 
 ### Ladda ner
 
-- [Sverige – en självfinansierande stat](https://www.mmtforsverige.se/_files/ugd/906e59_f4aea097f5ea4674bd702ea6c23150ca.pdf) (svenska, PDF, oktober 2024)
-- [Sweden – a self-financing state](https://www.mmtforsverige.se/_files/ugd/e4a88e_14563503e2214d6aaf923ecd225d1061.pdf) (engelska, PDF, januari 2025)
+- [Sverige – en självfinansierande stat](/rapporter/sverige-en-sjalvfinansierande-stat.pdf) (svenska, PDF, oktober 2024)
+- [Sweden – a self-financing state](/rapporter/sweden-a-self-financing-state.pdf) (engelska, PDF, januari 2025)
