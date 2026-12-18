@@ -4,6 +4,8 @@ import Bas from './Bas.astro';
 import { typ, datum } from '../lib/texttyper';
 const { frontmatter: f } = Astro.props;
 const t = typ(f.typ);
+// Bild och sammanhangsrad länkar till det egna inlägget om det finns, annars till det kommenterade.
+const xLank = f.kalla ?? f.original;
 ---
 <Bas titel={f.titel} beskrivning={f.ingress ?? f.sammanhang}>
 <div class="sub"><div class="band"><div class="wrap">
@@ -15,10 +17,10 @@ const t = typ(f.typ);
 <div class="band"><div class="wrap prose">
 {(f.sammanhang || f.bild) && (
   <div class="sammanhang">
-    {f.sammanhang && <p>{f.sammanhang}{f.original && <> <a href={f.original} rel="noopener">Se inlägget på X</a>.</>}</p>}
+    {f.sammanhang && <p>{f.sammanhang}{xLank && <> <a href={xLank} rel="noopener">Se inlägget på X</a>.</>}</p>}
     {f.bild && (
       <figure>
-        {f.original ? <a href={f.original} rel="noopener"><img src={f.bild} alt={f.bildAlt ?? ''} loading="lazy"></a> : <img src={f.bild} alt={f.bildAlt ?? ''} loading="lazy">}
+        {xLank ? <a href={xLank} rel="noopener"><img src={f.bild} alt={f.bildAlt ?? ''} loading="lazy"></a> : <img src={f.bild} alt={f.bildAlt ?? ''} loading="lazy">}
         {f.bildtext && <figcaption>{f.bildtext}</figcaption>}
       </figure>
     )}

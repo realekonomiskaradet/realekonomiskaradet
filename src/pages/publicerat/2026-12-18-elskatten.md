@@ -4,6 +4,7 @@ typ: inlagg
 titel: Vad innebär det att en skattesänkning ”kostar pengar”?
 sammanhang: Kommentar till ett inlägg om energiministerns uttalande i SVT om att det kostar staten pengar att sänka elskatten.
 original: https://x.com/martintunstrom/status/2133633843311542363
+kalla: https://x.com/ArnellOErik/status/2133831463447490784
 bild: /bilder/publicerat/2026-12-18-elskatten.png
 bildAlt: "Skärmbild av Martin Tunströms inlägg på X den 17 december 2026: Bra att energiminister @CarlOskar påpekar att det kostar pengar för staten att sänka en skatt. Bilden visar ett inslag i SVT Aktuellt med rubriken Kommer regeringen sänka elskatten?"
 bildtext: Inlägget som kommenteras. Skärmbild från X.
