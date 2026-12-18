@@ -214,3 +214,5 @@ details.note p{margin:4px 0}
 .takrad .t{grid-column:2/4;font-size:13.5px;color:var(--mute)}
 @media(max-width:640px){.takrad{grid-template-columns:6.5em minmax(0,1fr) 4em}}
 .bemanna .inp{align-content:start}
+.sammanhang{font-family:"Public Sans",system-ui,sans-serif;font-size:15.5px;color:var(--mute);border-left:4px solid var(--line);padding:6px 0 6px 14px;margin:0 0 1.4em}
+.lista article[hidden]{display:none}

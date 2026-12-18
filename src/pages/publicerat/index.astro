@@ -1,0 +1,69 @@
+---
+import Bas from '../../layouts/Bas.astro';
+import { TYPER, typ, datum } from '../../lib/texttyper';
+// Varje text är en Markdown-fil i den här mappen. Se README för mall.
+const filer = import.meta.glob('./*.md', { eager: true }) as Record<string, any>;
+const texter = Object.entries(filer)
+  .map(([fil, m]) => ({ url: m.url ?? `/publicerat/${fil.slice(2, -3)}/`, ...m.frontmatter }))
+  .filter((t) => !t.utkast)
+  .sort((a, b) => String(b.datum).localeCompare(String(a.datum)));
+const utvalda = texter.filter((t) => t.utvald).slice(0, 3);
+const finns = Object.keys(TYPER).filter((k) => texter.some((t) => (t.typ ?? 'artikel') === k));
+const lank = (t: any) => t.externLank ?? t.url;
+---
+<Bas titel="Publicerat" beskrivning="Inlägg, artiklar, rapporter och böcker från Realekonomiska rådet.">
+<div class="sub"><div class="band"><div class="wrap">
+<h1>Publicerat</h1>
+<p class="lead" style="opacity:1;margin:0">Inlägg i den offentliga debatten, artiklar, rapporter och böcker. Alla texter utgår från <a href="/ramverket/" style="color:inherit">ramverket</a>.</p>
+</div></div></div>
+
+{utvalda.length > 0 && (
+<div class="band"><div class="wrap">
+<h2 style="margin-top:0">Utvalt</h2>
+<div class="grid3">
+{utvalda.map((t) => (
+  <a href={lank(t)}>
+    <span class="tag">{typ(t.typ).namn}</span>
+    <h3>{t.titel}</h3>
+    <p>{t.ingress}</p>
+  </a>
+))}
+</div>
+</div></div>
+)}
+
+<div class="band"><div class="wrap">
+{texter.length === 0 && <p>De första texterna publiceras här under början av 2027.</p>}
+{finns.length > 1 && (
+<div class="seg" id="filter" role="group" aria-label="Visa typ av text" style="margin-bottom:20px">
+  <button type="button" data-typ="" aria-pressed="true">Alla</button>
+  {finns.map((k) => <button type="button" data-typ={k} aria-pressed="false">{TYPER[k].plural}</button>)}
+</div>
+)}
+<div class="lista">
+{texter.map((t) => (
+  <article data-typ={t.typ ?? 'artikel'}>
+    <div>
+      <span class="tag">{typ(t.typ).namn}</span>
+      <h3 style="margin-top:6px"><a href={lank(t)}>{t.titel}</a></h3>
+      <p>{t.ingress ?? (t.svarPa && `Svar på ${t.svarPa}`)}</p>
+    </div>
+    <div class="meta">{t.publicerad ? `${t.publicerad}, ` : ''}{datum(t.datum)}</div>
+  </article>
+))}
+</div>
+</div></div>
+</Bas>
+
+<script>
+const f = document.getElementById('filter');
+f?.addEventListener('click', (e) => {
+  const b = (e.target as HTMLElement).closest('button');
+  if (!b) return;
+  const valt = b.dataset.typ;
+  f.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+  document.querySelectorAll<HTMLElement>('.lista article').forEach((a) => {
+    a.hidden = !!valt && a.dataset.typ !== valt;
+  });
+});
+</script>
