@@ -1,0 +1,222 @@
+---
+layout: ../../layouts/Text.astro
+typ: artikel
+titel: "Kraftverksmetaforen: En intuitiv förklaringsmodell för den monetära ekonomins mekanik"
+ingress: En förklaringsmodell som visar hur statens utgifter, skatterna, bankernas utlåning och exporten påverkar efterfrågan och produktionen.
+datum: 2026-03-25
+utvald: true
+---
+
+*”De stora satsningarna är möjliga för att vi har sparat i ladorna under de goda åren.”*
+
+*”Skatteverket säkerställer finansieringen av den offentliga sektorn.”*
+
+*"Riksgälden lånar pengar för svenska statens räkning"*
+
+*"Den som är satt i skuld är icke fri."*
+
+*”Pengarna är slut.”*
+
+Sådana uttalanden från nationalekonomer, politiker och myndigheter avslöjar att de agerar utifrån föreställningen att statens finanser fungerar som ett hushålls. De läser i en manual som förklarar vår ekonomi som ett cirkulärt system där hushållen, företagen, kommunerna, regionerna och staten skickar pengar mellan sig i ”[det samhällsekonomiska kretsloppet](https://www.ekonomifakta.se/fragor-och-svar/ekonomi/hur-fungerar-det-samhallsekonomiska-kretsloppet_1214245.html)”. Pengarna är enligt den beskrivningen bara ett smörjmedel för varu- och tjänste-utbytet. Produktion skapar sin egen efterfrågan och mängden pengar antas växa som en reaktion på produktionstillväxt.
+
+I denna ekonomi konkurrerar staten med oss andra om en viss mängd sparade pengar som växer i takt med ökad produktion. Statens finansiella kapacitet är i slutändan begränsad av de finansiella marknadernas och spararnas förtroende, så att den kan få låna ur denna pott pengar till rimlig ränta.
+
+Under dessa förutsättningar är det ansvarsfullt att balansera statens budget och hålla statsskulden låg eftersom det blidkar marknaden och säkerställer ”långsiktigt hållbara offentliga finanser”. Det finanspolitiska ramverket syftar till att säkerställa att så sker.
+
+Men manualen misstar sig om vår valutas, ”pengarnas”, natur och ursprung. Den bortser från vad en valuta är och hur den uppstår. Manualen ignorerar att staten är ensam utgivare av sin egen valuta.
+
+[Verkligheten](/publicerat/sverige-en-sjalvfinansierande-stat/) är att våra pengar inte bara cirkulerar och ”växer”. Pengar växer inte alls, utan skapas och raderas.
+
+Vi lever inte i en bytesekonomi där pengar bara är ett praktiskt smörjmedel för utbytet av varor och tjänster. Vi lever i en monetär ekonomi. Här sker all handel med pengar, och efterfrågan kräver därför pengar för att kunna realiseras. Det är inte produktion som leder till efterfrågan, utan efterfrågan som leder till produktion.
+
+De pengar som är vårt allmänna betalningsmedel skapas av valutautgivaren – staten – i samma stund som den genomför sina betalningar. De skapas också genom bankernas kreditgivning när lån beviljas och betalas ut. Det är först när producenter ser en trovärdig möjlighet att avsätta sin produktion mot dessa pengar – alltså när de tror sig se efter-frågan – som investeringen sker och produktionen startar.
+
+En stat som ger ut sin egen valuta finansierar inte sina utgifter genom att skaffa sig tillgång till privat sektors redan existerande pengar, genom beskattning eller lån. Det är statens – valutautgivarens – betalningar som skapar de kronor som sedan används av den privata sektorn för att betala skatter och spara i statspapper (statsobligationer och andra värdepapper).
+
+Det är därmed staten som finansierar skatteinbetalningarna och köpen av statspapper och inte tvärtom. Statspapper är inte finansieringsinstrument som staten behöver för att skaffa sig pengar utan sparinstrument som staten erbjuder hushåll och företag – sparkonton för de kronor som staten genom sina betalningar tillför ekonomin.
+
+Syftet med denna artikel är att illustrera den moderna ekonomins faktiska mekanik – att föreslå en bättre manual till ekonomin. Artikeln är också ett försök att introducera en intuitiv metafor för detta som är förankrad i vardagens logik – en metafor som är tänkt att ersätta den ytterst bristfälliga hushållsmetaforen samt abstraktionen ”det samhällsekonomiska kretsloppet”. I artikeln introduceras kraftverksmetaforen.
+
+Men innan vi kommer till metaforen måste vi studera vår valutas natur och hur den skapas och raderas.
+
+### Nominella finansiella tillgångar skapas och raderas
+
+1. **Staten skapar vår valuta, som kan förstås som skattebetalningskuponger.** Logiken är enkel: Staten inför en skattefordran på oss, en fordran som endast kan regleras med statens egen valuta. Staten, och endast staten, skapar dessa kuponger och tillför dem till ekonomin varje gång den genomför en betalning.
+
+   Det är statens införande av denna skattefordran som skapar efterfrågan på valutan och etablerar just kronan som den räkneenhet som används i vår ekonomi.
+
+   Staten måste förse oss med sin valuta – skattebetalningskupongerna – för att vi ska kunna betala våra skatter. De kronor som inte betalas tillbaka till staten existerar på någons konto eller i någons ficka och blir kvar i ekonomin som vårt sparande. Detta betyder, omvänt, att de kronor som betalats tillbaka till staten inte längre existerar: skattebetalningar raderar kronor.
+
+   Eftersom de kronor som finns kvar i ekonomin innehas av privat sektor utan att privat sektor har något krav på sig att betala tillbaka dem till staten, utgör de privat sektors, dvs. vår, finansiella nettoförmögenhet – de **nominella finansiella nettotillgångarna i kronor.** Kronor som vi äger utan att ha någon motsvarande skuld. Det är denna förmögenhet som i praktiken är "statsskulden" ur statens synvinkel. Statens utgifter är alltså förutsättningen för att vi hushåll och företag, som kollektiv, ska kunna betala skatt och spara svenska kronor.
+
+   Även kommuners och regioners underskott skapar finansiella nettotillgångar för den privata sektorn (hushåll och företag). Att den institutionella ordningen leder till att de tar upp banklån i privata banker ändrar inte på den saken. I artikeln gör vi därför ingen skillnad mellan å ena sidan staten och å andra sidan offentlig sektor som helhet (staten, regionerna och kommunerna).
+
+   ***Betalningar från staten skapar finansiella tillgångar, och skatter (inkl. avgifter, tullar, böter, etc.) raderar dem.***
+
+2. **Bankerna skapar pengar.** Även om statens underskott är den enda källan till vår valuta och den privata sektorns nominella finansiella nettotillgångar i kronor, är staten inte den enda källan till nominella finansiella tillgångar (nettotillgångar är inte detsamma som tillgångar). Genom att lämna krediter skapar nämligen bankerna fordringar på statens valuta i form av ”privata bankpengar”.
+
+   Tvärtemot vad många tror, och vad nuvarande manual visar, så lånar inte bankerna ut folks sparpengar. Ett banklån leder i stället till att nytt sparande skapas. Ett banklån innebär att banken köper ett skuldebrev av låntagaren och betalar genom att öka saldot på låntagarens konto. Nya pengar skapas. Saldot kan ses som ett löfte från banken att utföra betalningar med statens valuta för kundens räkning.
+
+   Saldot är en tillgång för innehavaren, låntagaren, men till skillnad från de medel staten tillför balanseras bankpengar alltid av en lika stor privat skuld. Den enes banklån är den andres sparande.
+
+   I likhet med de pengar som staten skapar kan även de privata bankpengarna raderas. Eftersom de skapas när krediter lämnas så raderas de när krediter betalas tillbaka. En amortering minskar å ena sidan låntagarens skuld, men minskar samtidigt långivarens fordran. Nettoförmögenheten hos privat sektor som helhet påverkas därför inte när ett banklån amorteras, precis som den inte påverkas när ett banklån beviljas och betalas ut.
+
+   ***Banklån skapar finansiella tillgångar, och amorteringar raderar dem.***
+
+3. **Nettoexport, dvs. export minus import, ökar också våra nominella finansiella nettotillgångar**, men i utländsk valuta. De pengar, i utländsk valuta, vi får genom att sälja varor och tjänster i utlandet har skapats av att de staterna har gått med underskott, eller att deras banker lämnat krediter.
+
+   Import minskar i sin tur våra finansiella tillgångar eftersom det innebär att vi för över dem i utländsk ägo i utbyte mot varor och tjänster.
+
+   ***Exporten ökar våra finansiella tillgångar, och importen minskar dem.***
+
+### Metaforen – ekonomin som ett kraftverk
+
+Vi kan visualisera den monetära ekonomins mekanik som ett vattenkraftverk. Vattnet i reservoaren representerar våra samlade nominella finansiella tillgångar: valuta och fordringar på valuta.
+
+Reservoaren fylls på från tre kranar. Kranarna har redan beskrivits ovan: de är det statliga/offentliga spenderandet, de privata krediterna och exporten.
+
+Reservoaren töms i sin tur genom tre avloppsventiler, också beskrivna ovan: skatterna, amorteringarna och importen.
+
+Vattnet i reservoaren flödar genom ett rör till en turbin. Hjulets hastighet representerar landets produktion. Mängden vatten som når hjulet representerar efterfrågan och bestäms av hur mycket vatten som släpps från reservoaren genom ”sparventilen” och ytterst av rörets diameter.
+
+När vattnet har drivit turbinen blir det någons inkomst och rinner tillbaka till reservoaren genom returröret. Samma liter kan därför driva turbinen många gånger, så länge den inte hålls kvar bakom sparventilen eller rinner ut genom avloppen.
+
+![Teckning av ett vattenkraftverk. Tre kranar märkta offentligt spenderande, export och privata krediter fyller en reservoar med finansiella tillgångar. Tre avlopp märkta skatt, import och amorteringar tömmer den. En sparventil styr flödet genom ett rör till en turbin märkt produktion. Det tomma utrymmet i röret är märkt efterfrågegap och arbetslöshet, och ett returrör leder vattnet tillbaka.](/bilder/publicerat/kraftverksmetaforen.jpg)
+
+### Sparventilen
+
+I en monetär ekonomi uppstår alltid friktioner som gör att inkomster inte spenderas omedelbart. Det finns också alltid en aktiv önskan om finansiellt sparande – en vilja att inte använda alla tillgängliga pengar här och nu. Hushållen behöver en buffert för oväntade utgifter, fabriken sparar till en ny maskin och butiken behöver en växelkassa.
+
+När en aktör i ekonomin bestämmer sig för att öka sitt sparande, det vill säga hålla kvar mer av sitt vatten i reservoaren, syns det i metaforen på så sätt att sparventilen skruvas åt. Vattenflödet i röret (efterfrågan) minskar och det gör även hastigheten på turbinhjulet (produktionen): Försäljningen minskar, produktionen avtar och arbetslösheten stiger. Det är detta som är sparandets paradox: den enes sparande resulterar i den andres förlorade inkomst. Och när den andres inkomst minskar, minskar också dennes möjlighet att spara.
+
+Försöket att spara mer leder därför till lägre produktion, inte till mer totalt sparande. Det enda som kan öka det samlade sparandet är mer vatten i reservoaren, alltså mer finansiella tillgångar. Och eftersom vatten från kranen privata krediter alltid motsvaras av någons skuld, kan våra finansiella nettotillgångar bara öka genom nettoexport eller offentliga underskott.
+
+Ventilen är inte det enda som avgör flödet. Det beror också på hur mycket vatten som trycker på bakom den. Ökar mängden vatten i reservoaren så ökar trycket, och flödet mot turbinen kan hållas uppe även när ventilen dras åt. Det efterfrågetapp som viljan att spara leder till kan alltså kompenseras genom att de finansiella tillgångarna ökar.
+
+Behovet av nytt vatten är dessutom ständigt. Sparventilen är i själva verket miljontals små ventiler, en för varje ägare av vatten. Den aggregerade ventilen är deras genomsnitt, viktat efter hur mycket vatten var och en äger. Hushåll med små marginaler har sina ventiler nästan helt öppna. De förmögna spenderar en liten del av sin inkomst och har sina nästan stängda. Genom vinster, avkastning och höga inkomster samlas vattnet varv för varv hos dem vars ventiler är nästan stängda. Den aggregerade ventilen dras då åt, utan att någon enskild har ändrat sitt beteende. Ska turbinen hålla farten måste reservoaren därför fyllas på hela tiden.
+
+### Röret – den reala kapaciteten
+
+Rörets diameter representerar ekonomins produktionskapacitet: den fysiska gränsen för vad vi kan uträtta med den arbetskraft, den teknik och de naturtillgångar vi förfogar över. Röret vidgas i takt med att arbetskraften växer eller när investeringar i kompetens och ny teknik höjer vår produktivitet.
+
+Det tomrum i röret som inte fylls av vatten utgör efterfrågegapet, det vill säga den del av den för stunden tillgängliga kapaciteten som inte utnyttjas. Då står arbetsföra människor utan arbete, maskiner används inte fullt ut och samhällets behov tillgodoses inte trots att resurserna för att göra det finns tillgängliga. Om vattennivån når rörets tak utnyttjas all för tillfället tillgänglig kapacitet. Om vi pressar in mer vatten än vad röret rymmer uppstår övertryck – en enkel bild av efterfrågedriven inflation.
+
+Diametern på röret kan också krympa: Om ett efterfrågegap, dvs. ett rör som inte fylls av vatten, tillåts bestå under för lång tid börjar de outnyttjade resurserna att vittra: fabriker monteras ner, kunskap går förlorad och människor som stängs ute från arbetsmarknaden förlorar sin yrkesvana. Och med ett smalare rör nås kapacitetstaket snabbare. Ökad efterfrågan, mer vatten i röret, leder snabbare till att trycket i röret ökar – till inflation.
+
+### Kvantitetsekvationens villfarelser och myten om pengars neutralitet
+
+Även om moderna centralbanker idag styr via räntan, vilar den allmänna och politiska förståelsen av inflation fortfarande tungt på ett klassiskt fundament: kvantitetsekvationen, MV = PY (Penningmängd x Omloppshastighet = Prisnivå x Real produktion). I den ekonomiska debatten läses detta närmast som en mekanisk naturlag: ökar du mängden pengar (M), så ökar priserna (P).
+
+För att förstå hur man kan dra en sådan slutsats måste vi granska den underliggande premissen: idén om pengars neutralitet. Även om moderna ekonomer medger att ekonomin kortsiktigt kan hacka, bygger deras grundmodeller på att vi i grunden lever i en avancerad bytesekonomi. Pengar betraktas som en passiv slöja, ett smörjmedel för att underlätta bytet av varor. De utgår från att ekonomin har en "naturlig" jämvikt och av sig självt strävar mot en given potentiell produktionsnivå.
+
+I deras teoretiska ramverk tenderar därför variablerna att låsas fast. Den reala produktionen (Y) antas på sikt begränsas av denna naturliga jämvikt, och omloppshastigheten (V) antas vara relativt stabil. Med Y och V betraktade som trögrörliga eller givna av reala faktorer, blir den matematiska slutsatsen oundviklig: varje nytt tillskott av pengar (M) betraktas som en onaturlig störning av bytesbalansen som i slutändan bara späder ut värdet på de existerande pengarna.
+
+I kraftverksmetaforen ser vi varför denna kausalitet är helt bakvänd. Vi lever i en monetär ekonomi där pengar inte är ett passivt smörjmedel, utan själva drivkraften. När vi mappar ekvationens variabler mot vårt kraftverk faller pusslet på plats.
+
+M motsvarar vattenvolymen i reservoaren. Som vi redan etablerat utgörs detta av alla samlade nominella finansiella tillgångar (både staters nettotillskott och bankernas kreditpengar). I sin jakt på en mekanisk koppling mellan penningmängd och inflation testar ekonomer ständigt nya, snäva definitioner av M, som M1 eller M2. De försöker mäta exakt det vatten som råkar befinna sig närmast inloppet till röret. Men de misslyckas alltid. Anledningen är inte bara att de mäter fel M, utan att den mekaniska kopplingen de letar efter överhuvudtaget inte existerar. Eftersom V och Y är rörliga kommer ingen definition av M någonsin att mekaniskt kunna förklara P.
+
+V bestäms av vår sparventil. Ventilen motsvarar sparbenägenheten: ju mer vi vill spara, desto hårdare är den åtdragen. Som vi såg ovan kan en åtdragen ventil kompenseras av mer vatten och högre tryck. Mindre V kräver mer M för samma flöde. Sparbenägenheten är ingen konstant naturlag. Hur öppen ventilen är beror på osäkerhet om framtiden, behovet av buffertar, men framför allt på vem som har vattnet. Om nytt vatten hamnar hos aktörer med låg konsumtionsbenägenhet (exempelvis förmögna sparare eller bolagsägare), dras den aggregerade sparventilen åt.
+
+MV motsvarar alltså volymflödet i röret – den nominella efterfrågan.
+
+Y motsvarar turbinens rotation, vilket är den faktiska reala produktionen. Rörets diameter utgör som sagt den potentiella maxkapaciteten.
+
+Kausaliteten går i motsatt riktning mot vad dogmen hävdar: Det är mängden vatten (M) och sparventilens läge (V) som tillsammans skapar det volymflöde (MV) som driver turbinen (Y).
+
+Så länge det finns ett efterfrågegap – ett rör med plats för mer vatten – leder en ökning av M (givet att V inte kompenserar) till att flödet MV ökar, vilket får turbinen Y att snurra snabbare. Vi får högre produktion och lägre arbetslöshet utan att vattnet slår i taket. Kvantitetsekvationen är en bokföringsmässig sanning, men den mekaniska tolkningen av dess orsakssamband är en illusion.
+
+### Monopolistens prissättning och vattnets densitet (P)
+
+Men vad händer då när röret faktiskt är fullt? Eller när priserna stiger trots att vi har arbetslöshet? Här måste vi titta på den sista variabeln i ekvationen: Prisnivån (P).
+
+Fysikens lagar säger att volymflöde (MV) är lika med massflöde (Y) delat på densitet. I vår metafor är prisnivån (P) inverterad densitet. För att förstå hur denna densitet sätts måste vi återvända till en fundamental insikt från inledningen: utgivningen av valuta är ett offentligt monopol. Marknaden kan bara sätta relativa priser (hur många äpplen en bil är värd), men den absoluta prisnivån i kronor dikteras av vad staten, i egenskap av monopolistisk valutautgivare, och dess agenter är villiga att betala när de köper resurser från den privata sektorn (terms of exchange).
+
+När vattenflödet överstiger den reala kapaciteten kan turbinen fysiskt inte snurra snabbare. För att hantera det massiva trycket gör turbinoperatörerna (producenterna) det enda de kan: De höjer priserna. I metaforen liknas detta vid att densiteten på vattnet minskas. Den ökade mängden vatten som nyss höll på att spränga turbinen driver den inte längre lika hårt.
+
+Det krävs dock inte att efterfrågan överstiger produktionskapaciteten för att priserna ska stiga. Även utbudsstörningar kan resultera i ökade priser. Utbudsstörningar kan illustreras som att rörets och turbinens kapacitet i en specifik sektor smalnar och att producenterna ökar priserna för att kompensera det ökade trycket. Dessutom finns många företag och sektorer med prissättarmakt som helt enkelt kan välja att höja sina priser. Det innebär att priser kan stiga även när röret bara är halvfullt. Ett klassiskt exempel är priset på olja. Priset på en sådan viktig produkt påverkar priser brett och fortplantar sig i ekonomin. Det är inte heller ett pris som staten och dess agenter utan vidare kan vägra att acceptera.
+
+Stagflation får därmed en enkel förklaring: om staten eller dess agenter accepterar att betala ett allt högre pris vid till exempel en utbudschock på energi, så minskar densiteten på vattnet även utan att röret är fullt och kapacitetsutnyttjandet går för fullt. Prisökningar vid massarbetslöshet behöver därmed inte förklaras bort med att marknaden plötsligt drabbats av "oankrade inflationsförväntningar", vilket ofta är ortodoxins teoretiska nödlösning.
+
+Eftersom utgivningen av valuta är ett statligt monopol, är det i slutändan staten som avgör om denna nya densitet blir permanent. Om staten accepterar de nya villkoren och fortsätter betala de högre priserna, har monopolisten officiellt devalverat sin valuta.
+
+En vanlig invändning är att det ju oftast är hushåll och företag, inte staten, som accepterar högre priser i sin vardag. Men detta ignorerar hur systemet är designat. Kommersiella banker är licensierade agenter för valutamonopolet. När bankerna beviljar lån gör de det på statens mandat. Om staten och dess agenter förser hushållen med den likviditet som krävs för att de ska kunna acceptera högre priser, så agerar hushållen de facto som agenter för statens prissättning. Det är stater och banker som förser hushåll och företag med de medel de behöver för att kunna betala de högre priserna.
+
+Detta förklarar också varför en engångsökning av vattenvolymen (M) sällan leder till ihållande inflation. Låt oss säga att staten injicerar nytt vatten när röret redan är fullt. Producenterna höjer priserna för att hantera trycket. Kan detta starta en evig lön-pris-spiral där priserna bara fortsätter stiga?
+
+Nej, i praktiken inte utan att mer vatten tillförs (utom kortsiktigt genom att sparandet minskar). När priserna stiger urholkas köpkraften. Om löntagarna kräver högre löner och företagen höjer priserna igen, krävs det en ständigt växande volym vatten (MV) för att smörja detta dyrare utbyte. Om staten stramar åt sin kran och bankerna slutar ge ut nya lån (inget nytt M), kommer den nominella köpkraften helt enkelt inte att räcka till att upprätthålla en spiral. Dessutom tenderar det extra vattnet från den initiala prishöjningen att absorberas som vinst hos bolagsägarna. Eftersom dessa aktörer har en låg konsumtionsbenägenhet, dras den aggregerade sparventilen åt och V sjunker, vilket ytterligare dämpar flödet.
+
+Systemet finner därmed en ny balans: vi får en engångshöjning av prisnivån (lägre densitet), men ingen inflationsspiral. Äkta, ihållande inflation uppstår om staten, eller dess agenter, kontinuerligt sprutar in mer vatten och kontinuerligt accepterar att betala allt högre priser (mer vatten för samma reala resurs).
+
+### Viljan att spara är inte jämnt fördelad
+
+Sparbenägenheten, eller dess motsats, konsumtionsbenägenheten – alltså hur sannolikt det är att en viss vattenmolekyl faktiskt letar sig ner i röret och driver turbinen – beror på vem som råder över vattnet och därmed, i praktiken, också från vilken kran det kommer. Till exempel: När staten betalar ut löner och bidrag så hamnar en stor del av det nya vattnet hos mottagare som är benägna att konsumera en stor del av sin inkomst, dvs. låta det mesta av sitt vatten flöda genom röret mot turbinhjulet och bidra till den samlade efterfrågan i ekonomin. Mer vatten ur kranen statliga utgifter leder i hög grad till mer vatten i röret.
+
+Det är annorlunda om det flödar mer vatten ur kranen privata krediter. Bankernas utlåning sker oftast i form av bolån. De pengar som betalas ut till den som tar upp bolån används till att betala säljaren av en bostad. Den som säljer sin bostad är alltsomoftast inte benägen att konsumera en stor del av denna inkomst.
+
+Det krävs därför mer vatten från kranen privata krediter än från kranen statliga utgifter för att generera samma efterfrågan. Det blir också tydligt att en ökning av mängden vatten i reservoaren inte automatiskt innebär ett ökat flöde genom röret. Och det förklarar varför en massiv ökning av privat sektors skulder inte nödvändigtvis skapar tillräckligt med efterfrågan (vattenflöde) för att hålla uppe produktionen (farten på turbinhjulet) och nere arbetslösheten (fylla röret).
+
+Man kan i stället tänka sig att de pengar som kommer från kranen privata krediter, som inte resulterar i köp av varor och tjänster och därför inte flödar ner i röret, används för att köpa fastigheter och värdepapper. Detta riskerar driva fram tillgångsinflation, ökad ojämlikhet och andra problem när de som äger dessa tillgångar blir rikare och andra blir undanträngda från bostadsmarknaden av stigande priser.
+
+Vatten ur kranen export tar vägen direkt genom turbinen eftersom vattnet uppstår genom försäljning. Men export innebär inte ”gratis” arbetstillfällen eftersom den innebär att vi skickar våra reala resurser och frukten av vårt arbete utomlands i stället för att njuta av dem själva. Export leder till ökad efterfrågan och högre resursutnyttjande men till produktion av sådant som vi själva inte kommer i åtnjutande av.
+
+### Räntevapnets paradox: strypning och stimulans
+
+När inflation uppstår och densiteten på vattnet minskar, oavsett om det beror på ett fullt rör eller utbudschocker, griper centralbanken till sitt enda verktyg: styrräntan. Men vad händer egentligen i kraftverket när räntan höjs?
+
+Den ortodoxa teorin hävdar att en högre ränta får hushåll att rationellt skjuta upp konsumtion. Verkligheten är en helt annan. Räntevapnet utlöser en rad komplexa och ofta motriktade mekanismer i vårt system.
+
+Kassaflödeschocken (Privata kranen och avloppet). För högt skuldsatta hushåll och företag fungerar räntehöjningen som en brutal strypning. Vatten sugs direkt från låntagare (som har en hög konsumtionsbenägenhet) och överförs via banksystemet till sparare (som har en låg konsumtionsbenägenhet). Den aggregerade sparventilen dras åt hårt. Samtidigt skruvas kranen för nya privata krediter åt, och fler väljer att öppna amorteringsavloppet. Efterfrågan krossas på marginalen.
+
+Statlig stimulans till sparare (Statliga kranen). Samtidigt tvingar en höjd ränta staten att öppna sin egen kran ytterligare. Enorma volymer nytt vatten pumpas ut i form av räntebetalningar på statsskulden: i praktiken en statlig basinkomst till dem som redan har pengar, i direkt proportion till hur mycket de har. I Sverige där räntebetalningar är en del av budgeten så kompenseras ränteutgifterna med nerdragningar på annat eller höjda skatter. Ytterligare en kraftfull omfördelning.
+
+Huruvida räntevapnet i slutändan minskar eller ökar det totala flödet i röret beror på landets specifika skuldsättning och bindningstider. I länder med enorm statsskuld och långa bundna bolån (som USA) kan räntehöjningar bli direkt expansiva – statens kran överröstar strypningen av den privata. I Sverige, med hög privat skuldsättning med rörlig ränta och ett stramt finanspolitiskt ramverk, blir effekten kontraktiv.
+
+Men oavsett om nettoeffekten bromsar turbinen eller inte, är räntevapnet alltid behäftat med två ofrånkomliga sanningar.
+
+För det första är det ett fördelningspolitiskt haveri. Det är en institutionaliserad, regressiv omfördelning som flyttar köpkraft från löntagare och välfärd till dem som redan äger finansiella tillgångar.
+
+För det andra är en positiv ränta i grunden alltid inflationär. Genom att betala en riskfri ränta på sin egen valuta (own rate) deklarerar staten administrativt att valutan ska vara mindre värd över tid. Vattnets densitet sänks, och marknaden tvingas mekaniskt prisa in detta i alla framtida leveranser. Centralbanken försöker alltså bekämpa inflation genom att garantera en kontinuerlig nedskrivning av valutans köpkraft – vilket i sig är själva definitionen av inflation. Den försöker bekämpa lägre densitet på vattnet genom att minska densiteten ytterligare.
+
+### Produktivitetsparadoxen: ett större rör räcker inte
+
+Ökad produktivitet är något gott. Den betyder att vi kan producera mer med samma arbetsinsats, eller lika mycket med mindre. I kraftverket syns det som att röret vidgas. Men ett större rör skapar inget vatten. Ökar inte flödet i samma takt blir tomrummet i röret större. Samma produktion klaras med färre arbetstimmar, efterfrågegapet växer och arbetslösheten stiger. Det är produktivitetsparadoxen: det som borde göra oss rikare kan i stället lämna fler utan arbete.
+
+En vanlig uppfattning är att effektiviseringar sänker priserna och därmed ökar efterfrågan i hela ekonomin. Men då måste vi skilja mellan relativa priser och prisnivån. Faller bara priset på det som har effektiviserats ändras inte vattnets densitet. Köparna får pengar över till annat, och den som har blivit av med jobbet kan, i en ideal värld, på sikt hitta ett nytt. Men det är en omfördelning av befintlig efterfrågan, inte ny efterfrågan. Först när hela prisnivån sjunker får vattnet högre densitet, så att varje liter driver turbinen snabbare. Det kallas deflation, och det vill knappast någon se.
+
+Effektiviseringen kan dessutom minska flödet. En del av efterfrågan rinner ut genom importavloppet när tekniken köps utomlands. Vinsterna samlas hos ägare som redan har sina ventiler nästan stängda. En osäkrare arbetsmarknad får fler att dra åt sina ventiler. Röret vidgas alltså samtidigt som flödet minskar, och gapet växer från två håll.
+
+Ska ökad produktivitet bli något gott måste reservoaren fyllas på i takt med att röret vidgas och ventilen stängs. Räcker inte privata krediter och nettoexport återstår statens kran. Här möter produktivitetsparadoxen det finanspolitiska ramverkets paradox: ett ramverk som siktar på budgetbalans hindrar staten från att justera sina kranar när produktiviteten stiger.
+
+### Det finanspolitiska ramverkets paradox
+
+Dagens politik bortser från statens roll som valutautgivare och utgår i stället från föreställningen att privat sparande är källan till både statens och andras inkomster. Med den logiken framstår budgetbalans och uppmuntran till sparande som det enda ansvarsfulla alternativet.
+
+Om staten tros behöva låna ur en begränsad privat pool av sparade pengar, om investeringar tros förutsätta tidigare sparande och om privat förmögenhetsuppbyggnad tros avlasta staten i framtiden, framstår ökat sparande i den privata sektorn som en självklar dygd.
+
+Problemet är att detta är bakvänt. Staten lånar inte ur en pool av redan existerande pengar, utan statens betalningar tillför pengar som sedan kan sparas. Investeringar kräver inte tidigare sparande, utan skapar nytt sparande genom banklån och statligt spenderande. Och privat förmögenhetsuppbyggnad avlastar inte staten, tvärtom. Ju mer politiken driver fram privat sparande, desto mer sjunker efterfrågan och den framtida produktionsförmågan.
+
+Här gör kraftverksmetaforen problemet med den nuvarande manualen och det svenska finanspolitiska ramverket tydligt. Metaforen synliggör det finanspolitiska ramverkets egen paradox: Genom skatter och övrig politik driver staten fram en önskan att spara kronor som staten sedan, genom sitt eget överskotts- eller balansmål, vägrar att tillgodose. Statens politik skruvar åt sparventilen och stryper därmed vattenflödet (efterfrågan) och genom ramverket tillåter sig inte staten att justera sina kranar för att kompensera.
+
+När staten inte, genom att justera sina kranar (spenderande och skatter), säkerställer att röret fylls och att turbinhjulet snurrar för fullt tvingas ekonomin förlita sig på de andra kranarna, ökad privat skuldsättning och nettoexport, för att hålla efterfrågan uppe. Om vår vilja att låna pengar av bankerna, och utlandets efterfrågan på våra varor och tjänster inte räcker till, faller efterfrågan under vad ekonomin har kapacitet att producera. I kraftverks-metaforen ser vi att vattenflödet genom röret inte är tillräckligt för att fylla det, och att turbinhjulet inte snurrar så fort som det skulle kunna göra.
+
+Politikerna kallar en balanserad budget (när skatteventilen släpper ut lika mycket vatten som spenderkranen fyller på) för ”ansvarstagande”. I själva verket leder en balanserad budget till att de privata skulderna skenar, att vi tvingas skicka frukterna av vårt arbete utomlands och att vi accepterar en permanent massarbetslöshet (ett halvtomt rör). Och ju mer politiken driver fram privat sparande samtidigt som staten genom sina budgetmål stryper sitt eget tillförande av kronor, desto mer stryps flödet till turbinen – desto högre blir arbetslösheten.
+
+Resultatet av dagens politik är att människor går utan jobb och att vi underutnyttjar vår gemensamma potential – inte för att det saknas arbete att utföra eller resurser för att göra det, utan för att de som styr över kraftverket inte förstår hur det fungerar – de använder fel manual.
+
+Och ett halvtomt rör, produktion under vår kapacitet, är inte bara ett slöseri för stunden; det leder till en bestående försvagning av vår nationella förmåga. När manualen instruerar oss att uppmuntra sparande samtidigt som vi ska balansera budgeten, instruerar den oss att låta röret vittra, att låta landets muskler förtvina. Och musklerna tar lång tid att bygga upp igen. Ett smalare rör innebär att vi i framtiden kommer att ha svårare att möta stora utmaningar, såsom klimatomställningen eller ett försämrat säkerhetsläge.
+
+Detta utan att ha vunnit något, då statliga underskott idag aldrig kan minska statens framtida betalningsförmåga – staten kan alltid köpa allt som är till salu i den egna valutan. Staten skapar sin valuta när den betalar – källan bakom statens kran är oändlig.
+
+### Verklighetsbaserad politik
+
+Det är dags att vi som väljare kräver ett ramverk för den ekonomiska politiken som har sitt fokus på den reala ekonomin. Med ett sådant ramverk skulle vi låta de folkvalda organen definiera statens uppdrag och åtagande och sedan skulle staten, i kraft av sin roll som valutautgivare, genom att justera spenderkranen, köpa den arbetskraft och de produkter som krävs för att utföra uppdraget.
+
+Skatteventilen skulle därefter justeras för att balansera den reala ekonomin och säkerställa tillräcklig efterfrågan för att de resurser och den arbetskraft som inte behövs för våra offentliga behov i stället kan användas av den privata sektorn. I praktiken innebär det att skatteventilen justeras för att kompensera för den privata sektorns (egentligen icke-statens) kollektiva sparande.
+
+Detta skulle innebära att den ekonomiska politiken utformas i syfte att nå sann full sysselsättning – ett fullt rör som är så stort rör som möjligt – inte ett godtyckligt finansiellt mål. I stället för att hämmas av en påhittad brist på kronor låter vi den faktiska tillgången på folk och material (rörets diameter) sätta gränsen.
+
+Arbetslösheten, inte budgetunderskottet, ses i vårt nya ramverk som det största misslyckandet. Full sysselsättning med bibehållen prisstabilitet blir huvudmålet. Vi måste ersätta rädslan för röda siffror med en sund fobi för outnyttjade resurser och förfallna samhällsfunktioner.
+
+Det är dags att vi som väljare kräver att de som söker mandat för att sköta vår ekonomi förstår den.
+
+Politiker! Plocka fram rätt manual!
