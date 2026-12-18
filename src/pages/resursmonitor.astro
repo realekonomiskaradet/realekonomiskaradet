@@ -8,10 +8,10 @@ import Export from '../components/flikar/Export.astro';
 import Behov from '../components/flikar/Behov.astro';
 const flikar = [['ak', 'Arbetskraft'], ['beh', 'Behov'], ['el', 'El'], ['exp', 'Export']];
 ---
-<Bas titel="Resursmonitor" beskrivning="Från siffror till verklighet. Vad har Sverige för förmåga, och hur mycket av den används?">
+<Bas titel="Resursmonitor" beskrivning="Vad har Sverige för förmåga, och hur mycket av den används?">
 <div class="hero band"><div class="wrap">
 <h1>Resursmonitor</h1>
-<p class="lead"><strong>Från siffror till verklighet.</strong> Vad har Sverige för förmåga, och hur mycket av den används? Monitorn redovisar arbetskraft, behov, energi och export. Statens budgetsaldo kommer sist.</p>
+<p class="lead">Vad har Sverige för förmåga, och hur mycket av den används? Monitorn redovisar arbetskraft, behov, energi och export. Statens budgetsaldo kommer sist.</p>
 <div class="flikar" role="tablist" aria-label="Resurser">
 {flikar.map(([id, namn], i) => <button type="button" role="tab" id={`t-${id}`} aria-controls={`p-${id}`} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1} data-flik={id}>{namn}</button>)}
 </div>
