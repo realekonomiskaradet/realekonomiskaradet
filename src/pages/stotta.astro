@@ -1,0 +1,71 @@
+---
+import Bas from '../layouts/Bas.astro';
+// Fyll i Stripes betallänkar i src/data/stotta.json. Belopp utan länk visas inte.
+import s from '../data/stotta.json';
+type Val = { belopp: string; url: string };
+const lista = (o: Record<string, string>): Val[] => Object.entries(o).map(([belopp, url]) => ({ belopp, url }));
+const engang = lista(s.engang);
+const manad = lista(s.manad);
+const finns = engang.length + manad.length > 0;
+const oppen = [...engang, ...manad].some((v) => v.url);
+const kr = (b: string) => (b === 'valfritt' ? 'Valfritt belopp' : `${Number(b).toLocaleString('sv-SE')} kr`);
+---
+<Bas titel="Stötta RER" beskrivning="Stötta Realekonomiska rådets arbete med analyser, statistik och granskning.">
+<div class="sub"><div class="band"><div class="wrap">
+<h1>Stötta RER</h1>
+<p class="lead" style="opacity:1;margin:0">Allt på sajten är gratis och fritt att citera. Ditt bidrag gör det möjligt att fortsätta granska den ekonomiska politiken, hålla statistiken uppdaterad och skriva nya analyser.</p>
+</div></div></div>
+<div class="band"><div class="wrap prose" style="font-family:inherit;font-size:17px">
+{finns ? (
+  <div class="bidrag" id="bidrag">
+    <h2 style="margin-top:0">Välj belopp</h2>
+    {engang.length > 0 && manad.length > 0 && (
+      <div class="seg" role="group" aria-label="Hur ofta" style="margin-bottom:16px">
+        <button type="button" data-typ="engang" aria-pressed="true">En gång</button>
+        <button type="button" data-typ="manad" aria-pressed="false">Varje månad</button>
+      </div>
+    )}
+    <div class="belopp" data-grupp="engang" hidden={engang.length === 0}>
+      {engang.map((v) => <button type="button" class={v.belopp === 'valfritt' ? 'valfritt' : ''} data-url={v.url} aria-pressed="false">{kr(v.belopp)}</button>)}
+    </div>
+    <div class="belopp" data-grupp="manad" hidden={engang.length > 0}>
+      {manad.map((v) => <button type="button" data-url={v.url} aria-pressed="false">{kr(v.belopp)}/mån</button>)}
+    </div>
+    <p class="note" id="bidrag-betal">Du betalar med Swish, kort, Apple Pay eller Google Pay på nästa sida.</p>
+    <a class="knapp" id="bidrag-nasta" href="#" aria-disabled="true">{oppen ? 'Nästa' : 'Öppnar inom kort'}</a>
+    <noscript>
+      <ul>{[...engang, ...manad].filter((v) => v.url).map((v) => <li><a href={v.url}>{kr(v.belopp)}</a></li>)}</ul>
+    </noscript>
+  </div>
+) : (
+  <p class="lyft">Möjligheten att ge bidrag öppnar inom kort.</p>
+)}
+<h2>Vart pengarna går</h2>
+<p>Bidragen går till arbetet med analyser, statistik och sajten. RER drivs av Erik Arnell som enskild firma.</p>
+<h2>Oberoende</h2>
+<p>RER tar inte emot pengar från politiska partier. Ingen givare får ge mer än ett fastställt tak per år. Bidrag från organisationer redovisas med namn, och antalet givare och den totala summan redovisas varje år. Läs mer på sidan <a href="/om/">Om RER</a>.</p>
+</div></div>
+<script>
+const ruta = document.getElementById('bidrag');
+if (ruta) {
+  const nasta = document.getElementById('bidrag-nasta') as HTMLAnchorElement;
+  const betal = document.getElementById('bidrag-betal')!;
+  const grupper = [...ruta.querySelectorAll<HTMLElement>('.belopp')];
+  const valj = (b: HTMLButtonElement | null) => {
+    ruta.querySelectorAll('.belopp button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    if (b && b.dataset.url) { nasta.href = b.dataset.url; nasta.removeAttribute('aria-disabled'); }
+    else { nasta.href = '#'; nasta.setAttribute('aria-disabled', 'true'); }
+  };
+  ruta.querySelectorAll<HTMLButtonElement>('.belopp button').forEach((b) => b.addEventListener('click', () => valj(b)));
+  ruta.querySelectorAll<HTMLButtonElement>('.seg button').forEach((t) => t.addEventListener('click', () => {
+    ruta.querySelectorAll('.seg button').forEach((x) => x.setAttribute('aria-pressed', String(x === t)));
+    grupper.forEach((g) => (g.hidden = g.dataset.grupp !== t.dataset.typ));
+    betal.textContent = t.dataset.typ === 'manad' ? 'Månadsbidrag betalas med kort. Du kan avsluta när du vill.' : 'Du betalar med Swish, kort, Apple Pay eller Google Pay på nästa sida.';
+    valj(null);
+  }));
+  nasta.addEventListener('click', (e) => { if (nasta.hasAttribute('aria-disabled')) e.preventDefault(); });
+  const forsta = grupper.find((g) => !g.hidden)?.querySelector<HTMLButtonElement>('button:not(.valfritt)');
+  if (forsta) valj(forsta);
+}
+</script>
+</Bas>

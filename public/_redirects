@@ -1,3 +1,4 @@
 /policylab/jobbgaranti/ /policylab/omstallningsreserv/ 301
 /analys/ /publicerat/ 301
 /analys/* /publicerat/:splat 301
+/fakta/ /kunskapsbank/#fakta 301

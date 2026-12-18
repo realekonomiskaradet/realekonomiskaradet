@@ -9,16 +9,15 @@ const { titel, beskrivning = 'Från siffror till verklighet. Realekonomiska råd
 const fullTitel = titel ? `${titel} – Realekonomiska rådet` : 'Realekonomiska rådet';
 const sokvag = Astro.url.pathname;
 const meny = [
-  ['/', 'Start'],
   ['/ramverket/', 'Ramverket'],
   ['/resursmonitor/', 'Resursmonitor'],
   ['/publicerat/', 'Publicerat'],
-  ['/fakta/', 'Fakta'],
   ['/kunskapsbank/', 'Kunskapsbank'],
   ['/policylab/', 'Policylab'],
   ['/om/', 'Om RER'],
 ];
-const aktiv = (href: string) => (href === '/' ? sokvag === '/' : sokvag.startsWith(href));
+// Faktasidorna hör till Kunskapsbanken.
+const aktiv = (href: string) => sokvag.startsWith(href) || (href === '/kunskapsbank/' && sokvag.startsWith('/fakta/'));
 ---
 <!DOCTYPE html>
 <html lang="sv">
@@ -39,6 +38,7 @@ const aktiv = (href: string) => (href === '/' ? sokvag === '/' : sokvag.startsWi
 Realekonomiska rådet</a>
 <nav aria-label="Huvudmeny">
 {meny.map(([href, text]) => <a href={href} aria-current={aktiv(href) ? 'page' : undefined}>{text}</a>)}
+<a class="stotta" href="/stotta/" aria-current={aktiv('/stotta/') ? 'page' : undefined}>Stötta RER</a>
 </nav>
 </div>
 </header>
@@ -47,7 +47,7 @@ Realekonomiska rådet</a>
 </main>
 <footer class="band"><div class="wrap">
 <div><b>Realekonomiska rådet</b><br>realekonomiskaradet.se</div>
-<div>Oberoende ideell tankesmedja.</div>
+<div>Oberoende tankesmedja. <a href="/stotta/" style="color:inherit">Stötta RER</a></div>
 </div></footer>
 </body>
 </html>
