@@ -1,7 +1,7 @@
 ---
 layout: ../layouts/Sida.astro
 titel: Om Realekonomiska rådet
-ingress: Realekonomiska rådet (RER) är en oberoende ideell tankesmedja. RER är ingen myndighet och har ingen koppling till något parti.
+ingress: Realekonomiska rådet (RER) är en oberoende tankesmedja. RER är ingen myndighet och har ingen koppling till något parti.
 ---
 
 ### Uppdrag
@@ -18,7 +18,7 @@ Alla siffror hämtas från öppna källor och redovisas med metod. Fel rättas �
 
 ### Finansiering
 
-RER finansieras av frivilliga gåvor. Allt innehåll är gratis och fritt att citera med angiven källa. Ingen givare får ge mer än ett fastställt tak per år. RER tar inte emot pengar från politiska partier. Bidrag från organisationer redovisas med namn. Antalet givare och den totala summan redovisas varje år.
+RER finansieras av frivilliga bidrag. [Stötta RER](/stotta/). Allt innehåll är gratis och fritt att citera med angiven källa. Ingen givare får ge mer än ett fastställt tak per år. RER tar inte emot pengar från politiska partier. Bidrag från organisationer redovisas med namn. Antalet givare och den totala summan redovisas varje år.
 
 ### Bakom RER
 

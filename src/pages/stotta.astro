@@ -1,0 +1,38 @@
+---
+import Bas from '../layouts/Bas.astro';
+// Fyll i länkar och nummer i src/data/stotta.json. Tomma fält visas inte.
+import s from '../data/stotta.json';
+const finns = s.stripe || s.swish;
+---
+<Bas titel="Stötta RER" beskrivning="Stötta Realekonomiska rådets arbete med analyser, statistik och granskning.">
+<div class="sub"><div class="band"><div class="wrap">
+<h1>Stötta RER</h1>
+<p class="lead" style="opacity:1;margin:0">Allt på sajten är gratis och fritt att citera. Ditt bidrag gör det möjligt att fortsätta granska den ekonomiska politiken, hålla statistiken uppdaterad och skriva nya analyser.</p>
+</div></div></div>
+<div class="band"><div class="wrap prose" style="font-family:inherit;font-size:17px">
+{finns ? (
+  <div class="stotta-val">
+    {s.stripe && (
+      <div>
+        <h2 style="margin-top:0">Swish eller kort</h2>
+        <p>Betala med Swish, kort, Apple Pay eller Google Pay. Månatliga bidrag går att ge med kort.</p>
+        <p><a class="knapp" href={s.stripe} rel="noopener">Ge ett bidrag</a></p>
+      </div>
+    )}
+    {s.swish && (
+      <div>
+        <h2 style="margin-top:0">Swish</h2>
+        <p>Swisha valfritt belopp till <strong>{s.swish}</strong>.</p>
+        {s.swishQr && <img src={s.swishQr} alt={`QR-kod för Swish till ${s.swish}`} width="200" height="200">}
+      </div>
+    )}
+  </div>
+) : (
+  <p class="lyft">Möjligheten att ge bidrag öppnar inom kort.</p>
+)}
+<h2>Vart pengarna går</h2>
+<p>Bidragen går till arbetet med analyser, statistik och sajten. RER drivs av Erik Arnell som enskild firma.</p>
+<h2>Oberoende</h2>
+<p>RER tar inte emot pengar från politiska partier. Ingen givare får ge mer än ett fastställt tak per år. Bidrag från organisationer redovisas med namn, och antalet givare och den totala summan redovisas varje år. Läs mer på sidan <a href="/om/">Om RER</a>.</p>
+</div></div>
+</Bas>

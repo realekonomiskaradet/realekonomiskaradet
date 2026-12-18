@@ -221,3 +221,7 @@ details.note p{margin:4px 0}
 .startsiffra{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:start}.startsiffra p{max-width:60ch;margin:0 0 12px}
 @media (max-width:700px){.startsiffra{grid-template-columns:1fr}}
 .starthuvud{padding-block:clamp(20px,3vw,36px)}.starthuvud h1{margin:0}
+nav a.stotta{background:var(--acc);color:#fff;margin-left:6px}nav a.stotta:hover{filter:brightness(1.08)}
+.stotta-val{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:32px;margin-bottom:24px}
+a.knapp,.prose a.knapp{color:#fff}
+.knapp{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;border-radius:6px;background:var(--acc);color:#fff;font-weight:700;text-decoration:none}
