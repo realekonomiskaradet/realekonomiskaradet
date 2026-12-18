@@ -218,3 +218,5 @@ details.note p{margin:4px 0}
 .sammanhang p{margin:0 0 10px}.sammanhang figure{margin:0}.sammanhang img{display:block;max-width:100%;height:auto;border:1px solid var(--line);border-radius:6px}.sammanhang figcaption{font-size:13.5px;margin-top:6px}
 .lista article[hidden]{display:none}
 .prose img{display:block;max-width:100%;height:auto;margin:1.4em 0;border-radius:6px}
+.startsiffra{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:start}.startsiffra p{max-width:60ch;margin:0 0 12px}
+@media (max-width:700px){.startsiffra{grid-template-columns:1fr}}
