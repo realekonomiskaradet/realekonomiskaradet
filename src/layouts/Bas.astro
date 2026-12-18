@@ -5,14 +5,15 @@ interface Props {
   titel?: string;
   beskrivning?: string;
 }
-const { titel, beskrivning = 'Vi mäter Sveriges förmåga, inte bara vår bokföring.' } = Astro.props;
+const { titel, beskrivning = 'Från siffror till verklighet. Realekonomiska rådet granskar Sveriges ekonomi utifrån arbetskraft, material och energi.' } = Astro.props;
 const fullTitel = titel ? `${titel} – Realekonomiska rådet` : 'Realekonomiska rådet';
 const sokvag = Astro.url.pathname;
 const meny = [
   ['/', 'Start'],
   ['/ramverket/', 'Ramverket'],
-  ['/fakta/', 'Fakta'],
+  ['/resursmonitor/', 'Resursmonitor'],
   ['/publicerat/', 'Publicerat'],
+  ['/fakta/', 'Fakta'],
   ['/kunskapsbank/', 'Kunskapsbank'],
   ['/policylab/', 'Policylab'],
   ['/om/', 'Om RER'],
