@@ -187,6 +187,8 @@ Effektiviseringen kan dessutom minska flödet. En del av efterfrågan rinner ut 
 
 Ska ökad produktivitet bli något gott måste reservoaren fyllas på i takt med att röret vidgas och ventilen stängs. Räcker inte privata krediter och nettoexport återstår statens kran. Här möter produktivitetsparadoxen det finanspolitiska ramverkets paradox: ett ramverk som siktar på budgetbalans hindrar staten från att justera sina kranar när produktiviteten stiger.
 
+I en vanlig lågkonjunktur, när turbinhjulet saktar in, tillåter ramverket att skatteventilen släpper ut mindre och att spenderkranen öppnas mer, tills konjunkturen vänder. Men det gäller bara det som ramverket känner igen som konjunktur. Växer produktionen ändå, till exempel tack vare en stark export, samtidigt som röret vidgas för att varje arbetstimme ger mer, genom ny teknik eller för att företagen trimmar bort slack, ser det ut som att turbinhjulet snurrar som det ska. Det växande tomrummet i röret tolkas då inte som brist på vatten utan som ett problem med röret: arbetslösheten bedöms som strukturell. Underskottet som uppstår när fler blir arbetslösa räknas därför som strukturellt, och då ska det bort. Staten stryper sin kran just när röret behöver mer vatten.
+
 ### Det finanspolitiska ramverkets paradox
 
 Dagens politik bortser från statens roll som valutautgivare och utgår i stället från föreställningen att privat sparande är källan till både statens och andras inkomster. Med den logiken framstår budgetbalans och uppmuntran till sparande som det enda ansvarsfulla alternativet.
