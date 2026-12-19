@@ -6,6 +6,12 @@ ingress: Allt RER skriver utgår från sju påståenden om hur kronan, staten oc
 
 Påståendena beskriver hur systemet fungerar i dag. De säger inget om vad som är bra politik. Den som håller med om fakta men drar en annan slutsats kan visa var resonemanget brister. Därför skiljer vi på de två.
 
+<a class="framlyft" href="/publicerat/kraftverksmetaforen/">
+<img src="/bilder/publicerat/kraftverksmetaforen.jpg" alt="" loading="lazy">
+<span><strong>Kraftverksmetaforen</strong>
+Hela modellen i en bild. Texten visar hur statens utgifter, skatterna, bankernas utlåning och exporten tillsammans styr efterfrågan och produktionen. Läs den först om du är ny.</span>
+</a>
+
 <div class="md-steps">
 
 ### Kronan ges ut av staten
