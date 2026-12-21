@@ -49,5 +49,29 @@ Realekonomiska rådet</a>
 <div><b>Realekonomiska rådet</b><br>realekonomiskaradet.se</div>
 <div>Oberoende tankesmedja. <a href="/stotta/" style="color:inherit">Stötta RER</a></div>
 </div></footer>
+<dialog class="forstoring" aria-label="Förstorad bild">
+<button type="button" class="stang" aria-label="Stäng">×</button>
+<div class="ram"><img alt=""></div>
+<a class="full" target="_blank" rel="noopener">Öppna i full storlek</a>
+</dialog>
+<script>
+// Bilder i texterna går att förstora: klick öppnar bilden över hela skärmen.
+// På smala skärmar visas bilden i full höjd och går att dra i sidled.
+// Bilder som själva är länkar (t.ex. kort) lämnas orörda.
+const dlg = document.querySelector<HTMLDialogElement>('dialog.forstoring')!;
+const stor = dlg.querySelector('img')!;
+const full = dlg.querySelector<HTMLAnchorElement>('a.full')!;
+document.querySelectorAll<HTMLImageElement>('.prose img, img[data-forstora]').forEach((img) => {
+  if (img.closest('a')) return;
+  img.classList.add('kan-forstoras');
+  img.tabIndex = 0;
+  img.setAttribute('role', 'button');
+  img.title = 'Klicka för att förstora';
+  const oppna = () => { stor.src = img.currentSrc || img.src; stor.alt = img.alt; full.href = img.currentSrc || img.src; dlg.showModal(); };
+  img.addEventListener('click', oppna);
+  img.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); oppna(); } });
+});
+dlg.addEventListener('click', (e) => { if (e.target === dlg || e.target === dlg.querySelector('.ram') || (e.target as Element).closest('.stang') || e.target === stor) dlg.close(); });
+</script>
 </body>
 </html>
