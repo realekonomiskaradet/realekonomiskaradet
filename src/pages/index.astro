@@ -1,38 +1,78 @@
 ---
 import Bas from '../layouts/Bas.astro';
 import aku from '../data/aku.json';
+import utbud from '../data/utbud.json';
 import { AR, gap, gapTioAr, summaTioAr } from '../lib/behov';
 import { typ, datum } from '../lib/texttyper';
 const nf = (n: number) => Math.round(n).toLocaleString('sv-SE');
 const tusen = (n: number) => nf(Math.round(n / 1000) * 1000);
 const pc = (x: number) => x.toLocaleString('sv-SE', { maximumFractionDigits: 1 });
 const andel = Math.round((summaTioAr / gapTioAr) * 100);
+const manader = ['januari', 'februari', 'mars', 'april', 'maj', 'juni', 'juli', 'augusti', 'september', 'oktober', 'november', 'december'];
+const akuManad = (() => { const [a, m] = aku.period.split('M'); return `${manader[Number(m) - 1]} ${a}`; })();
+const outnyttjad = (utbud.totalt / 1e6).toLocaleString('sv-SE', { maximumFractionDigits: 1 });
+
 const filer = import.meta.glob('./publicerat/*.md', { eager: true }) as Record<string, any>;
 const senaste = Object.entries(filer)
   .map(([fil, m]) => ({ url: m.url ?? `/publicerat/${fil.slice(13, -3)}/`, ...m.frontmatter }))
   .filter((t) => !t.utkast)
   .sort((a, b) => String(b.datum).localeCompare(String(a.datum)))
-  .slice(0, 3);
+  .slice(0, 6);
+
+const pfiler = import.meta.glob('./policylab/*.md', { eager: true }) as Record<string, any>;
+const forslag = Object.entries(pfiler)
+  .map(([fil, m]) => ({ url: m.url ?? `/policylab/${fil.slice(12, -3)}/`, ...m.frontmatter }))
+  .sort((a, b) => (a.ordning ?? 99) - (b.ordning ?? 99));
 ---
 <Bas>
 <div class="hero band starthuvud"><div class="wrap">
 <h1>Från siffror till verklighet</h1>
-<p class="lead" style="margin:12px 0 0">I dag är det budgetreglerna som sätter gränsen för vad Sverige gör, inte arbetskraften, materialen och energin. Realekonomiska rådet (RER) granskar vad det leder till: hur mycket arbetstid som går förlorad och vilka behov som inte blir tillgodosedda. Vi förklarar hur det har blivit så och visar hur den ekonomiska politiken kan läggas om. <a href="/om/" style="color:inherit">Mer om rådet</a></p>
+<p class="lead" style="margin:12px 0 0">All analys från Realekonomiska rådet (RER) utgår från att kronan är en skattekredit som staten ger ut med ensamrätt. <a href="/ramverket/" style="color:inherit">Läs mer om ramverket</a></p>
 </div></div>
 
-<div class="band"><div class="wrap startsiffra">
-<div>
-<div class="big">{tusen(gap)}</div>
-<div class="unit">heltidsår går förlorade varje år</div>
-</div>
-<div>
-<p>Så mycket arbetstid går förlorad när arbetslösheten ligger på {pc(aku.arbetsloshet)} procent. Samtidigt byggs för få bostäder, VA-näten förnyas för långsamt och vården saknar personal.</p>
-<p>De behov som myndigheterna själva har räknat på kräver omkring {tusen(summaTioAr / AR)} heltidsår per år. Det är {andel} procent av den arbetstid som går förlorad.</p>
-<p><a href="/resursmonitor/#beh">Se behoven i Resursmonitorn</a> · <a href="/fakta/bemanna-behoven/">Räkna själv</a></p>
-</div>
+<div class="band"><div class="wrap startgrid">
+
+<section class="startpub" aria-labelledby="pub-rubrik">
+  <h2 id="pub-rubrik">Senast publicerat</h2>
+  <ol class="publista">
+    {senaste.map((t) => (
+      <li>
+        <div class="meta"><span class="tag">{typ(t.typ).namn}</span> <time datetime={t.datum}>{datum(t.datum)}</time></div>
+        <h3><a href={t.externLank ?? t.url}>{t.titel}</a></h3>
+        {t.ingress && <p>{t.ingress}</p>}
+      </li>
+    ))}
+  </ol>
+  <p><a href="/publicerat/">Allt publicerat</a></p>
+</section>
+
+<aside class="startsida-hoger">
+  <section class="ruta" aria-labelledby="rm-rubrik">
+    <h2 id="rm-rubrik"><a href="/resursmonitor/">Resursmonitor</a></h2>
+    <div class="big">{tusen(gap)}</div>
+    <p class="unit">heltidsår går förlorade varje år</p>
+    <dl class="siffror">
+      <div><dt>Arbetslöshet, {akuManad}</dt><dd>{pc(aku.arbetsloshet)} %</dd></div>
+      <div><dt>Outnyttjad arbetskraft</dt><dd>{outnyttjad} milj. personer</dd></div>
+      <div><dt>Behov som myndigheterna har räknat på</dt><dd>{tusen(summaTioAr / AR)} heltidsår/år</dd></div>
+      <div><dt>Andel av den förlorade arbetstiden</dt><dd>{andel} %</dd></div>
+    </dl>
+    <p class="ruta-lank"><a href="/resursmonitor/">Arbetskraft, behov, el och export</a></p>
+  </section>
+
+  <section class="ruta" aria-labelledby="pl-rubrik">
+    <h2 id="pl-rubrik"><a href="/policylab/">Policylab</a></h2>
+    <p class="ruta-ingress">Förslag som utgår från vad Sverige har för arbetskraft, material och energi.</p>
+    <ul class="pl-lista">
+      {forslag.map((f) => <li><a href={f.url}>{f.titel}</a> <span class="tag">{f.status}</span></li>)}
+    </ul>
+  </section>
+</aside>
+
 </div></div>
 
 <div class="band fraga"><div class="wrap">
+<p class="overrubrik"><a href="/kunskapsbank/">Kunskapsbank</a></p>
 <h2>Hur kommer det sig att vi accepterar ett sådant slöseri?</h2>
 <p class="fraga-text">Ingen myndighet i Sverige har i uppdrag att hålla arbetslösheten så låg som möjligt, och därmed produktionen så hög som möjligt. Riksbankens överordnade mål är låg och stabil inflation. Finanspolitiken styrs av ett mål för den offentliga sektorns saldo. Arbetslösa och outnyttjad kapacitet används i stället som buffert för att hålla priserna stabila. Är det verkligen nödvändigt?</p>
 <div class="fraga-lankar">
@@ -43,25 +83,17 @@ const senaste = Object.entries(filer)
 </div>
 </div></div>
 
-{senaste.length > 0 && (
 <div class="band"><div class="wrap">
-<h2 style="margin-top:0">Senast publicerat</h2>
-<div class="grid3">
-{senaste.map((t) => (
-  <a href={t.externLank ?? t.url}>
-    <span class="tag">{typ(t.typ).namn}</span>
-    <h3>{t.titel}</h3>
-    <p>{datum(t.datum)}</p>
-  </a>
-))}
-</div>
-<p style="margin:20px 0 0"><a href="/publicerat/">Allt publicerat</a></p>
+<p class="overrubrik"><a href="/ramverket/">Ramverket</a></p>
+<a class="framlyft" href="/ramverket/">
+<img src="/bilder/publicerat/kraftverksmodellen.svg" alt="Schema över kraftverksmodellen" loading="lazy">
+<span><strong>Sju påståenden om kronan, staten och bankerna</strong>
+Först myndigheternas och lagens egna ord, sedan vår slutsats. Kraftverksmetaforen visar hur delarna hänger ihop.</span>
+</a>
 </div></div>
-)}
 
-<div class="band"><div class="wrap grid3">
-<a href="/ramverket/"><h3>Ramverket</h3><p>Sju påståenden om kronan, staten och bankerna. Först myndigheternas egna ord, sedan vår slutsats.</p></a>
-<a href="/resursmonitor/"><h3>Resursmonitor</h3><p>Arbetskraft, behov, el och export. Vad Sverige kan uträtta, och hur mycket av det som används.</p></a>
-<a href="/kunskapsbank/"><h3>Kunskapsbank</h3><p>Hur staten betalar, vad statsskulden är och vem som bestämmer räntan. Beskrivet med myndigheternas egna källor.</p></a>
+<div class="hero band startom"><div class="wrap">
+<h2>Om Realekonomiska rådet</h2>
+<p class="lead">I dag är det budgetreglerna som sätter gränsen för vad Sverige gör, inte arbetskraften, materialen och energin. Realekonomiska rådet (RER) granskar vad det leder till: hur mycket arbetstid som går förlorad och vilka behov som inte blir tillgodosedda. Vi förklarar hur det har blivit så och visar hur den ekonomiska politiken kan läggas om. RER skriver rapporter och artiklar och deltar i debatten utifrån ramverket, en verklighetsbaserad modell av hur ekonomin fungerar. <a href="/om/" style="color:inherit">Mer om rådet</a></p>
 </div></div>
 </Bas>
