@@ -232,7 +232,7 @@ a.knapp,.prose a.knapp{color:#fff}
 .bidrag .knapp{width:100%;justify-content:center;margin-top:12px;font-size:18px}.bidrag .knapp[aria-disabled]{opacity:.5;cursor:not-allowed}
 .framlyft,.prose a.framlyft{color:var(--ink);font-family:"Public Sans",system-ui,sans-serif;font-size:16px}
 .framlyft{display:grid;grid-template-columns:minmax(0,220px) 1fr;gap:20px;align-items:center;max-width:76ch;margin:24px 0 8px;padding:16px;border:1px solid var(--line,#ddd);border-left:4px solid var(--acc);border-radius:4px;text-decoration:none;color:inherit}
-.framlyft img{width:100%;height:auto;display:block;border-radius:2px}
+.framlyft img{width:100%;height:auto;display:block;border-radius:2px;background:#fff}
 .framlyft strong{display:block;font-size:20px;margin-bottom:4px;color:var(--main)}
 .framlyft:hover strong{text-decoration:underline}
 @media (max-width:600px){.framlyft{grid-template-columns:1fr}}
