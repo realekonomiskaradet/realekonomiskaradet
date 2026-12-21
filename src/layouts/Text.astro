@@ -13,6 +13,7 @@ const xLank = f.kalla ?? f.original;
 <h1>{f.titel}</h1>
 {f.ingress && <p class="lead" style="opacity:1;margin:0">{f.ingress}</p>}
 <p style="margin:12px 0 0;font-size:14px;opacity:.85">{t.namn} · {f.forfattare ?? 'Erik Arnell'} · {datum(f.datum)}{f.publicerad && ` · Publicerad i ${f.publicerad}`}{f.kalla && <> · <a href={f.kalla} rel="noopener" style="color:inherit">Originalet</a></>}</p>
+<p class="skrivut-rad"><button type="button" class="skrivut" id="skrivut">Ladda ner som PDF</button></p>
 </div></div></div>
 <div class="band"><div class="wrap prose">
 {(f.sammanhang || f.bild) && (
@@ -28,5 +29,13 @@ const xLank = f.kalla ?? f.original;
 )}
 <slot />
 {f.ramverk && <p class="note" style="margin-top:32px">Bygger på <a href="/ramverket/">ramverket</a>, punkt {f.ramverk.join(', ')}.</p>}
+<p class="bara-utskrift">Realekonomiska rådet · realekonomiskaradet.se{Astro.url.pathname}</p>
 </div></div>
+<script>
+// Webbläsarens utskrift sparar texten som PDF. Bilderna laddas in först.
+document.getElementById('skrivut')?.addEventListener('click', () => {
+  document.querySelectorAll<HTMLImageElement>('img[loading=lazy]').forEach((i) => (i.loading = 'eager'));
+  setTimeout(() => window.print(), 300);
+});
+</script>
 </Bas>

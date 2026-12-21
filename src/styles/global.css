@@ -249,3 +249,29 @@ dialog.forstoring img{width:100%;height:100%;object-fit:contain;cursor:zoom-out}
 @media (max-width:700px){dialog.forstoring .ram{width:100vw;height:auto;max-height:80vh;overflow:auto;justify-content:flex-start;-webkit-overflow-scrolling:touch}dialog.forstoring img{width:auto;height:auto;max-height:none;min-width:1000px;object-fit:fill}}
 dialog.forstoring .stang{position:fixed;top:10px;right:14px;font:400 34px/1 system-ui,sans-serif;color:#fff;background:none;border:0;cursor:pointer;padding:4px 10px}
 dialog.forstoring .full{font:14px "Public Sans",system-ui,sans-serif;color:#fff}
+/* Knapp för ljust och mörkt läge */
+.tema{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;margin-left:4px;border:1px solid rgba(255,255,255,.35);border-radius:4px;background:none;color:inherit;cursor:pointer}
+.tema:hover{background:rgba(255,255,255,.12)}
+.tema .sol{display:none}
+:root[data-theme=dark] .tema .sol{display:block}:root[data-theme=dark] .tema .mane{display:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .tema .sol{display:block}:root:not([data-theme=light]) .tema .mane{display:none}}
+/* Spara som PDF */
+.skrivut-rad{margin:14px 0 0}
+.skrivut{font:inherit;font-size:14px;font-weight:600;padding:8px 14px;min-height:40px;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink);cursor:pointer}
+.skrivut:hover{border-color:var(--main)}
+.bara-utskrift{display:none}
+@media print{
+  :root,:root[data-theme]{color-scheme:light !important}
+  @page{margin:20mm 18mm}
+  header.top,footer,.skrivut-rad,.back,dialog,.tema{display:none !important}
+  body{background:#fff;color:#10191c;font-size:11pt}
+  .sub,.band{background:none !important;border:0 !important;padding:0 !important}
+  .wrap{max-width:none;padding:0 !important}
+  h1{font-size:22pt;margin:0 0 8pt}
+  .lead{font-size:13pt}
+  .prose{max-width:none;font-size:11pt}
+  .prose a{color:inherit}
+  img{max-width:100% !important;break-inside:avoid}
+  h2,h3{break-after:avoid}
+  .bara-utskrift{display:block;margin-top:24pt;font-size:9pt;color:#4d5d62;font-family:"Public Sans",sans-serif}
+}

@@ -33,7 +33,7 @@ Mejl till kontakt@realekonomiskaradet.se används för att svara dig och för at
 
 ### Besök på sajten
 
-Sajten använder inga kakor och spårar inte besökare. Räknarna sparar dina val i webbläsarens lokala lagring (localStorage), så att de finns kvar nästa gång du besöker sidan. Uppgifterna skickas inte till RER. Du tar bort dem genom att rensa webbplatsdata i webbläsaren.
+Sajten använder inga kakor och spårar inte besökare. Om du väljer ljust eller mörkt läge, eller gör val i räknarna, sparas valen i webbläsarens lokala lagring (localStorage), så att de finns kvar nästa gång du besöker sajten. Uppgifterna skickas inte till RER. Du tar bort dem genom att rensa webbplatsdata i webbläsaren.
 
 Cloudflare behandlar din IP-adress för att leverera sajten och skydda den mot angrepp. Sajten hämtar inget från andra webbplatser. Den rättsliga grunden är RER:s berättigade intresse av att sajten fungerar och är säker.
 
