@@ -5,11 +5,11 @@ import aku from '../../data/aku.json';
 import glapp from '../../data/glapp.json';
 import mot from '../../data/motsvarar.json';
 const fr = glapp.jamforelser.find((j: any) => j.standard)!.varde as number;
-import { summaTioAr, AR, ht } from '../../lib/behov';
+import { summaTioAr, AR, ht, timPerArbetslos, glappTimmar } from '../../lib/behov';
 const behovPerAr = summaTioAr / AR;
 const data = {
   bnp: m.bnpMnkr / 1000, instrument: m.instrument, lf: aku.arbetskraft, u: aku.arbetsloshet, fr,
-  h: glapp.timmarPerDag, ar: glapp.arbetsdagarPerAr, kr: mot.metod.krPerTimme, ht, behovPerAr,
+  h: timPerArbetslos, ovriga: glappTimmar.undersysselsatta + glappTimmar.latenta, ar: glapp.arbetsdagarPerAr, kr: mot.metod.krPerTimme, ht, behovPerAr,
 };
 ---
 <Bas titel="Om staten använder mer" beskrivning="Hur arbetslösheten och produktionen ändras om staten ökar sina utgifter. Räknat med Konjunkturinstitutets multiplikatorer.">
@@ -79,7 +79,7 @@ const data = {
 <script>
   type Inst = { id: string; namn: string; text: string; aktiv: { bnp: number; u: number }; passiv: { bnp: number; u: number } };
   const $ = (id: string) => document.getElementById(id)!;
-  const D = JSON.parse($('u-data').textContent || '{}') as { bnp: number; instrument: Inst[]; lf: number; u: number; fr: number; h: number; ar: number; kr: number; ht: number; behovPerAr: number };
+  const D = JSON.parse($('u-data').textContent || '{}') as { bnp: number; instrument: Inst[]; lf: number; u: number; fr: number; h: number; ovriga: number; ar: number; kr: number; ht: number; behovPerAr: number };
   let inst = D.instrument[1].id;
   let rb: 'aktiv' | 'passiv' = 'passiv';
   const nf = (n: number) => Math.round(n).toLocaleString('sv-SE');
@@ -95,8 +95,8 @@ const data = {
     const fler = ((D.u - nyU) / 100) * D.lf;
     const dBnp = mult.bnp * belopp;
     const timmar = (dBnp * 1e9) / D.kr;
-    const glappFore = ((D.u - D.fr) / 100) * D.lf * D.h;
-    const glappEfter = ((nyU - D.fr) / 100) * D.lf * D.h;
+    const glappFore = ((D.u - D.fr) / 100) * D.lf * D.h + D.ovriga;
+    const glappEfter = ((nyU - D.fr) / 100) * D.lf * D.h + D.ovriga;
     const hel = timmar / D.ht;
     const behovText = `De extra timmarna motsvarar ungefär ${nf(Math.round(hel / 1000) * 1000)} heltidsår. Det är ${nf((hel / D.behovPerAr) * 100)} procent av det som enligt fliken Behov behövs i genomsnitt per år de kommande tio åren`;
     const tillFr = ((D.u - D.fr) / -mult.u) * D.bnp / 100;

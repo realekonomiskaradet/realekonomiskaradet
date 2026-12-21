@@ -5,5 +5,12 @@
   "arbetslosa": 501042,
   "undersysselsatta": 400808,
   "latenta": 293175,
-  "totalt": 1195025
+  "totalt": 1195025,
+  "timmar": {
+    "enhet": "Miljoner timmar per vecka som de outnyttjade vill arbeta, genomsnitt för samma tolv månader.",
+    "arbetslosa": 15.69,
+    "undersysselsatta": 3.89,
+    "latenta": 5.69,
+    "totalt": 25.27
+  }
 }

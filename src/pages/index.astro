@@ -1,16 +1,19 @@
 ---
 import Bas from '../layouts/Bas.astro';
 import aku from '../data/aku.json';
-import utbud from '../data/utbud.json';
-import { AR, gap, gapTioAr, summaTioAr } from '../lib/behov';
+import glapp from '../data/glapp.json';
+import { AR, fr, ht, gap, summaTioAr, glappTimmar as grupper, glappPerDag as timmarPerDag } from '../lib/behov';
 import { typ, datum } from '../lib/texttyper';
 const nf = (n: number) => Math.round(n).toLocaleString('sv-SE');
 const tusen = (n: number) => nf(Math.round(n / 1000) * 1000);
 const pc = (x: number) => x.toLocaleString('sv-SE', { maximumFractionDigits: 1 });
-const andel = Math.round((summaTioAr / gapTioAr) * 100);
+const milj = (n: number) => (n / 1e6).toLocaleString('sv-SE', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+// Behoven i heltidsår per år som andel av de förlorade heltidsåren.
+const andel = Math.round((summaTioAr / AR / gap) * 100);
+// Behoven omräknade till arbetstimmar per arbetsdag, för att kunna jämföras med glappet.
+const behovPerDag = ((summaTioAr / AR) * ht) / glapp.arbetsdagarPerAr;
 const manader = ['januari', 'februari', 'mars', 'april', 'maj', 'juni', 'juli', 'augusti', 'september', 'oktober', 'november', 'december'];
 const akuManad = (() => { const [a, m] = aku.period.split('M'); return `${manader[Number(m) - 1]} ${a}`; })();
-const outnyttjad = (utbud.totalt / 1e6).toLocaleString('sv-SE', { maximumFractionDigits: 1 });
 
 const filer = import.meta.glob('./publicerat/*.md', { eager: true }) as Record<string, any>;
 const senaste = Object.entries(filer)
@@ -49,14 +52,18 @@ const forslag = Object.entries(pfiler)
 <aside class="startsida-hoger">
   <section class="ruta" aria-labelledby="rm-rubrik">
     <h2 id="rm-rubrik"><a href="/resursmonitor/">Resursmonitor</a></h2>
-    <div class="big">{tusen(gap)}</div>
-    <p class="unit">heltidsår går förlorade varje år</p>
+    <p class="ruta-ingress">Arbetskraftsglappet</p>
+    <div class="big">{nf(timmarPerDag)}</div>
+    <p class="unit">arbetstimmar går förlorade varje arbetsdag</p>
     <dl class="siffror">
+      <div><dt>Arbetslösa, utöver friktionsnivån</dt><dd>{milj(grupper.arbetslosa)} milj. tim</dd></div>
+      <div><dt>Undersysselsatta</dt><dd>{milj(grupper.undersysselsatta)} milj. tim</dd></div>
+      <div><dt>Latent arbetssökande</dt><dd>{milj(grupper.latenta)} milj. tim</dd></div>
       <div><dt>Arbetslöshet, {akuManad}</dt><dd>{pc(aku.arbetsloshet)} %</dd></div>
-      <div><dt>Outnyttjad arbetskraft</dt><dd>{outnyttjad} milj. personer</dd></div>
-      <div><dt>Behov som myndigheterna har räknat på</dt><dd>{tusen(summaTioAr / AR)} heltidsår/år</dd></div>
-      <div><dt>Andel av den förlorade arbetstiden</dt><dd>{andel} %</dd></div>
+      <div><dt>Behov som myndigheterna har räknat på</dt><dd>{milj(behovPerDag)} milj. tim</dd></div>
+      <div><dt>Behoven som andel av glappet</dt><dd>{andel} %</dd></div>
     </dl>
+    <p class="ruta-not">Timmar som arbetslösa, undersysselsatta och latent arbetssökande själva vill arbeta, enligt SCB. Från de arbetslösas timmar räknas en friktionsnivå på {pc(fr)} procent bort. Alla timmar gäller per arbetsdag.</p>
     <p class="ruta-lank"><a href="/resursmonitor/">Arbetskraft, behov, el och export</a></p>
   </section>
 

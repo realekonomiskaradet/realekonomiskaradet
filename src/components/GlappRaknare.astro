@@ -5,6 +5,8 @@ import glapp from '../data/glapp.json';
 import motsvarData from '../data/motsvarar.json';
 const motsvarar = motsvarData.enheter;
 import aku from '../data/aku.json';
+import utbud from '../data/utbud.json';
+import { timPerArbetslos, glappTimmar } from '../lib/behov';
 
 const MAN = ['januari','februari','mars','april','maj','juni','juli','augusti','september','oktober','november','december'];
 const manad = (p: string) => `${MAN[Number(p.slice(5)) - 1]} ${p.slice(0, 4)}`;
@@ -13,7 +15,14 @@ const jamforelser = glapp.jamforelser.map((j: any) =>
 const standard = (jamforelser.find((j: any) => j.standard) || jamforelser[0]).id;
 const exempel = jamforelser.filter((j: any) => j.exempel).map((j: any) => j.namn);
 const data = {
-  glapp: { ...glapp, jamforelser, standard, arbetskraft: aku.arbetskraft, arbetsloshet: aku.arbetsloshet },
+  glapp: {
+    ...glapp, jamforelser, standard, arbetskraft: aku.arbetskraft, arbetsloshet: aku.arbetsloshet,
+    // Timmar per arbetsdag som en arbetslös vill arbeta, och undersysselsattas och latent arbetssökandes
+    // timmar per arbetsdag i miljoner (SCB, AKU).
+    timmarPerDag: timPerArbetslos,
+    undersysselsatta: glappTimmar.undersysselsatta / 1e6,
+    latenta: glappTimmar.latenta / 1e6,
+  },
   motsvarar,
   lyft: motsvarData.lyft,
 };
@@ -37,6 +46,7 @@ const data = {
 </div>
 <details class="note"><summary>Källor</summary>
 <p>Faktisk arbetslöshet och arbetskraft: SCB, arbetskraftsundersökningarna (AKU), {manad(aku.period)}. Säsongrensade och utjämnade värden, 15–74 år.</p>
+<p>Timmar: de timmar per vecka som arbetslösa, undersysselsatta och latent arbetssökande själva vill arbeta, delat på fem arbetsdagar. {utbud.kalla} Tabellen redovisar miljoner timmar. Glappet är de arbetslösas timmar över jämförelsenivån plus de undersysselsattas och latent arbetssökandes timmar.</p>
 {jamforelser.map((j: any) => <p>{j.namn}: {j.auto ? `SCB, AKU. Uppmättes ${manad(aku.lagstaSedan.period)}.` : j.kalla}</p>)}
 {exempel.length > 0 && <p>Exempelvärden som ännu inte är kontrollerade: {exempel.join(', ')}.</p>}
 <p>Malmbanan: {motsvarData.lyft.kalla}</p>
@@ -53,7 +63,9 @@ const data = {
 <div><label for="g-lf">Arbetskraften, antal personer</label><input id="g-lf" data-f="lf" type="number" inputmode="numeric" min="0" step="10000"></div>
 <div><label for="g-u">Faktisk arbetslöshet, procent</label><input id="g-u" data-f="u" type="number" inputmode="decimal" min="0" max="40" step="0.1"></div>
 {jamforelser.map((j: any) => <div><label for={`g-${j.id}`}>{j.etikett}</label><input id={`g-${j.id}`} data-f={j.id} type="number" inputmode="decimal" min="0" max="40" step="0.1"></div>)}
-<div><label for="g-h">Timmar per arbetsdag</label><input id="g-h" data-f="h" type="number" inputmode="decimal" min="1" max="12" step="0.5"></div>
+<div><label for="g-h">Timmar per arbetsdag som en arbetslös vill arbeta</label><input id="g-h" data-f="h" type="number" inputmode="decimal" min="0" max="12" step="0.1"></div>
+<div><label for="g-us">Undersysselsatta, miljoner timmar per arbetsdag</label><input id="g-us" data-f="us" type="number" inputmode="decimal" min="0" max="10" step="0.01"></div>
+<div><label for="g-la">Latent arbetssökande, miljoner timmar per arbetsdag</label><input id="g-la" data-f="la" type="number" inputmode="decimal" min="0" max="10" step="0.01"></div>
 <p class="note" style="margin:0"><button type="button" id="g-reset" class="knapp">Återställ värdena</button></p>
 </div>
 </div>
@@ -64,7 +76,7 @@ const data = {
   type Mot = { id: string; namn: string; enhet: string; timmar: number; not: string; kalla: string };
   const $ = (id: string) => document.getElementById(id)!;
   const { glapp, motsvarar, lyft } = JSON.parse($('glapp-data').textContent || '{}') as {
-    glapp: { standard: string; arbetskraft: number; arbetsloshet: number; timmarPerDag: number; arbetsdagarPerAr: number; jamforelser: Jmf[] };
+    glapp: { standard: string; arbetskraft: number; arbetsloshet: number; timmarPerDag: number; undersysselsatta: number; latenta: number; arbetsdagarPerAr: number; jamforelser: Jmf[] };
     motsvarar: Mot[];
     lyft: { namn: string; timmar: number; tillagg: string; kalla: string };
   };
@@ -77,7 +89,7 @@ const data = {
     return `${nar} går lika mycket arbetstid förlorad som ${lyft.namn} kräver. ${lyft.tillagg}`;
   }
   const LV = glapp.jamforelser;
-  const D: Record<string, number> = { lf: glapp.arbetskraft, u: glapp.arbetsloshet, h: glapp.timmarPerDag };
+  const D: Record<string, number> = { lf: glapp.arbetskraft, u: glapp.arbetsloshet, h: glapp.timmarPerDag, us: glapp.undersysselsatta, la: glapp.latenta };
   for (const j of LV) D[j.id] = j.varde;
   const AR = glapp.arbetsdagarPerAr;
 
@@ -112,17 +124,19 @@ const data = {
   function draw() {
     for (const i of inputs) { const v = parseFloat(i.value); st[i.dataset.f!] = isFinite(v) ? v : D[i.dataset.f!]; }
     const people = gap(st[lvl]);
-    const hrs = people * st.h;
+    const ovriga = (st.us + st.la) * 1e6;
+    const timmar = (lev: number) => gap(lev) * st.h + ovriga;
+    const hrs = timmar(st[lvl]);
     $('g-hours').textContent = nf(hrs);
     $('g-lyft').textContent = lyftText(hrs);
     $('g-lyft').title = lyft.kalla;
-    const max = Math.max(1, ...LV.map((j) => gap(st[j.id]) * st.h));
+    const max = Math.max(1, ...LV.map((j) => timmar(st[j.id])));
     $('g-rows').innerHTML = LV.map((j) => {
-      const v = gap(st[j.id]) * st.h;
+      const v = timmar(st[j.id]);
       return `<div class="row${j.id === lvl ? ' on' : ''}" role="listitem"><span>${esc(j.namn)} (${dec(st[j.id])} %)</span><div class="track"><div class="fill" style="width:${((v / max) * 100).toFixed(1)}%"></div></div><span class="v">${nf(v)} h</span></div>`;
     }).join('');
     $('g-conv').innerHTML = [
-      [nf(people), 'personer över jämförelsenivån'],
+      [nf(people), 'arbetslösa över jämförelsenivån'],
       [dec(Math.max(0, st.u - st[lvl])), 'procentenheter över jämförelsenivån'],
       [nf((hrs * AR) / 1e6) + ' milj.', `arbetstimmar per år (${AR} arbetsdagar)`],
     ].map(([b, s]) => `<div><b>${b}</b><span>${s}</span></div>`).join('');

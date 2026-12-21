@@ -19,8 +19,8 @@ const upp = (p: any) => p.typ === 'engang' ? 'en gång' : p.personer ? `${nf(p.p
 <div>
 <h2 style="font-size:20px;margin-bottom:12px">Behov</h2>
 <div class="big">{tusen(gap)}</div>
-<div class="unit">heltidsår går förlorade varje år om arbetslösheten ligger kvar på {pc(aku.arbetsloshet)} procent</div>
-<p>Det är {tusen(gap)} personer utöver friktionsnivån på {pc(fr)} procent. Ett heltidsår är en person som arbetar heltid i ett år. På tio år blir det {milj(gapTioAr)} miljoner heltidsår.</p>
+<div class="unit">heltidsår går förlorade varje år</div>
+<p>Det är de timmar som arbetslösa utöver friktionsnivån på {pc(fr)} procent, undersysselsatta och latent arbetssökande själva vill arbeta, enligt SCB. Ett heltidsår är en person som arbetar heltid i ett år. På tio år blir det {milj(gapTioAr)} miljoner heltidsår.</p>
 <p>Samtidigt får vi höra att vi inte har råd. För få bostäder byggs, underhållet skjuts upp, VA-näten förnyas för långsamt och försvarets upprustning sägs kräva lån. Här ställer vi de behov som myndigheterna själva har räknat på mot den arbetstid som inte används.</p>
 <p>Behoven de kommande tio åren kräver i snitt omkring {tusen(summaTioAr / AR)} heltidsår per år. Det är {andel} procent av den arbetstid som går förlorad. Klimatet och pensionerna kommer till. Där finns bara uppskattningar från organisationer och utredningar. Med dem blir behovet omkring {tusen(summaInklUpp / AR)} heltidsår per år, eller {Math.round((summaInklUpp / gapTioAr) * 100)} procent av den förlorade arbetstiden.</p>
 <p>Resurserna finns, om vi tillåter oss att använda dem. Alla kan inte göra allt, och det tar tid att utbilda en sjuksköterska eller en banarbetare. Därför behövs en plan för utbildning och omställning.</p>
@@ -41,12 +41,12 @@ const upp = (p: any) => p.typ === 'engang' ? 'en gång' : p.personer ? `${nf(p.p
 </ul>
 <h4 style="margin-top:18px">Klimatet och pensionerna</h4>
 <ul style="font-size:14px;padding-left:18px">
-{utanSiffra.map((u: any) => <li><strong>{u.namn}.</strong> {u.text.replace('{omr}', u.mdkrPerAr ? `${u.perArText[0].toUpperCase()}${u.perArText.slice(1)} motsvarar ungefär ${tusen(u.mdkrPerAr * 1e9 / kr / ht)} heltidsår per år, eller ${Math.round(u.mdkrPerAr * 1e9 / kr / ht / gap * 100)} procent av de ${tusen(gap)} personerna över friktionsnivån.` : '')}</li>)}
+{utanSiffra.map((u: any) => <li><strong>{u.namn}.</strong> {u.text.replace('{omr}', u.mdkrPerAr ? `${u.perArText[0].toUpperCase()}${u.perArText.slice(1)} motsvarar ungefär ${tusen(u.mdkrPerAr * 1e9 / kr / ht)} heltidsår per år, eller ${Math.round(u.mdkrPerAr * 1e9 / kr / ht / gap * 100)} procent av de ${tusen(gap)} heltidsår som går förlorade varje år.` : '')}</li>)}
 </ul>
 <h4 style="margin-top:18px">Andra uppskattningar</h4>
 <p style="font-size:14px;margin:4px 0">Andra har gjort egna uppskattningar. De skiljer sig åt beroende på vilka områden och vilken tidsperiod som räknas med:</p>
 <ul style="font-size:14px;padding-left:18px">
-{andra.map((u: any) => <li><strong>{u.vem}.</strong> {u.text}{u.mdkrPerAr && ` Det motsvarar ungefär ${tusen(u.mdkrPerAr[0] * 1e9 / kr / ht)}–${tusen(u.mdkrPerAr[1] * 1e9 / kr / ht)} heltidsår per år, eller ${Math.round(u.mdkrPerAr[0] * 1e9 / kr / ht / gap * 100)}–${Math.round(u.mdkrPerAr[1] * 1e9 / kr / ht / gap * 100)} procent av de ${tusen(gap)} personerna över friktionsnivån.`}{u.mdkr && ` Det motsvarar ungefär ${milj(u.mdkr * 1e9 / kr / ht)} miljoner heltidsår, eller ${Math.round(u.mdkr * 1e9 / kr / ht / gap)} år av den arbetstid som går förlorad i dag.`}</li>)}
+{andra.map((u: any) => <li><strong>{u.vem}.</strong> {u.text}{u.mdkrPerAr && ` Det motsvarar ungefär ${tusen(u.mdkrPerAr[0] * 1e9 / kr / ht)}–${tusen(u.mdkrPerAr[1] * 1e9 / kr / ht)} heltidsår per år, eller ${Math.round(u.mdkrPerAr[0] * 1e9 / kr / ht / gap * 100)}–${Math.round(u.mdkrPerAr[1] * 1e9 / kr / ht / gap * 100)} procent av de ${tusen(gap)} heltidsår som går förlorade varje år.`}{u.mdkr && ` Det motsvarar ungefär ${milj(u.mdkr * 1e9 / kr / ht)} miljoner heltidsår, eller ${Math.round(u.mdkr * 1e9 / kr / ht / gap)} år av den arbetstid som går förlorad i dag.`}</li>)}
 </ul>
 <p class="note" style="font-size:13px;color:var(--mute)">Så räknar vi: kostnader delas med {kr} kr per arbetad timme (BNP per timme 2024) och {nf(ht)} timmar per heltidsår. En bostad räknas som {nf(timmarPerLgh)} timmar (70 kvadratmeter). Alla behov räknas som ett snitt per år under {AR} år. Bostäder och VA är behov per år. Vårdens och äldreomsorgens personalbehov växer till {vard ? nf(vard.personer) : ''} fler anställda år 2033; vi antar att ökningen sker jämnt, vilket i snitt blir halva nivån under tio år. Klimat (1 000 miljarder kronor till 2045, alltså 50 miljarder per år) och pensioner (20 miljarder per år) visas randiga eftersom de är uppskattningar, och är behov per år. Underhållsskulden och försvarets lånefinansierade ökning är engångsbehov och fördelas jämnt på {AR} år. Källor: {[...poster.map((p) => p.kalla), ...utanSiffra.filter((u: any) => u.kalla).map((u: any) => u.kalla), ...andra.map((u: any) => u.kalla)].join(' ')} Arbetslöshet och arbetskraft: SCB, AKU, {aku.period}.</p>
 </div>

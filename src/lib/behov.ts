@@ -3,13 +3,27 @@ import b from '../data/behov.json';
 import mot from '../data/motsvarar.json';
 import aku from '../data/aku.json';
 import glapp from '../data/glapp.json';
+import utbud from '../data/utbud.json';
 
 export const AR = 10;
 export const kr = mot.metod.krPerTimme;
 export const ht = b.heltidsar;
 export const fr = glapp.jamforelser.find((j: any) => j.standard)!.varde as number;
-// Personer över friktionsnivån och förlorade heltidsår på tio år.
-export const gap = aku.arbetskraft * ((aku.arbetsloshet - fr) / 100);
+// Arbetskraftsglappet: förlorade arbetstimmar per arbetsdag. Bygger på de timmar som arbetslösa,
+// undersysselsatta och latent arbetssökande själva vill arbeta (SCB, AKU, miljoner timmar per vecka,
+// fem arbetsdagar). För de arbetslösa räknas bara de som är över friktionsnivån.
+// Avrundas som i räknaren i Resursmonitorn (en decimal timmar, 10 000-tal timmar), så att siffrorna stämmer överens.
+const perDag = (miljPerVecka: number) => Math.round((miljPerVecka * 1e6) / 5 / 1e4) * 1e4;
+export const timPerArbetslos = Math.round(((utbud.timmar.arbetslosa * 1e6) / 5 / utbud.arbetslosa) * 10) / 10;
+export const arbetslosaOverFr = aku.arbetskraft * ((aku.arbetsloshet - fr) / 100);
+export const glappTimmar = {
+  arbetslosa: arbetslosaOverFr * timPerArbetslos,
+  undersysselsatta: perDag(utbud.timmar.undersysselsatta),
+  latenta: perDag(utbud.timmar.latenta),
+};
+export const glappPerDag = glappTimmar.arbetslosa + glappTimmar.undersysselsatta + glappTimmar.latenta;
+// Förlorade heltidsår per år och på tio år.
+export const gap = (glappPerDag * glapp.arbetsdagarPerAr) / ht;
 export const gapTioAr = gap * AR;
 const timPerEnhet: Record<string, number> = Object.fromEntries(mot.enheter.map((e: any) => [e.id, e.timmar]));
 export const timmarPerLgh = timPerEnhet.lgh;
