@@ -31,6 +31,10 @@ const aktiv = (href: string) => sokvag.startsWith(href) || (href === '/kunskapsb
 <title>{fullTitel}</title>
 <meta name="description" content={beskrivning}>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script is:inline>
+// Läs in valt läge innan sidan ritas, så att den inte blinkar.
+try { const t = localStorage.getItem('rer-tema'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
 </head>
 <body>
 <header class="top">
@@ -41,6 +45,10 @@ Realekonomiska rådet</a>
 <nav aria-label="Huvudmeny">
 {meny.map(([href, text]) => <a href={href} aria-current={aktiv(href) ? 'page' : undefined}>{text}</a>)}
 <a class="stotta" href="/stotta/" aria-current={aktiv('/stotta/') ? 'page' : undefined}>Anlita och stötta</a>
+<button type="button" class="tema" id="tema" aria-label="Byt mellan ljust och mörkt läge">
+<svg class="sol" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+<svg class="mane" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+</button>
 </nav>
 </div>
 </header>
@@ -57,6 +65,21 @@ Realekonomiska rådet</a>
 <a class="full" target="_blank" rel="noopener">Öppna i full storlek</a>
 </dialog>
 <script>
+// Knappen byter mellan ljust och mörkt läge. Valet sparas i webbläsaren.
+const temaKnapp = document.getElementById('tema')!;
+const morkt = () => (document.documentElement.dataset.theme ?? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')) === 'dark';
+const visaTema = () => {
+  const m = morkt();
+  temaKnapp.setAttribute('aria-label', m ? 'Byt till ljust läge' : 'Byt till mörkt läge');
+  temaKnapp.title = m ? 'Ljust läge' : 'Mörkt läge';
+};
+visaTema();
+temaKnapp.addEventListener('click', () => {
+  const nytt = morkt() ? 'light' : 'dark';
+  document.documentElement.dataset.theme = nytt;
+  try { localStorage.setItem('rer-tema', nytt); } catch (e) {}
+  visaTema();
+});
 // Bilder i texterna går att förstora: klick öppnar bilden över hela skärmen.
 // På smala skärmar visas bilden i full höjd och går att dra i sidled.
 // Bilder som själva är länkar (t.ex. kort) lämnas orörda.
