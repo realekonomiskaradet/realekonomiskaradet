@@ -2,11 +2,14 @@
 import Bas from '../layouts/Bas.astro';
 import aku from '../data/aku.json';
 import utbud from '../data/utbud.json';
+import glapp from '../data/glapp.json';
 import { AR, gap, gapTioAr, summaTioAr } from '../lib/behov';
 import { typ, datum } from '../lib/texttyper';
 const nf = (n: number) => Math.round(n).toLocaleString('sv-SE');
 const tusen = (n: number) => nf(Math.round(n / 1000) * 1000);
 const pc = (x: number) => x.toLocaleString('sv-SE', { maximumFractionDigits: 1 });
+// Samma beräkning som Arbetskraftsglappet i Resursmonitorn: förlorade arbetstimmar per arbetsdag.
+const timmarPerDag = gap * glapp.timmarPerDag;
 const andel = Math.round((summaTioAr / gapTioAr) * 100);
 const manader = ['januari', 'februari', 'mars', 'april', 'maj', 'juni', 'juli', 'augusti', 'september', 'oktober', 'november', 'december'];
 const akuManad = (() => { const [a, m] = aku.period.split('M'); return `${manader[Number(m) - 1]} ${a}`; })();
@@ -49,8 +52,9 @@ const forslag = Object.entries(pfiler)
 <aside class="startsida-hoger">
   <section class="ruta" aria-labelledby="rm-rubrik">
     <h2 id="rm-rubrik"><a href="/resursmonitor/">Resursmonitor</a></h2>
-    <div class="big">{tusen(gap)}</div>
-    <p class="unit">heltidsår går förlorade varje år</p>
+    <p class="ruta-ingress">Arbetskraftsglappet</p>
+    <div class="big">{nf(timmarPerDag)}</div>
+    <p class="unit">arbetstimmar går förlorade varje arbetsdag</p>
     <dl class="siffror">
       <div><dt>Arbetslöshet, {akuManad}</dt><dd>{pc(aku.arbetsloshet)} %</dd></div>
       <div><dt>Outnyttjad arbetskraft</dt><dd>{outnyttjad} milj. personer</dd></div>
