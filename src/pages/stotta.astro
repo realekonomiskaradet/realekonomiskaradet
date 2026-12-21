@@ -31,7 +31,7 @@ const kr = (b: string) => (b === 'valfritt' ? 'Valfritt belopp' : `${Number(b).t
 <li>Kommentarer och intervjuer</li>
 </ul>
 {s.epost ? (
-  <p><a class="knapp" href={`mailto:${s.epost}`}>Skicka en förfrågan</a></p>
+  <p><a class="knapp" href={`mailto:${s.epost}`}>Skicka en förfrågan</a> <span style="margin-left:12px">{s.epost}</span></p>
 ) : (
   <p class="lyft">Kontaktuppgifter för uppdrag kommer inom kort.</p>
 )}
