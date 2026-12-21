@@ -2,16 +2,16 @@
   "_hjalp": "Klistra in Stripes betallänkar. Belopp utan länk visas inte när minst en länk finns. 'valfritt' ska vara en länk där kunden väljer belopp själv (bara engång). 'epost' är adressen för förfrågningar om uppdrag.",
   "epost": "",
   "engang": {
-    "100": "",
-    "200": "",
-    "500": "",
-    "1000": "",
+    "100": "https://buy.stripe.com/9B6dR8gXjdZvfdj7so1B600",
+    "200": "https://buy.stripe.com/8x2fZgbCZf3zfdjcMI1B601",
+    "500": "https://buy.stripe.com/6oU7sKePb2gNaX33c81B602",
+    "1000": "https://buy.stripe.com/5kQ9AS8qN1cJd5baEA1B603",
     "valfritt": ""
   },
   "manad": {
-    "50": "",
-    "100": "",
-    "200": "",
-    "500": ""
+    "50": "https://buy.stripe.com/cNibJ07mJbRn5CJbIE1B604",
+    "100": "https://buy.stripe.com/8x228q6iFg7Dghn9Aw1B605",
+    "200": "https://buy.stripe.com/28E9AS4ax8Fb4yF7so1B606",
+    "500": "https://buy.stripe.com/aFaeVc5eBaNj3uBh2Y1B607"
   }
 }

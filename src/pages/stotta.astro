@@ -53,7 +53,7 @@ const kr = (b: string) => (b === 'valfritt' ? 'Valfritt belopp' : `${Number(b).t
     <div class="belopp" data-grupp="manad" hidden={engang.length > 0}>
       {manad.map((v) => <button type="button" data-url={v.url} aria-pressed="false">{kr(v.belopp)}/mån</button>)}
     </div>
-    <p class="note" id="bidrag-betal">Du betalar med Swish, kort, Apple Pay eller Google Pay på nästa sida.</p>
+    <p class="note" id="bidrag-betal">Du betalar med kort, Apple Pay eller Google Pay på nästa sida.</p>
     <a class="knapp" id="bidrag-nasta" href="#" aria-disabled="true">{oppen ? 'Nästa' : 'Öppnar inom kort'}</a>
     <noscript>
       <ul>{[...engang, ...manad].filter((v) => v.url).map((v) => <li><a href={v.url}>{kr(v.belopp)}</a></li>)}</ul>
@@ -82,7 +82,7 @@ if (ruta) {
   ruta.querySelectorAll<HTMLButtonElement>('.seg button').forEach((t) => t.addEventListener('click', () => {
     ruta.querySelectorAll('.seg button').forEach((x) => x.setAttribute('aria-pressed', String(x === t)));
     grupper.forEach((g) => (g.hidden = g.dataset.grupp !== t.dataset.typ));
-    betal.textContent = t.dataset.typ === 'manad' ? 'Månadsbidrag betalas med kort. Du kan avsluta när du vill.' : 'Du betalar med Swish, kort, Apple Pay eller Google Pay på nästa sida.';
+    betal.textContent = t.dataset.typ === 'manad' ? 'Månadsbidrag betalas med kort. Du kan avsluta när du vill.' : 'Du betalar med kort, Apple Pay eller Google Pay på nästa sida.';
     valj(null);
   }));
   nasta.addEventListener('click', (e) => { if (nasta.hasAttribute('aria-disabled')) e.preventDefault(); });
