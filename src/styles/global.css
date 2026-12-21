@@ -267,7 +267,7 @@ dialog.forstoring .full{font:14px "Public Sans",system-ui,sans-serif;color:#fff}
 .ruta .unit{margin:4px 0 14px;font-weight:600}
 .siffror{margin:0;display:grid;gap:0}
 .siffror div{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid var(--line);font-size:15px}
-.siffror dt{color:var(--mute);min-width:0}.siffror dd{margin:0;font-weight:700;white-space:nowrap;text-align:right}
+.siffror dt{color:var(--mute);flex:1 1 0;min-width:0}.siffror dd{margin:0;font-weight:700;white-space:nowrap;text-align:right;flex:0 0 auto}
 .ruta-lank{margin:12px 0 0;font-size:15px}
 .ruta-ingress{margin:0 0 10px;color:var(--mute);font-size:15px}
 .pl-lista{list-style:none;margin:0;padding:0}
