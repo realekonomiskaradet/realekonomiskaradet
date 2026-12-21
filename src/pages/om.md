@@ -23,3 +23,7 @@ RER finansieras av uppdrag och frivilliga bidrag. [Anlita och stötta RER](/stot
 ### Bakom RER
 
 RER grundades av Erik Arnell 2026.
+
+### Kontakt
+
+[kontakt@realekonomiskaradet.se](mailto:kontakt@realekonomiskaradet.se)
