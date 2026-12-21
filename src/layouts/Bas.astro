@@ -1,4 +1,8 @@
 ---
+import '@fontsource/public-sans/400.css';
+import '@fontsource/public-sans/600.css';
+import '@fontsource/public-sans/700.css';
+import '@fontsource-variable/source-serif-4/opsz.css';
 import '../styles/global.css';
 
 interface Props {
@@ -27,8 +31,6 @@ const aktiv = (href: string) => sokvag.startsWith(href) || (href === '/kunskapsb
 <title>{fullTitel}</title>
 <meta name="description" content={beskrivning}>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
 </head>
 <body>
 <header class="top">
@@ -47,7 +49,7 @@ Realekonomiska rådet</a>
 </main>
 <footer class="band"><div class="wrap">
 <div><b>Realekonomiska rådet</b><br>realekonomiskaradet.se</div>
-<div>Oberoende tankesmedja. <a href="/stotta/" style="color:inherit">Anlita och stötta RER</a></div>
+<div>Oberoende tankesmedja. <a href="/stotta/" style="color:inherit">Anlita och stötta RER</a><br><a href="/integritet/" style="color:inherit">Integritetspolicy</a></div>
 </div></footer>
 <dialog class="forstoring" aria-label="Förstorad bild">
 <button type="button" class="stang" aria-label="Stäng">×</button>
