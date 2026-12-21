@@ -35,13 +35,13 @@ Mejl till kontakt@realekonomiskaradet.se används för att svara dig och för at
 
 Sajten använder inga kakor och spårar inte besökare. Räknarna sparar dina val i webbläsarens lokala lagring (localStorage), så att de finns kvar nästa gång du besöker sidan. Uppgifterna skickas inte till RER. Du tar bort dem genom att rensa webbplatsdata i webbläsaren.
 
-Cloudflare behandlar din IP-adress för att leverera sajten och skydda den mot angrepp. Sajten hämtar också typsnitt från Google Fonts, och då får Google din IP-adress. Den rättsliga grunden är RER:s berättigade intresse av att sajten fungerar och är säker.
+Cloudflare behandlar din IP-adress för att leverera sajten och skydda den mot angrepp. Sajten hämtar inget från andra webbplatser. Den rättsliga grunden är RER:s berättigade intresse av att sajten fungerar och är säker.
 
 ### Tjänster vi använder
 
 - **Stripe:** betalningar
 - **Cloudflare:** drift av sajten och vidarebefordran av e-post
-- **Google:** e-post och typsnitt
+- **Google:** e-post
 - **Brevo:** utskick av e-post från RER:s adresser
 
 Stripe, Cloudflare och Google kan föra över uppgifter till USA. Överföringarna sker med stöd av EU-kommissionens beslut om EU–US Data Privacy Framework och i övrigt med kommissionens standardavtalsklausuler. Brevo har sitt säte i Frankrike.
