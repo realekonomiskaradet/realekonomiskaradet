@@ -18,7 +18,7 @@ const xLank = f.kalla ?? f.original;
 <div class="band"><div class="wrap prose">
 {(f.sammanhang || f.bild) && (
   <div class="sammanhang">
-    {f.sammanhang && <p>{f.sammanhang}{xLank && <> <a href={xLank} rel="noopener">Se inlägget på X</a>.</>}</p>}
+    {f.sammanhang && <p>{f.sammanhang}{f.kommenterat && <> <a href={f.kommenterat.url} rel="noopener">{f.kommenterat.text}</a>.</>}{xLank && <> <a href={xLank} rel="noopener">Se inlägget på X</a>.</>}</p>}
     {f.bild && (
       <figure>
         {xLank ? <a href={xLank} rel="noopener"><img src={f.bild} alt={f.bildAlt ?? ''} loading="lazy"></a> : <img src={f.bild} alt={f.bildAlt ?? ''} loading="lazy">}
