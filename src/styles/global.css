@@ -228,7 +228,7 @@ a.knapp,.prose a.knapp{color:#fff}
 .belopp{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.belopp[hidden]{display:none}
 @media (min-width:560px){.belopp{grid-template-columns:repeat(4,1fr)}}
 .belopp button{font:inherit;font-weight:700;font-size:16px;white-space:nowrap;padding:0 6px;min-height:56px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);cursor:pointer}
-.belopp button.valfritt{grid-column:span 2;font-weight:600}
+.belopp button.valfritt{grid-column:1/-1;font-weight:600}
 .belopp button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
 .bidrag .knapp{width:100%;justify-content:center;margin-top:12px;font-size:18px}.bidrag .knapp[aria-disabled]{opacity:.5;cursor:not-allowed}
 .framlyft,.prose a.framlyft{color:var(--ink);font-family:"Public Sans",system-ui,sans-serif;font-size:16px}
