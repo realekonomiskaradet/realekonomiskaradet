@@ -81,7 +81,7 @@ Vattnet i reservoaren flödar genom ett rör till en turbin. Hjulets hastighet r
 
 När vattnet har drivit turbinen blir det någons inkomst och rinner tillbaka till reservoaren genom returröret. Samma liter kan därför driva turbinen många gånger, så länge den inte hålls kvar bakom sparventilen eller rinner ut genom avloppen.
 
-![Teckning av ett vattenkraftverk. Tre kranar märkta offentligt spenderande, export och privata krediter fyller en reservoar med finansiella tillgångar. Tre avlopp märkta skatt, import och amorteringar tömmer den. En sparventil styr flödet genom ett rör till en turbin märkt produktion. Det tomma utrymmet i röret är märkt efterfrågegap och arbetslöshet, och ett returrör leder vattnet tillbaka.](/bilder/publicerat/kraftverksmetaforen.jpg)
+![Schema över kraftverksmodellen. Kranarna offentligt spenderande (G), privata krediter (K) och export (X) går från staten, bankerna och utlandet till en reservoar av nominella finansiella tillgångar (M). Avloppen skatter (T), amorteringar (A) och import (IM) leder vatten ur reservoaren tillbaka till samma tre sektorer. Sparventilen (V) släpper vatten genom röret till turbinen. Flödet i röret är efterfrågan, MV = PY, och vattnets densitet är 1/P. Rörets diameter är produktionskapaciteten och det tomma utrymmet i röret är efterfrågegapet. Turbinens varvtal är produktionen (Y). Ett returrör för vattnet tillbaka till reservoaren som någons inkomst. Noter: Kranarna tillför vatten och avloppen tar vatten ur reservoaren. Nedskärningar är en kran som stängs, inte ett avlopp. Flödet beror både på ventilens öppning och på trycket bakom den. Nettotillgångarna ökar bara via G − T och X − IM. Vatten ur K motsvaras alltid av en lika stor skuld.](/bilder/publicerat/kraftverksmodellen.svg)
 
 ### Sparventilen
 
@@ -186,6 +186,8 @@ En vanlig uppfattning är att effektiviseringar sänker priserna och därmed ök
 Effektiviseringen kan dessutom minska flödet. En del av efterfrågan rinner ut genom importavloppet när tekniken köps utomlands. Vinsterna samlas hos ägare som redan har sina ventiler nästan stängda. En osäkrare arbetsmarknad får fler att dra åt sina ventiler. Röret vidgas alltså samtidigt som flödet minskar, och gapet växer från två håll.
 
 Ska ökad produktivitet bli något gott måste reservoaren fyllas på i takt med att röret vidgas och ventilen stängs. Räcker inte privata krediter och nettoexport återstår statens kran. Här möter produktivitetsparadoxen det finanspolitiska ramverkets paradox: ett ramverk som siktar på budgetbalans hindrar staten från att justera sina kranar när produktiviteten stiger.
+
+I en vanlig lågkonjunktur, när turbinhjulet saktar in, tillåter ramverket att skatteventilen släpper ut mindre och att spenderkranen öppnas mer, tills konjunkturen vänder. Men det gäller bara det som ramverket känner igen som konjunktur. Växer produktionen ändå, till exempel tack vare en stark export, samtidigt som röret vidgas för att varje arbetstimme ger mer, genom ny teknik eller för att företagen trimmar bort slack, ser det ut som att turbinhjulet snurrar som det ska. Det växande tomrummet i röret tolkas då inte som brist på vatten utan som ett problem med röret: arbetslösheten bedöms som strukturell. Underskottet som uppstår när fler blir arbetslösa räknas därför som strukturellt, och då ska det bort. Staten stryper sin kran just när röret behöver mer vatten.
 
 ### Det finanspolitiska ramverkets paradox
 

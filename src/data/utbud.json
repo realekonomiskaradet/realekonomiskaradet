@@ -1,9 +1,9 @@
 {
   "kalla": "SCB, arbetskraftsundersökningarna (AKU), tabell NAKUAkrUtbudM. Outnyttjat arbetskraftsutbud, 15–74 år. Genomsnitt för de senaste tolv månaderna, eftersom månadsvärdena inte är säsongrensade.",
-  "hamtad": "2026-12-08",
-  "period": "2025M11–2026M10",
-  "arbetslosa": 502375,
-  "undersysselsatta": 396742,
-  "latenta": 290325,
-  "totalt": 1189442
+  "hamtad": "2026-12-21",
+  "period": "2025M12–2026M11",
+  "arbetslosa": 501042,
+  "undersysselsatta": 400808,
+  "latenta": 293175,
+  "totalt": 1195025
 }
