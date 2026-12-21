@@ -230,3 +230,13 @@ a.knapp,.prose a.knapp{color:#fff}
 .belopp button.valfritt{grid-column:span 2;font-weight:600}
 .belopp button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
 .bidrag .knapp{width:100%;justify-content:center;margin-top:12px;font-size:18px}.bidrag .knapp[aria-disabled]{opacity:.5;cursor:not-allowed}
+
+.kan-forstoras{cursor:zoom-in}
+dialog.forstoring{padding:0;border:0;background:transparent;max-width:none;max-height:none;width:100vw;height:100vh;margin:0}
+dialog.forstoring::backdrop{background:rgba(8,20,24,.86)}
+dialog.forstoring[open]{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px}
+dialog.forstoring .ram{width:96vw;height:86vh;display:flex;align-items:center;justify-content:center}
+dialog.forstoring img{width:100%;height:100%;object-fit:contain;cursor:zoom-out}
+@media (max-width:700px){dialog.forstoring .ram{width:100vw;height:auto;max-height:80vh;overflow:auto;justify-content:flex-start;-webkit-overflow-scrolling:touch}dialog.forstoring img{width:auto;height:auto;max-height:none;min-width:1000px;object-fit:fill}}
+dialog.forstoring .stang{position:fixed;top:10px;right:14px;font:400 34px/1 system-ui,sans-serif;color:#fff;background:none;border:0;cursor:pointer;padding:4px 10px}
+dialog.forstoring .full{font:14px "Public Sans",system-ui,sans-serif;color:#fff}
