@@ -296,6 +296,7 @@ dialog.forstoring .full{font:14px "Public Sans",system-ui,sans-serif;color:#fff}
 .siffror dt{color:var(--mute);flex:1 1 0;min-width:0}.siffror dd{margin:0;font-weight:700;white-space:nowrap;text-align:right;flex:0 0 auto}
 .ruta-lank{margin:12px 0 0;font-size:15px}
 .ruta-ingress{margin:0 0 10px;color:var(--mute);font-size:15px}
+.ruta-not{margin:12px 0 0;color:var(--mute);font-size:13px;line-height:1.5}
 .pl-lista{list-style:none;margin:0;padding:0}
 .pl-lista li{display:flex;justify-content:space-between;gap:10px;align-items:baseline;padding:7px 0;border-top:1px solid var(--line);font-size:15px}
 .overrubrik{margin:0 0 6px;font-size:14px;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
