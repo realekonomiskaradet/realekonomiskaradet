@@ -7,6 +7,9 @@ kommenterat:
   text: Läs ledaren
   url: https://www.expressen.se/ledare/gunnar-wetterberg/nu-smulas-grunden-till-valfarden-sonder/
 kalla: https://x.com/ArnellOErik/status/2134214468250861634
+bild: /bilder/publicerat/2026-12-19-wetterberg.jpg
+bildAlt: Porträtt av Gunnar Wetterberg.
+bildtext: "Gunnar Wetterberg. Foto: Viktor Fremling, pressbild från gunnarwetterberg.se."
 datum: 2026-12-19
 ---
 
