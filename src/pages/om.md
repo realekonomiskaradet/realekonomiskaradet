@@ -1,8 +1,10 @@
 ---
 layout: ../layouts/Sida.astro
 titel: Om Realekonomiska rådet
-ingress: Realekonomiska rådet (RER) är en oberoende tankesmedja. RER är ingen myndighet och har ingen koppling till något parti.
+ingress: "I dag är det budgetreglerna som sätter gränsen för vad Sverige gör, inte arbetskraften, materialen och energin. Realekonomiska rådet (RER) granskar vad det leder till: hur mycket arbetstid som går förlorad och vilka behov som inte blir tillgodosedda. Vi förklarar hur det har blivit så och visar hur den ekonomiska politiken kan läggas om. RER skriver rapporter och artiklar och deltar i debatten utifrån ramverket, en verklighetsbaserad modell av hur ekonomin fungerar."
 ---
+
+RER är en oberoende tankesmedja. RER är ingen myndighet och har ingen koppling till något parti.
 
 ### Uppdrag
 
