@@ -13,11 +13,11 @@ const { titel, beskrivning = 'Från siffror till verklighet. Realekonomiska råd
 const fullTitel = titel ? `${titel} – Realekonomiska rådet` : 'Realekonomiska rådet';
 const sokvag = Astro.url.pathname;
 const meny = [
-  ['/ramverket/', 'Ramverket'],
-  ['/resursmonitor/', 'Resursmonitor'],
   ['/publicerat/', 'Publicerat'],
-  ['/kunskapsbank/', 'Kunskapsbank'],
+  ['/resursmonitor/', 'Resursmonitor'],
   ['/policylab/', 'Policylab'],
+  ['/kunskapsbank/', 'Kunskapsbank'],
+  ['/ramverket/', 'Ramverket'],
   ['/om/', 'Om RER'],
 ];
 // Faktasidorna hör till Kunskapsbanken.

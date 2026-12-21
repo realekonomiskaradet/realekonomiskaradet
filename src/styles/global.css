@@ -249,3 +249,30 @@ dialog.forstoring img{width:100%;height:100%;object-fit:contain;cursor:zoom-out}
 @media (max-width:700px){dialog.forstoring .ram{width:100vw;height:auto;max-height:80vh;overflow:auto;justify-content:flex-start;-webkit-overflow-scrolling:touch}dialog.forstoring img{width:auto;height:auto;max-height:none;min-width:1000px;object-fit:fill}}
 dialog.forstoring .stang{position:fixed;top:10px;right:14px;font:400 34px/1 system-ui,sans-serif;color:#fff;background:none;border:0;cursor:pointer;padding:4px 10px}
 dialog.forstoring .full{font:14px "Public Sans",system-ui,sans-serif;color:#fff}
+/* Startsidan: publicerat till vänster, Resursmonitor och Policylab till höger */
+.startgrid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(280px,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+@media (max-width:860px){.startgrid{grid-template-columns:1fr}}
+.startpub h2,.ruta h2{margin:0 0 12px;font-size:22px}
+.publista{list-style:none;margin:0 0 16px;padding:0}
+.publista li{padding:16px 0;border-top:1px solid var(--line)}
+.publista li:first-child{border-top:0;padding-top:4px}
+.publista .meta{display:flex;gap:10px;align-items:center;font-size:14px;color:var(--mute)}
+.publista h3{margin:6px 0 4px;font-size:20px;line-height:1.3}
+.publista h3 a{text-decoration:none;color:inherit}.publista h3 a:hover{text-decoration:underline}
+.publista p{margin:0;color:var(--mute);max-width:62ch}
+.startsida-hoger{display:grid;gap:20px}
+.ruta{background:var(--soft);border-top:4px solid var(--main);border-radius:4px;padding:18px 20px}
+.ruta h2 a{color:inherit;text-decoration:none}.ruta h2 a:hover{text-decoration:underline}
+.ruta .big{font-size:clamp(40px,5vw,56px);font-weight:700;line-height:1;color:var(--acc)}
+.ruta .unit{margin:4px 0 14px;font-weight:600}
+.siffror{margin:0;display:grid;gap:0}
+.siffror div{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid var(--line);font-size:15px}
+.siffror dt{color:var(--mute);flex:1 1 0;min-width:0}.siffror dd{margin:0;font-weight:700;white-space:nowrap;text-align:right;flex:0 0 auto}
+.ruta-lank{margin:12px 0 0;font-size:15px}
+.ruta-ingress{margin:0 0 10px;color:var(--mute);font-size:15px}
+.pl-lista{list-style:none;margin:0;padding:0}
+.pl-lista li{display:flex;justify-content:space-between;gap:10px;align-items:baseline;padding:7px 0;border-top:1px solid var(--line);font-size:15px}
+.overrubrik{margin:0 0 6px;font-size:14px;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.overrubrik a{text-decoration:none;color:var(--mute)}
+.startom h2{margin:0 0 10px}.startom .lead{margin:0;opacity:1}
+.startom{border-bottom:1px solid rgba(255,255,255,.18)}
