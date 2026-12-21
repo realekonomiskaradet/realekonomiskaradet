@@ -39,7 +39,7 @@ const forslag = Object.entries(pfiler)
       <li>
         <div class="meta"><span class="tag">{typ(t.typ).namn}</span> <time datetime={t.datum}>{datum(t.datum)}</time></div>
         <h3><a href={t.externLank ?? t.url}>{t.titel}</a></h3>
-        {t.ingress && <p>{t.ingress}</p>}
+        {(t.ingress ?? t.sammanhang) && <p>{t.ingress ?? t.sammanhang}</p>}
       </li>
     ))}
   </ol>
