@@ -18,7 +18,7 @@ Alla siffror hämtas från öppna källor och redovisas med metod. Fel rättas �
 
 ### Finansiering
 
-RER finansieras av frivilliga bidrag. [Stötta RER](/stotta/). Allt innehåll är gratis och fritt att citera med angiven källa. Ingen givare får ge mer än ett fastställt tak per år. RER tar inte emot pengar från politiska partier. Bidrag från organisationer redovisas med namn. Antalet givare och den totala summan redovisas varje år.
+RER finansieras av uppdrag och frivilliga bidrag. [Anlita och stötta RER](/stotta/). Allt innehåll är gratis och fritt att citera med angiven källa. Ingen givare får ge mer än ett fastställt tak per år. RER tar inte emot bidrag från politiska partier, men partier kan anlita RER för uppdrag på samma villkor som andra. Uppdragsgivare och organisationer som ger bidrag redovisas med namn. Antalet givare och den totala summan redovisas varje år.
 
 ### Bakom RER
 

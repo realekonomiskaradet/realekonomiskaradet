@@ -225,11 +225,20 @@ nav a.stotta{background:var(--acc);color:#fff;margin-left:6px}nav a.stotta:hover
 a.knapp,.prose a.knapp{color:#fff}
 .knapp{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;border-radius:6px;background:var(--acc);color:#fff;font-weight:700;text-decoration:none}
 .bidrag{max-width:520px;background:var(--soft);border-radius:8px;padding:clamp(18px,3vw,28px);margin-bottom:32px}
-.belopp{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.belopp[hidden]{display:none}
-.belopp button{font:inherit;font-weight:700;font-size:17px;min-height:56px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);cursor:pointer}
-.belopp button.valfritt{grid-column:span 2;font-weight:600}
+.belopp{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.belopp[hidden]{display:none}
+@media (min-width:560px){.belopp{grid-template-columns:repeat(4,1fr)}}
+.belopp button{font:inherit;font-weight:700;font-size:16px;white-space:nowrap;padding:0 6px;min-height:56px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);cursor:pointer}
+.belopp button.valfritt{grid-column:1/-1;font-weight:600}
 .belopp button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
 .bidrag .knapp{width:100%;justify-content:center;margin-top:12px;font-size:18px}.bidrag .knapp[aria-disabled]{opacity:.5;cursor:not-allowed}
+.framlyft,.prose a.framlyft{color:var(--ink);font-family:"Public Sans",system-ui,sans-serif;font-size:16px}
+.framlyft{display:grid;grid-template-columns:minmax(0,220px) 1fr;gap:20px;align-items:center;max-width:76ch;margin:24px 0 8px;padding:16px;border:1px solid var(--line,#ddd);border-left:4px solid var(--acc);border-radius:4px;text-decoration:none;color:inherit}
+.framlyft img{width:100%;height:auto;display:block;border-radius:2px;background:#fff}
+.framlyft strong{display:block;font-size:20px;margin-bottom:4px;color:var(--main)}
+.framlyft:hover strong{text-decoration:underline}
+@media (max-width:600px){.framlyft{grid-template-columns:1fr}}
+.uppdrag{columns:2;column-gap:32px;padding-left:20px}
+@media (max-width:600px){.uppdrag{columns:1}}
 
 .kan-forstoras{cursor:zoom-in}
 dialog.forstoring{padding:0;border:0;background:transparent;max-width:none;max-height:none;width:100vw;height:100vh;margin:0}
