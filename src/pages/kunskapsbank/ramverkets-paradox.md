@@ -18,7 +18,7 @@ Från reservoaren rinner vattnet genom en sparventil och ett rör till en turbin
 
 ### Staten skapar viljan att spara kronor
 
-Kronan är statens valuta, och staten är ensam om att ge ut den. Skatterna ska betalas i kronor, så alla som ska betala skatt behöver skaffa kronor. Det är skatteplikten som skapar efterfrågan på kronan. Staten måste därför tillföra kronorna innan de kan betalas tillbaka i skatt.
+Kronan är statens valuta, och staten är ensam om att ge ut den. Skatterna ska betalas i kronor, så alla som ska betala skatt behöver skaffa kronor. Det är skatteplikten som skapar efterfrågan på kronan.
 
 Vi vill dock inte bara betala skatt. Vi vill också hålla kvar kronor: hushållen behöver en buffert för oväntade utgifter, fabriken sparar till en ny maskin och butiken behöver en växelkassa. I kraftverket är det sparventilen. Ju mer vi vill spara, desto hårdare drar vi åt den.
 
@@ -34,7 +34,7 @@ Behovet av nytt vatten är dessutom ständigt. Vattnet samlas varv för varv hos
 
 ### Ramverket plomberar statens kran
 
-Staten kräver att vi betalar skatt i kronor och uppmuntrar oss att spara. Skatterna kan bara betalas med kronor som staten själv har betalat ut. Önskan att spara kan bara tillgodoses på tre sätt: genom offentliga underskott, genom att någon annan skuldsätter sig eller genom ett exportöverskott, där vi skickar frukten av vårt arbete och våra naturresurser utomlands för andra att avnjuta. Av de tre är underskottet det enda som staten kan justera direkt och medvetet.
+Staten kräver att vi betalar skatt i kronor och uppmuntrar oss att spara. Önskan att spara kan bara tillgodoses på tre sätt: genom offentliga underskott, genom att någon annan skuldsätter sig eller genom ett exportöverskott, där vi skickar frukten av vårt arbete och våra naturresurser utomlands för andra att avnjuta. Av de tre är underskottet det enda som staten kan justera direkt och medvetet.
 
 Det finanspolitiska ramverket har ett mål för den offentliga sektorns budgetsaldo. Tidigare var målet ett överskott. Från 2027 ska budgeten vara i balans över en konjunkturcykel. Till det kommer ett utgiftstak och ett skuldankare, ett riktmärke på 35 procent av BNP för den offentliga skulden.
 
