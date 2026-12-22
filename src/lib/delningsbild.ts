@@ -70,17 +70,6 @@ export const kort: Record<string, () => Nod> = {
       h('div', { fontSize: 64, fontWeight: 700, lineHeight: 1.1 }, 'Från siffror till verklighet'),
       h('div', { marginTop: 70 }, siffra(150)),
     ),
-  'vem-ansvarar': () =>
-    ram(
-      h('div', { fontSize: 52, fontWeight: 700, lineHeight: 1.1, marginBottom: 28 }, 'Vem ansvarar för sysselsättningen?'),
-      h('div', { flexDirection: 'column' },
-        rad('Riksbanken', 'Låg och stabil inflation'),
-        rad('Finanspolitiken', 'Balans över en konjunkturcykel'),
-        rad('Sysselsättningen', 'Inget mål', true)),
-      h('div', { marginTop: 28, alignItems: 'baseline' },
-        h('div', { fontSize: 72, fontWeight: 700, color: ACC, marginRight: 20 }, glapp()),
-        h('div', { fontSize: 30 }, 'arbetstimmar går förlorade varje arbetsdag')),
-    ),
   produktivitetsparadoxen: () =>
     ram(
       h('div', { fontSize: 50, fontWeight: 700, lineHeight: 1.1, marginBottom: 24 }, 'Produktivitetsparadoxen'),
@@ -92,6 +81,17 @@ export const kort: Record<string, () => Nod> = {
       h('div', { alignItems: 'baseline', marginTop: 6 },
         h('div', { fontSize: 50, fontWeight: 700, color: ACC, marginRight: 16 }, glapp()),
         h('div', { fontSize: 25 }, 'arbetstimmar går förlorade varje arbetsdag')),
+    ),
+  'vem-ansvarar': () =>
+    ram(
+      h('div', { fontSize: 52, fontWeight: 700, lineHeight: 1.1, marginBottom: 28 }, 'Vem ansvarar för sysselsättningen?'),
+      h('div', { flexDirection: 'column' },
+        rad('Riksbanken', 'Låg och stabil inflation'),
+        rad('Finanspolitiken', 'Balans över en konjunkturcykel'),
+        rad('Sysselsättningen', 'Inget mål', true)),
+      h('div', { marginTop: 28, alignItems: 'baseline' },
+        h('div', { fontSize: 72, fontWeight: 700, color: ACC, marginRight: 20 }, glapp()),
+        h('div', { fontSize: 30 }, 'arbetstimmar går förlorade varje arbetsdag')),
     ),
   'ramverkets-paradox': () =>
     ram(
