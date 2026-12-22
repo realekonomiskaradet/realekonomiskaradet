@@ -24,11 +24,11 @@ Vi vill dock inte bara betala skatt. Vi vill också hålla kvar kronor: hushåll
 
 Politiken förstärker den viljan. Pensionssystemet bygger på att en del av lönen sparas, amorteringskravet får hushållen att betala av på sina bolån och skattereglerna gynnar sparande på investeringssparkonto. Staten driver alltså fram en stor efterfrågan på sina egna kronor.
 
-### Bara två kranar kan fylla på sparandet
+### Bara två kranar kan öka nettosparandet
 
-Bankernas krediter tillför vatten, men varje krona i bankpengar motsvaras av ett lån som någon annan ska betala tillbaka. Bankpengar är fordringar på kronor, och de ökar inte vårt samlade nettosparande. Det kan bara öka på två sätt: genom att staten betalar ut mer än den tar in i skatt, eller genom att vi säljer mer till utlandet än vi köper därifrån.
+Alla tre kranarna tillför vatten och kan öka sparandet. Men varje krona i bankpengar motsvaras av ett lån som någon annan ska betala tillbaka. Bankpengar är fordringar på kronor, och de ökar inte vårt inhemska nettosparande. Det kan bara öka på två sätt: genom att staten betalar ut mer än den tar in i skatt, eller genom att vi säljer mer till utlandet än vi köper därifrån.
 
-Vill hushåll och företag spara mer än vad de två kranarna tillför, drar de åt sparventilen. Flödet i röret minskar, försäljningen faller, produktionen avtar och arbetslösheten stiger. Den enes sparande är den andres förlorade inkomst, och den som förlorar sin inkomst kan inte spara. Försöket att spara mer leder därför till lägre produktion, inte till mer sparande. Det är sparandets paradox.
+Vill hushåll och företag nettospara mer än vad de två kranarna tillför, drar de åt sparventilen. Flödet i röret minskar, försäljningen faller, produktionen avtar och arbetslösheten stiger. Den enes sparande är den andres förlorade inkomst, och den som förlorar sin inkomst kan inte spara. Försöket att spara mer leder därför till lägre produktion, inte till mer sparande. Det är sparandets paradox.
 
 Behovet av nytt vatten är dessutom ständigt. Vattnet samlas varv för varv hos dem som redan har sina ventiler nästan stängda, genom vinster, avkastning och höga inkomster. Den samlade ventilen dras åt även när ingen enskild har ändrat sitt beteende. Ska turbinen hålla farten måste reservoaren fyllas på hela tiden.
 
@@ -36,7 +36,7 @@ Behovet av nytt vatten är dessutom ständigt. Vattnet samlas varv för varv hos
 
 Det finanspolitiska ramverket har ett mål för den offentliga sektorns budgetsaldo. Tidigare var målet ett överskott. Från 2027 ska budgeten vara i balans över en konjunkturcykel. Till det kommer ett utgiftstak och ett skuldankare, ett riktmärke på 35 procent av BNP för den offentliga skulden.
 
-En budget i balans betyder att staten tillför precis så många kronor som behövs för att betala skatterna, och inte fler. Önskan att spara måste då tillgodoses av privata lån eller av ett exportöverskott. Räcker inte vår egen aptit på en riskabel privat skuldsättning och utlandets aptit på våra varor och tjänster, blir arbetslösheten ett faktum.
+En budget i balans betyder att staten tillför precis så många kronor som behövs för att betala skatterna, och inte fler. Önskan att spara måste då tillgodoses av privata lån eller av ett exportöverskott, och bara exportöverskottet ökar det inhemska nettosparandet. Räcker inte vår egen aptit på en riskabel privat skuldsättning och utlandets aptit på våra varor och tjänster, blir arbetslösheten ett faktum.
 
 Det är ramverkets paradox. Staten hindrar sig själv från att tillgodose den efterfrågan på kronor som staten själv har skapat.
 
@@ -56,7 +56,7 @@ Och ingenting har vunnits. Statens underskott kan aldrig minska statens förmåg
 
 ### Vad betyder det?
 
-Om målet är full sysselsättning behövs offentliga underskott även i högkonjunktur, så länge hushåll och företag vill spara mer än vad exporten tillför. Hur stora underskotten ska vara avgörs inte av en siffra i budgeten. Det avgörs av om röret är fullt: av arbetslösheten och av om priserna börjar stiga för att efterfrågan slår i taket.
+Om målet är full sysselsättning behövs offentliga underskott även i högkonjunktur, så länge hushåll och företag vill nettospara mer än vad exporten tillför. Hur stora underskotten ska vara avgörs inte av en siffra i budgeten. Det avgörs av om röret är fullt: av arbetslösheten och av om priserna börjar stiga för att efterfrågan slår i taket.
 
 Politiker och nationalekonomer tänker för lite på att balansera efterfrågan och för mycket på att balansera statsfinanserna.
 
