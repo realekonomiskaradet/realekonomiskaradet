@@ -6,7 +6,7 @@ tillbaka: ["/kunskapsbank/", "Kunskapsbank"]
 delningsbild: /delning/ramverkets-paradox.png
 ---
 
-![Det finanspolitiska ramverkets paradox. Staten uppmuntrar sparande: Staten tros behöva låna det vi sparar, investeringar tros kräva sparande och privat förmögenhet tros avlasta staten. Därför uppmuntras vi att spara: pension, amorteringskrav, ISK. Men staten vägrar tillgodose det: Staten ger ut valutan och kan tillgodose sparandet utan att någon skuldsätter sig och utan att vi skickar reala resurser utomlands. Men ramverket kräver budget i balans. När privata skulder och export inte räcker faller efterfrågan och jobben försvinner.](/delning/ramverkets-paradox.png)
+![Det finanspolitiska ramverkets paradox. Staten uppmuntrar sparande: Staten tros behöva låna det vi sparar, investeringar tros kräva sparande och privat förmögenhet tros avlasta staten. Därför drivs sparandet på: pension, ISK, nedmonterade skyddsnät. Men staten vägrar tillgodose det: Staten ger ut valutan och kan tillgodose sparandet utan att någon skuldsätter sig och utan att vi skickar reala resurser utomlands. Men ramverket kräver budget i balans. När privata skulder och export inte räcker faller efterfrågan och jobben försvinner.](/delning/ramverkets-paradox.png)
 
 ### Föreställningen: sparandet kommer först
 
@@ -20,7 +20,7 @@ Staten lånar inte ur en pool av redan existerande pengar, utan statens betalnin
 
 ### Paradoxen: staten vägrar tillgodose det sparande den uppmuntrar
 
-Hushåll och företag vill redan av egen kraft spara en del av sina inkomster. Genom skatter och övrig politik driver staten på den önskan ytterligare: pensionssystemet bygger på att en del av lönen sparas, amorteringskravet får hushållen att betala av på sina bolån och skattereglerna gynnar sparande på investeringssparkonto.
+Hushåll och företag vill redan av egen kraft spara en del av sina inkomster. Genom skatter och övrig politik driver staten på den önskan ytterligare: pensionssystemet bygger på att en del av lönen sparas, skattereglerna gynnar sparande på investeringssparkonto, och när de sociala skyddsnäten monteras ned måste vi själva spara för att klara sjukdom och arbetslöshet.
 
 Den som sparar lägger inte hela sin inkomst på varor och tjänster. Efterfrågan faller därför om sparandet inte tillgodoses, och det kan bara ske från tre källor: offentliga underskott, att någon annan skuldsätter sig eller ett exportöverskott. Underskottet är den enda av dem som staten kan justera direkt och medvetet.
 

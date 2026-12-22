@@ -85,7 +85,7 @@ export const kort: Record<string, () => Nod> = {
     ram(
       h('div', { fontSize: 50, fontWeight: 700, lineHeight: 1.1, marginBottom: 24 }, 'Det finanspolitiska ramverkets paradox'),
       h('div', { alignItems: 'stretch' },
-        halva('Staten uppmuntrar sparande', 'Staten tros behöva låna det vi sparar, investeringar tros kräva sparande och privat förmögenhet tros avlasta staten. Därför uppmuntras vi att spara: pension, amorteringskrav, ISK.'),
+        halva('Staten uppmuntrar sparande', 'Staten tros behöva låna det vi sparar, investeringar tros kräva sparande och privat förmögenhet tros avlasta staten. Därför drivs sparandet på: pension, ISK, nedmonterade skyddsnät.'),
         h('div', { width: 88, alignItems: 'center', justifyContent: 'center', fontSize: 30, fontWeight: 700 }, 'men'),
         halva('Staten vägrar tillgodose det', 'Staten ger ut valutan och kan tillgodose sparandet utan att någon skuldsätter sig och utan att vi skickar reala resurser utomlands. Men ramverket kräver budget i balans.', true)),
       h('div', { fontSize: 25, marginTop: 18, lineHeight: 1.3 }, 'När privata skulder och export inte räcker faller efterfrågan och jobben försvinner.'),
