@@ -5,11 +5,13 @@ const { frontmatter } = Astro.props;
 const titel = frontmatter?.titel ?? '';
 const ingress = frontmatter?.ingress;
 const tillbaka = frontmatter?.tillbaka;
+// Ett ord på över 20 tecken får inte plats på en mobil i vanlig rubrikstorlek.
+const langtOrd = titel.split(' ').some((ord: string) => ord.length > 20);
 ---
 <Bas titel={titel} beskrivning={ingress} bild={frontmatter?.delningsbild}>
 <div class="sub"><div class="band"><div class="wrap">
 {tillbaka && <a class="back" href={tillbaka[0]}>← {tillbaka[1]}</a>}
-<h1>{titel}</h1>
+<h1 class:list={{ 'langt-ord': langtOrd }}>{titel}</h1>
 {ingress && <p class="lead" style="opacity:1;margin:0">{ingress}</p>}
 </div></div></div>
 <div class="band"><div class="wrap prose">
