@@ -80,22 +80,22 @@ export const kort: Record<string, () => Nod> = {
   'ramverkets-paradox': () =>
     ram(
       h('div', { fontSize: 42, fontWeight: 700, lineHeight: 1.1 }, 'Det finanspolitiska ramverkets paradox'),
-      h('div', { fontSize: 25, marginTop: 8, marginBottom: 20, opacity: 0.9 }, 'Staten skapar en vilja att spara, men förbjuder sig själv att tillgodose den.'),
+      h('div', { fontSize: 25, marginTop: 8, marginBottom: 20, opacity: 0.9 }, 'Staten uppmuntrar oss att spara, men förbjuder sig själv att tillgodose sparandet.'),
       h('div', { alignItems: 'stretch' },
-        kolumn('1', 'Vi vill spara', [
+        kolumn('1', 'Vi vill spara pengar', [
           ['Buffertar, pension och nya maskiner', false],
-          ['Politiken förstärker viljan', false],
+          ['Politiken uppmuntrar mer: pension, amorteringskrav, ISK', false],
         ]),
         pil(),
-        kolumn('2', 'Tre sätt att tillgodose sparandet', [
-          ['Offentliga underskott', false],
-          ['Att någon annan skuldsätter sig', false],
-          ['Exportöverskott', false],
+        kolumn('2', 'Tre källor kan tillgodose sparandet', [
+          ['Exportöverskott: beror på utlandet', false],
+          ['Krediter: beror på att någon vill låna', false],
+          ['Offentligt underskott: den enda som går att justera', true],
         ]),
         pil(),
-        kolumn('3', 'Ramverket låser det enda verktyget', [
+        kolumn('3', 'Ramverket låser den justerbara källan', [
           ['Budget i balans över en konjunkturcykel', true],
-          ['Räcker inte de andra två faller produktionen', false],
+          ['Räcker inte export och krediter faller produktionen', false],
           [`${glapp()} arbetstimmar går förlorade varje arbetsdag`, true],
         ], true)),
     ),
