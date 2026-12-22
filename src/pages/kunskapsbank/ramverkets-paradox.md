@@ -22,7 +22,7 @@ Staten lånar inte ur en pool av redan existerande pengar, utan statens betalnin
 
 Hushåll och företag vill redan av egen kraft spara en del av sina inkomster. Genom skatter och övrig politik driver staten på den önskan ytterligare: pensionssystemet bygger på att en del av lönen sparas, skattereglerna gynnar sparande på investeringssparkonto, och när de sociala skyddsnäten monteras ned måste vi själva spara för att klara sjukdom och arbetslöshet.
 
-Den som sparar lägger inte hela sin inkomst på varor och tjänster. Efterfrågan faller därför om sparandet inte tillgodoses, och det kan bara ske från tre källor: offentliga underskott, att någon annan skuldsätter sig eller ett exportöverskott. Underskottet är den enda av dem som staten kan justera direkt och medvetet.
+Den som sparar lägger inte hela sin inkomst på varor och tjänster. Efterfrågan kan ändå hållas uppe om någon annan samtidigt sparar mindre, men då har vi tillsammans inte sparat mer. Vill vi öka det samlade sparandet utan att efterfrågan faller måste nya finansiella tillgångar tillföras, och de kan bara komma från tre källor: offentliga underskott, att någon skuldsätter sig eller ett exportöverskott. Underskottet är den enda av dem som staten kan justera direkt och medvetet.
 
 Staten ger dessutom ut valutan och kan därför förse ekonomin med sparande utan att någon av oss behöver skuldsätta sig, och utan att vi behöver skicka våra reala resurser utomlands. Men från 2027 kräver ramverket att den offentliga sektorns budget ska vara i balans över en konjunkturcykel, och dessförinnan var målet till och med ett överskott.
 
