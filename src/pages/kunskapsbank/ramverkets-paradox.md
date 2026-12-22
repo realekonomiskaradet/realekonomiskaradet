@@ -10,7 +10,7 @@ delningsbild: /delning/ramverkets-paradox.png
 
 ### Ekonomin som ett kraftverk
 
-För att se paradoxen hjälper det att tänka på ekonomin som ett vattenkraftverk. Vattnet i reservoaren är våra samlade finansiella tillgångar: kronor och fordringar på kronor. Reservoaren fylls på genom tre kranar, de offentliga utgifterna, bankernas krediter och exporten. Den töms genom tre avlopp, skatterna, amorteringarna och importen.
+För att se paradoxen hjälper det att tänka på ekonomin som ett vattenkraftverk. Vattnet i reservoaren är våra samlade nominella finansiella tillgångar: valuta och fordringar på valuta. Reservoaren fylls på genom tre kranar, de offentliga utgifterna, bankernas krediter och exporten. Den töms genom tre avlopp, skatterna, amorteringarna och importen.
 
 Från reservoaren rinner vattnet genom en sparventil och ett rör till en turbin. Flödet i röret är efterfrågan, och turbinens fart är produktionen. Rörets diameter är vad vi kan producera med den arbetskraft, teknik och de naturtillgångar vi har. Det utrymme i röret som vattnet inte fyller är outnyttjad kapacitet: människor utan arbete och maskiner som står stilla. När vattnet har drivit turbinen blir det någons inkomst och rinner tillbaka till reservoaren.
 
