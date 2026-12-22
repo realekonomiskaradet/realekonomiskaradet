@@ -6,7 +6,7 @@ tillbaka: ["/kunskapsbank/", "Kunskapsbank"]
 delningsbild: /delning/sparandets-paradox.png
 ---
 
-![Sparandets paradox. En sparar mer: Anna slutar gå på restaurang och sparar 3 000 kronor mer. Restaurangen förlorar 3 000 kronor i inkomst. Alla försöker spara mer: Försäljningen minskar, produktionen avtar och arbetslösheten stiger. Med lägre inkomster blir det svårare att spara. Den enes sparande är den andres förlorade inkomst. Ska vi tillsammans kunna spara mer måste nya finansiella tillgångar tillföras.](/delning/sparandets-paradox.png)
+![Sparandets paradox i tre led. Någon sparar mer och köper därför mindre av andra. Andra förlorar inkomst: Produktionen minskar och jobb försvinner. Då kan de spara mindre: Lägre inkomst ger mindre att spara av. Försöket att spara mer leder till lägre produktion, inte till mer totalt sparande.](/delning/sparandets-paradox.png)
 
 ### Den enes sparande är den andres förlorade inkomst
 

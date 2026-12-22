@@ -64,6 +64,17 @@ const halva = (rubrik: string, text: string, markera = false) =>
     h('div', { fontSize: 30, fontWeight: 700, lineHeight: 1.2, color: markera ? ACC : ON }, rubrik),
     h('div', { fontSize: 23, lineHeight: 1.32, marginTop: 8 }, text));
 
+// Led i en orsakskedja, med pil emellan.
+const lank = (rubrik: string, text: string, markera = false) =>
+  h('div', { width: 312, flexDirection: 'column', background: 'rgba(242,248,249,.08)', borderRadius: 12, padding: '18px 20px 22px', borderTop: `6px solid ${markera ? ACC : ON}` },
+    h('div', { fontSize: 32, fontWeight: 700, lineHeight: 1.2, color: markera ? ACC : ON }, rubrik),
+    h('div', { fontSize: 26, lineHeight: 1.3, marginTop: 10 }, text));
+
+const PIL = `<svg xmlns="http://www.w3.org/2000/svg" width="36" height="28" viewBox="0 0 36 28"><path d="M2 14h30M21 3l11 11-11 11" fill="none" stroke="${ON}" stroke-width="4"/></svg>`;
+const pil = () =>
+  h('div', { width: 60, alignItems: 'center', justifyContent: 'center' },
+    { type: 'img', props: { src: `data:image/svg+xml;base64,${Buffer.from(PIL).toString('base64')}`, width: 36, height: 28 } });
+
 export const kort: Record<string, () => Nod> = {
   standard: () =>
     ram(
@@ -83,13 +94,14 @@ export const kort: Record<string, () => Nod> = {
     ),
   'sparandets-paradox': () =>
     ram(
-      h('div', { fontSize: 56, fontWeight: 700, lineHeight: 1.1, marginBottom: 28 }, 'Sparandets paradox'),
+      h('div', { fontSize: 60, fontWeight: 700, lineHeight: 1.1, marginBottom: 30 }, 'Sparandets paradox'),
       h('div', { alignItems: 'stretch' },
-        halva('En sparar mer', 'Anna slutar gå på restaurang och sparar 3 000 kronor mer. Restaurangen förlorar 3 000 kronor i inkomst.'),
-        h('div', { width: 88, alignItems: 'center', justifyContent: 'center', fontSize: 30, fontWeight: 700 }, 'men'),
-        halva('Alla försöker spara mer', 'Försäljningen minskar, produktionen avtar och arbetslösheten stiger. Med lägre inkomster blir det svårare att spara.', true)),
-      h('div', { fontSize: 38, fontWeight: 700, color: ACC, marginTop: 30, lineHeight: 1.2 }, 'Den enes sparande är den andres förlorade inkomst.'),
-      h('div', { fontSize: 25, marginTop: 10, lineHeight: 1.3 }, 'Ska vi tillsammans kunna spara mer måste nya finansiella tillgångar tillföras.'),
+        lank('Någon sparar mer', 'och köper därför mindre av andra.'),
+        pil(),
+        lank('Andra förlorar inkomst', 'Produktionen minskar och jobb försvinner.'),
+        pil(),
+        lank('Då kan de spara mindre', 'Lägre inkomst ger mindre att spara av.', true)),
+      h('div', { fontSize: 40, fontWeight: 700, marginTop: 30, lineHeight: 1.2 }, 'Försöket att spara mer leder till lägre produktion, inte till mer totalt sparande.'),
     ),
   'ramverkets-paradox': () =>
     ram(
