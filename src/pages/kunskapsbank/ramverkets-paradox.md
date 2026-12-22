@@ -26,10 +26,6 @@ Det är ramverkets paradox: staten skapar en vilja att spara, men förbjuder sig
 
 *Källa: regeringens skrivelse 2025/26:76, Det finanspolitiska ramverket.*
 
-### Skuldsättning och export har ett pris
-
-Det är inte ens önskvärt att låta skuldsättningen och exporten bära så mycket som möjligt. Privata krediter går till stor del till bostäder och värdepapper. De driver upp tillgångspriserna, ökar ojämlikheten och gör ekonomin instabil. Export är en real kostnad, och kravet på konkurrenskraft håller nere lönerna.
-
 ### Vad betyder det?
 
 Om målet är full sysselsättning behövs offentliga underskott så länge vi vill spara mer än vad skuldsättningen och exporten tillgodoser, även i högkonjunktur. Hur stora underskotten ska vara avgörs av arbetslösheten och av om priserna börjar stiga för att efterfrågan slår i taket, inte av en siffra i budgeten.
