@@ -12,7 +12,7 @@ delningsbild: /delning/ramverkets-paradox.png
 
 Kronan är statens egen valuta, och skatterna ska betalas i kronor. Alla som ska betala skatt behöver därför skaffa kronor, och det gör vi genom att sälja vårt arbete och det vi producerar. Staten måste betala ut kronorna innan någon kan betala tillbaka dem i skatt. Det är skatteplikten som gör att vi vill tjäna kronor, och därmed också vill spara kronor.
 
-Sparande är kronor, och fordringar på kronor, som vi håller kvar i stället för att använda dem: sedlarna i plånboken, växelkassan i butiken, bufferten på lönekontot, pengarna som läggs undan till semesterresan och det som står i pensionsfonder och statsobligationer. Mycket av det är fordringar som vi har på varandra, och mot varje sådan fordran står en lika stor skuld. Räknar man bort dem återstår de kronor som staten har betalat ut men ännu inte tagit tillbaka i skatt. Det är vårt samlade nettosparande.
+Sparande är kronor, och fordringar på kronor, som vi håller kvar i stället för att använda dem: sedlarna i plånboken, växelkassan i butiken, bufferten på lönekontot, pengarna som läggs undan till semesterresan och det som står i pensionsfonder och statsobligationer. Räknat för oss alla tillsammans är sparandet de kronor som staten har betalat ut men ännu inte tagit tillbaka i skatt.
 
 ### Sparviljan i Sverige
 
