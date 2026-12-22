@@ -81,6 +81,16 @@ export const kort: Record<string, () => Nod> = {
         h('div', { fontSize: 72, fontWeight: 700, color: ACC, marginRight: 20 }, glapp()),
         h('div', { fontSize: 30 }, 'arbetstimmar går förlorade varje arbetsdag')),
     ),
+  'sparandets-paradox': () =>
+    ram(
+      h('div', { fontSize: 56, fontWeight: 700, lineHeight: 1.1, marginBottom: 28 }, 'Sparandets paradox'),
+      h('div', { alignItems: 'stretch' },
+        halva('En sparar mer', 'Anna slutar gå på restaurang och sparar 3 000 kronor mer. Restaurangen förlorar 3 000 kronor i inkomst.'),
+        h('div', { width: 88, alignItems: 'center', justifyContent: 'center', fontSize: 30, fontWeight: 700 }, 'men'),
+        halva('Alla försöker spara mer', 'Försäljningen minskar, produktionen avtar och arbetslösheten stiger. Med lägre inkomster blir det svårare att spara.', true)),
+      h('div', { fontSize: 38, fontWeight: 700, color: ACC, marginTop: 30, lineHeight: 1.2 }, 'Den enes sparande är den andres förlorade inkomst.'),
+      h('div', { fontSize: 25, marginTop: 10, lineHeight: 1.3 }, 'Ska vi tillsammans kunna spara mer måste nya finansiella tillgångar tillföras.'),
+    ),
   'ramverkets-paradox': () =>
     ram(
       h('div', { fontSize: 50, fontWeight: 700, lineHeight: 1.1, marginBottom: 24 }, 'Det finanspolitiska ramverkets paradox'),
