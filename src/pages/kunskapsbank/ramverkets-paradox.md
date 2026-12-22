@@ -34,13 +34,13 @@ Behovet av nytt vatten är dessutom ständigt. Vattnet samlas varv för varv hos
 
 ### Ramverket plomberar statens kran
 
-I en monetär ekonomi finns ett behov av att betala skatt och en önskan att spara. Tre kranar kan tillgodose dem: statens utgifter utöver skatterna, exportöverskottet och bankernas krediter utöver amorteringarna.
+Staten kräver att vi betalar skatt i kronor och uppmuntrar oss att spara. Skatterna kan bara betalas med kronor som staten själv har betalat ut. Önskan att spara kan bara tillgodoses på tre sätt: genom offentliga underskott, genom att någon annan skuldsätter sig eller genom ett exportöverskott, där vi skickar frukten av vårt arbete och våra naturresurser utomlands för andra att avnjuta. Av de tre är underskottet det enda som staten kan justera direkt och medvetet.
 
 Det finanspolitiska ramverket har ett mål för den offentliga sektorns budgetsaldo. Tidigare var målet ett överskott. Från 2027 ska budgeten vara i balans över en konjunkturcykel. Till det kommer ett utgiftstak och ett skuldankare, ett riktmärke på 35 procent av BNP för den offentliga skulden.
 
-Med en budget i balans förser de offentliga utgifterna oss bara med de kronor vi behöver för att betala skatten. Önskan att spara lämnas åt exportöverskottet och de privata krediterna. Den enda kran som kan justeras medvetet, efter hur mycket vi faktiskt vill spara, låses i ett läge och plomberas. När exporten och krediterna inte förmår bära önskan att spara saktar ekonomin in och arbetslösheten stiger.
+Sett över cykeln tillför staten då ingenting till vårt sparande. Den sparvilja som politiken själv har bidragit till att skapa lämnas åt skuldsättningen och utlandet. Ibland räcker de. Oftast gör de inte det, och då saktar ekonomin in och arbetslösheten stiger.
 
-Det är ramverkets paradox. Staten skapar själv efterfrågan på kronor, men förbjuder sig själv att tillgodose den och lämnar åt utlandet och bankerna att göra det.
+Det är ramverkets paradox: staten skapar en vilja att spara, men förbjuder sig själv att tillgodose den.
 
 *Källa: regeringens skrivelse 2025/26:76, Det finanspolitiska ramverket.*
 
