@@ -12,7 +12,7 @@ delningsbild: /delning/sparandets-paradox.png
 
 Det finns alltid en önskan att spara, att inte använda alla sina pengar här och nu. Hushållen behöver en buffert för oväntade utgifter, fabriken sparar till en ny maskin och butiken behöver en växelkassa.
 
-Men varje krona vi får in kommer från någon som har betalat ut den. Bestämmer sig någon för att hålla kvar mer av sin inkomst får någon annan sälja mindre.
+Var och en av oss bestämmer hur mycket vi köper för. Men ingen bestämmer själv över sin inkomst, för den beror på vad andra köper. Bestämmer sig någon för att hålla kvar mer av sin inkomst får någon annan sälja mindre.
 
 Säg att Anna börjar spara 3 000 kronor mer i månaden genom att sluta gå på restaurang. Då minskar restaurangens intäkter med 3 000 kronor. Fortsätter restaurangägaren att köpa lika mycket som förut får hen i stället spara 3 000 kronor mindre. Anna har sparat mer, men tillsammans har de inte sparat en krona mer.
 
@@ -20,7 +20,13 @@ Säg att Anna börjar spara 3 000 kronor mer i månaden genom att sluta gå på 
 
 Restaurangägaren kan förstås också dra ned på sina köp. Då flyttas förlusten bara vidare till nästa företag och dess anställda. Försäljningen minskar, produktionen avtar och arbetslösheten stiger. Och den som får lägre inkomst får också svårare att spara.
 
+Ett förenklat räkneexempel, utan stat och utland, visar vad som händer med helheten. Hushållen har inkomster på 1 000 kronor, handlar för 800 och sparar 200, alltså 20 procent. Företagen investerar för 200 kronor med lån från banken. Av inkomsterna på 1 000 kronor kommer alltså 800 från hushållens köp och 200 från investeringarna.
+
+Nu vill hushållen spara 25 procent i stället, och handlar bara för 750 kronor. Med oförändrade investeringar blir inkomsterna 750 + 200 = 950 kronor. Sparandet blir 950 − 750 = 200 kronor, precis som förut. Med lägre inkomster handlar hushållen för ännu mindre, och så fortsätter det tills inkomsterna har fallit till 800 kronor. Där är 25 procent just 200 kronor. Hushållen sparar en större andel av en mindre inkomst, och har inte fått en krona mer sparat.
+
 Det är sparandets paradox: **försöket att spara mer leder till lägre produktion, inte till mer totalt sparande.** Det som är klokt för ett enskilt hushåll fungerar inte när alla gör det samtidigt.
+
+Det kan till och med bli mindre sparat. När kunderna köper mindre har företagen sämre skäl att investera. Investerar och lånar de mindre faller inkomsterna ytterligare, och då minskar också det samlade sparandet.
 
 ### Det som ökar sparandet är nya finansiella tillgångar
 
