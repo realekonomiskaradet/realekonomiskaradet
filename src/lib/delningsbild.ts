@@ -42,6 +42,13 @@ const rad = (vem: string, mal: string, markera = false) =>
     h('div', { width: 330, fontSize: 30, opacity: 0.85 }, vem),
     h('div', { fontSize: 34, fontWeight: 700, color: markera ? ACC : ON }, mal));
 
+const steg = (nr: string, rubrik: string, text: string, markera = false) =>
+  h('div', { alignItems: 'center', borderTop: '2px solid rgba(242,248,249,.25)', padding: '14px 0' },
+    h('div', { width: 56, height: 56, borderRadius: 28, background: markera ? ACC : ON, color: MAIN, fontSize: 30, fontWeight: 700, alignItems: 'center', justifyContent: 'center', marginRight: 28 }, nr),
+    h('div', { flexDirection: 'column' },
+      h('div', { fontSize: 36, fontWeight: 700, color: markera ? ACC : ON }, rubrik),
+      h('div', { fontSize: 26, opacity: 0.85, marginTop: 4 }, text)));
+
 export const kort: Record<string, () => Nod> = {
   standard: () =>
     ram(
@@ -58,6 +65,14 @@ export const kort: Record<string, () => Nod> = {
       h('div', { marginTop: 28, alignItems: 'baseline' },
         h('div', { fontSize: 72, fontWeight: 700, color: ACC, marginRight: 20 }, glapp()),
         h('div', { fontSize: 30 }, 'arbetstimmar går förlorade varje arbetsdag')),
+    ),
+  'ramverkets-paradox': () =>
+    ram(
+      h('div', { fontSize: 50, fontWeight: 700, lineHeight: 1.1, marginBottom: 24 }, 'Det finanspolitiska ramverkets paradox'),
+      h('div', { flexDirection: 'column' },
+        steg('1', 'Staten driver fram en vilja att spara', 'Skatter i kronor, pensionssparande, amorteringskrav'),
+        steg('2', 'men vägrar tillföra kronorna', 'Budget i balans över en konjunkturcykel'),
+        steg('3', 'Sparviljan blir arbetslöshet', `${glapp()} arbetstimmar går förlorade varje arbetsdag`, true)),
     ),
 };
 
