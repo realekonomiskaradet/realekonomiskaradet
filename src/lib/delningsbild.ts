@@ -30,20 +30,22 @@ const logga = (storlek: number): Nod => ({
   props: { src: `data:image/svg+xml;base64,${Buffer.from(LOGGA).toString('base64')}`, width: storlek, height: storlek },
 });
 
-const ramMed = (sida: 'flex-start' | 'flex-end', innehall: Nod[]) =>
+const ramMed = (fordelning: 'flex-end' | 'space-between', innehall: Nod[]) =>
   // Satori räknar padding utanför bredden, så marginalerna ligger i en inre ruta med fast mått.
   h('div', { width: 1200, height: 630, background: MAIN },
    h('div', { width: 1056, height: 518, margin: '56px 72px', color: ON, flexDirection: 'column', fontFamily: 'Public Sans' },
     ...innehall,
     h('div', { flexGrow: 1 }),
     // X lägger sidans titel nere till vänster i bilden, så avsändaren står normalt till höger.
-    h('div', { justifyContent: sida, alignItems: 'center', fontSize: 26 },
-      logga(44),
-      h('div', { fontWeight: 700, marginLeft: 14 }, 'Realekonomiska rådet'),
+    h('div', { justifyContent: fordelning, alignItems: 'center', fontSize: 26 },
+      h('div', { alignItems: 'center' },
+        logga(44),
+        h('div', { fontWeight: 700, marginLeft: 14 }, 'Realekonomiska rådet')),
       h('div', { marginLeft: 18, opacity: 0.85 }, 'realekonomiskaradet.se'))));
 
 const ram = (...innehall: Nod[]) => ramMed('flex-end', innehall);
-const ramVanster = (...innehall: Nod[]) => ramMed('flex-start', innehall);
+// Loggan och namnet till vänster, adressen till höger.
+const ramDelad = (...innehall: Nod[]) => ramMed('space-between', innehall);
 
 const siffra = (storlek: number) =>
   h('div', { flexDirection: 'column' },
@@ -85,7 +87,7 @@ export const kort: Record<string, () => Nod> = {
         h('div', { fontSize: 30 }, 'arbetstimmar går förlorade varje arbetsdag')),
     ),
   'sparandets-paradox': () =>
-    ramVanster(
+    ramDelad(
       h('div', { fontSize: 56, fontWeight: 700, lineHeight: 1.1, marginBottom: 26 }, 'Sparandets paradox'),
       h('div', { alignItems: 'stretch' },
         halva('När en sparar mer', 'får den personen en buffert och större trygghet.', false, 27),
