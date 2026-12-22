@@ -16,15 +16,7 @@ Sparande är helt enkelt kronor som vi håller kvar i stället för att använda
 
 En del av de kronorna är egentligen fordringar på varandra. Pengarna på lönekontot är ofta någon annans banklån, och mot varje sådan tillgång står en lika stor skuld. Räknar man bort det som vi är skyldiga varandra återstår de kronor som staten har betalat ut men ännu inte tagit tillbaka i skatt. Det är vårt samlade nettosparande i kronor.
 
-### En familj med visitkort
-
-Ekonomen Warren Mosler förklarar det med en familj. Föräldrarna betalar barnen med sina egna visitkort för att diska, klippa gräset och städa. Varje vecka ska barnen lämna tillbaka tio kort, annars blir det ingen tv. Plötsligt vill barnen arbeta för korten.
-
-Säg nu att barnen också vill spara några kort varje vecka, till exempel inför sommarlovet. Då måste föräldrarna betala ut fler kort än de tar tillbaka. Skillnaden blir barnens sparande.
-
-Om föräldrarna i stället bestämmer att de bara ska betala ut lika många kort som de tar tillbaka, har de budgeten i balans. Men då kan barnen inte spara. Barnen söker fler sysslor än vad föräldrarna erbjuder, och de som inte får någon syssla är arbetslösa. Det beror inte på att det saknas saker att göra hemma, utan på att föräldrarna betalar ut för få kort.
-
-### Samma sak i Sverige
+### Sparviljan i Sverige
 
 Hushåll och företag i Sverige vill inte bara betala sina skatter. De vill också spara kronor, och politiken förstärker den viljan: en del av lönen sätts av till pension, amorteringskravet får hushållen att betala av på sina bolån och skattereglerna gynnar sparande på investeringssparkonto.
 
@@ -32,7 +24,7 @@ Bankernas lån hjälper inte, eftersom varje lån skapar både en tillgång och 
 
 ### Balansmålet stänger statens bidrag
 
-Från 2027 ska den offentliga sektorns budget vara i balans över en konjunkturcykel. Underskott tillåts i lågkonjunktur, men de ska vägas upp av överskott i högkonjunktur. Sett över hela cykeln tillför staten då inga kronor alls. Staten gör som föräldrarna som bara betalar ut lika många kort som de tar tillbaka.
+Från 2027 ska den offentliga sektorns budget vara i balans över en konjunkturcykel. Underskott tillåts i lågkonjunktur, men de ska vägas upp av överskott i högkonjunktur. Sett över hela cykeln tillför staten då inga kronor alls.
 
 *Källa: regeringens skrivelse 2025/26:76, Det finanspolitiska ramverket.*
 
