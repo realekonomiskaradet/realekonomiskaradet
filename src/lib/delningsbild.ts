@@ -86,10 +86,10 @@ export const kort: Record<string, () => Nod> = {
           ['Pension, amorteringskrav och ISK uppmuntrar sparande', false],
         ]),
         pil(),
-        kolumn('2', 'Nettosparande kräver nya kronor', [
-          ['Statens underskott: stoppas av balansmålet', true],
+        kolumn('2', 'Sparandet lämnas åt utlandet och bankerna', [
+          ['Statens underskott: plomberat av balansmålet', true],
           ['Exportöverskott: beror på utlandet', false],
-          ['Banklån: varje krona motsvaras av en skuld', false],
+          ['Krediter: kräver växande privata skulder', false],
         ]),
         pil(),
         kolumn('3', 'Räcker det inte, köper vi mindre', [

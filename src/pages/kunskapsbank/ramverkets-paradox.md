@@ -6,7 +6,7 @@ tillbaka: ["/kunskapsbank/", "Kunskapsbank"]
 delningsbild: /delning/ramverkets-paradox.png
 ---
 
-![Det finanspolitiska ramverkets paradox i tre led: staten skapar viljan att spara kronor; nettosparande kräver nya kronor, men statens underskott stoppas av balansmålet, exportöverskottet beror på utlandet och varje krona från banklån motsvaras av en skuld; räcker det inte köper vi mindre, produktionen faller och arbetstimmar går förlorade.](/delning/ramverkets-paradox.png)
+![Det finanspolitiska ramverkets paradox i tre led: staten skapar viljan att spara kronor; sparandet lämnas åt utlandet och bankerna, eftersom statens underskott plomberas av balansmålet, exportöverskottet beror på utlandet och krediterna kräver växande privata skulder; räcker det inte köper vi mindre, produktionen faller och arbetstimmar går förlorade.](/delning/ramverkets-paradox.png)
 
 ### Ekonomin som ett kraftverk
 
@@ -26,19 +26,21 @@ Politiken förstärker den viljan. Pensionssystemet bygger på att en del av lö
 
 ### Bara två kranar kan öka nettosparandet
 
-Alla tre kranarna tillför vatten och kan öka sparandet. Men varje krona i bankpengar motsvaras av ett lån som någon annan ska betala tillbaka. Bankpengar är fordringar på kronor, och de ökar inte vårt inhemska nettosparande. Det kan bara öka på två sätt: genom att staten betalar ut mer än den tar in i skatt, eller genom att vi säljer mer till utlandet än vi köper därifrån.
+Alla tre kranarna tillför vatten och kan öka sparandet. Men varje krona i bankpengar motsvaras av ett lån som någon annan ska betala tillbaka. Bankpengar är fordringar på kronor, och de ökar inte vårt inhemska nettosparande. Det kan bara öka på två sätt: genom att staten betalar ut mer än den tar in i skatt, eller genom att vi säljer mer till utlandet än vi köper därifrån. Exportöverskottet ger inga kronor utan fordringar i utländsk valuta. De tillgodoser ändå önskan att nettospara, eftersom de kan växlas till kronor på en likvid valutamarknad.
 
 Vill hushåll och företag nettospara mer än vad de två kranarna tillför, drar de åt sparventilen. Flödet i röret minskar, försäljningen faller, produktionen avtar och arbetslösheten stiger. Den enes sparande är den andres förlorade inkomst, och den som förlorar sin inkomst kan inte spara. Försöket att spara mer leder därför till lägre produktion, inte till mer sparande. Det är sparandets paradox.
 
 Behovet av nytt vatten är dessutom ständigt. Vattnet samlas varv för varv hos dem som redan har sina ventiler nästan stängda, genom vinster, avkastning och höga inkomster. Den samlade ventilen dras åt även när ingen enskild har ändrat sitt beteende. Ska turbinen hålla farten måste reservoaren fyllas på hela tiden.
 
-### Ramverket stänger statens kran
+### Ramverket plomberar statens kran
+
+I en monetär ekonomi finns ett behov av att betala skatt och en önskan att spara. Tre kranar kan tillgodose dem: statens utgifter utöver skatterna, exportöverskottet och bankernas krediter utöver amorteringarna.
 
 Det finanspolitiska ramverket har ett mål för den offentliga sektorns budgetsaldo. Tidigare var målet ett överskott. Från 2027 ska budgeten vara i balans över en konjunkturcykel. Till det kommer ett utgiftstak och ett skuldankare, ett riktmärke på 35 procent av BNP för den offentliga skulden.
 
-En budget i balans betyder att staten tillför precis så många kronor som behövs för att betala skatterna, och inte fler. Önskan att spara måste då tillgodoses av privata lån eller av ett exportöverskott, och bara exportöverskottet ökar det inhemska nettosparandet. Räcker inte vår egen aptit på en riskabel privat skuldsättning och utlandets aptit på våra varor och tjänster, blir arbetslösheten ett faktum.
+Med en budget i balans förser de offentliga utgifterna oss bara med de kronor vi behöver för att betala skatten. Önskan att spara lämnas åt exportöverskottet och de privata krediterna. Den enda kran som kan justeras medvetet, efter hur mycket vi faktiskt vill spara, låses i ett läge och plomberas. När exporten och krediterna inte förmår bära önskan att spara saktar ekonomin in och arbetslösheten stiger.
 
-Det är ramverkets paradox. Staten hindrar sig själv från att tillgodose den efterfrågan på kronor som staten själv har skapat.
+Det är ramverkets paradox. Staten skapar själv efterfrågan på kronor, men förbjuder sig själv att tillgodose den och lämnar åt utlandet och bankerna att göra det.
 
 *Källa: regeringens skrivelse 2025/26:76, Det finanspolitiska ramverket.*
 
@@ -46,9 +48,11 @@ Det är ramverkets paradox. Staten hindrar sig själv från att tillgodose den e
 
 Ramverket tillåter underskott i en lågkonjunktur. Men det gäller bara det som ramverket känner igen som konjunktur. Om produktionen växer, till exempel tack vare en stark export, ser det ut som att turbinen snurrar som den ska även när röret står halvtomt. Arbetslösheten bedöms då som strukturell, och underskottet som uppstår när fler blir arbetslösa räknas också som strukturellt. Då ska det bort. Staten stryper sin kran just när röret behöver mer vatten.
 
-### Följderna
+### Två kranar som ingen styr
 
-En budget i balans gör oss beroende av två riskabla kranar. Hushållens skulder växer, och vi tvingas skicka mer av frukterna av vårt arbete utomlands för att hålla uppe efterfrågan. När de kranarna inte räcker får vi massarbetslöshet, ett rör som står halvtomt.
+Det är inte ens önskvärt att låta exporten och krediterna bära så mycket som möjligt. Export är en real kostnad: vi skickar frukterna av vårt arbete utomlands, och kravet på konkurrenskraft håller nere lönerna och ökar ojämlikheten. Privata krediter går till stor del till bostäder och värdepapper. De driver upp tillgångspriserna, ökar ojämlikheten och gör ekonomin instabil när hushållens skulder växer.
+
+### Följderna
 
 Ett halvtomt rör är inte bara ett slöseri för stunden. Människor som hålls utanför arbetsmarknaden förlorar sin yrkesvana, kunskap går förlorad och fabriker monteras ner. Röret krymper, och vi får svårare att möta stora utmaningar som klimatomställningen eller ett försämrat säkerhetsläge.
 
