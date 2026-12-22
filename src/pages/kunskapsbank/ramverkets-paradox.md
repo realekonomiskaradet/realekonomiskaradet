@@ -1,35 +1,45 @@
 ---
 layout: ../../layouts/Sida.astro
 titel: Det finanspolitiska ramverkets paradox
-ingress: Staten uppmuntrar oss att spara, men förbjuder sig själv, genom det finanspolitiska ramverket, att tillgodose den sparvilja som politiken har bidragit till att skapa. Sparandet lämnas åt skuldsättningen och utlandet, och när de inte räcker blir resultatet arbetslöshet.
+ingress: Staten driver fram en önskan att spara, men vägrar genom sitt eget budgetmål att tillgodose den. Båda delarna framstår som ansvarsfulla för den som tror att privat sparande finansierar staten och investeringarna. Tillsammans skapar de arbetslöshet.
 tillbaka: ["/kunskapsbank/", "Kunskapsbank"]
 delningsbild: /delning/ramverkets-paradox.png
 ---
 
-![Det finanspolitiska ramverkets paradox i tre led: vi vill spara pengar och politiken uppmuntrar det; tre källor kan tillgodose sparandet, exportöverskott, krediter och offentligt underskott, där underskottet är det enda som går att justera; ramverket låser den justerbara källan med budget i balans över en konjunkturcykel, och räcker inte export och krediter faller produktionen. Staten skapar en vilja att spara, men förbjuder sig själv att tillgodose den.](/delning/ramverkets-paradox.png)
+![Det finanspolitiska ramverkets paradox. Föreställningen är att privat sparande finansierar staten och investeringarna. Därför driver staten fram sparande, genom skatter, pensionssystem, amorteringskrav och ISK. Men av samma skäl vägrar staten att tillgodose sparandet, eftersom budgeten ska vara i balans över en konjunkturcykel. Följden är att sparandet hänger på privat skuldsättning och export, och när de inte räcker faller efterfrågan och arbetstimmar går förlorade.](/delning/ramverkets-paradox.png)
 
-### Vi vill spara pengar
+### Föreställningen: sparandet kommer först
 
-I en monetär ekonomi vill hushåll och företag spara en del av sina inkomster i pengar. Hushållen vill ha en buffert för oväntade utgifter och spara till pensionen. Företagen sparar till nya maskiner. Politiken förstärker viljan: pensionssystemet bygger på att en del av lönen sparas, amorteringskravet får hushållen att betala av på sina bolån och skattereglerna gynnar sparande på investeringssparkonto.
+Dagens politik bortser från statens roll som valutautgivare och utgår i stället från föreställningen att privat sparande är källan till både statens och andras inkomster. Med den logiken framstår budgetbalans och uppmuntran till sparande som det enda ansvarsfulla alternativet.
 
-### Tre källor kan tillgodose sparandet
+Om staten tros behöva låna ur en begränsad privat pool av sparade pengar, om investeringar tros förutsätta tidigare sparande och om privat förmögenhetsuppbyggnad tros avlasta staten i framtiden, framstår ökat sparande i den privata sektorn som en självklar dygd.
 
-Vår önskan att spara kan bara tillgodoses från tre källor: ett exportöverskott, där vi skickar frukten av vårt arbete och våra naturresurser utomlands för andra att avnjuta, att någon annan skuldsätter sig, eller offentliga underskott.
+### Verkligheten: tvärtom
 
-Räcker de inte, lägger vi mindre av våra inkomster på varor och tjänster. Försäljningen faller, produktionen avtar och arbetslösheten stiger. Viljan att spara blir inte till mer sparande, utan till lägre produktion.
+Staten lånar inte ur en pool av redan existerande pengar, utan statens betalningar tillför pengar som sedan kan sparas. Investeringar kräver inte tidigare sparande, utan skapar nytt sparande genom banklån och statligt spenderande. Och privat förmögenhetsuppbyggnad avlastar inte staten, tvärtom. Ju mer politiken driver fram privat sparande, desto mer sjunker efterfrågan och den framtida produktionsförmågan.
 
-### Ramverket låser den enda justerbara källan
+### Paradoxen: staten vägrar tillgodose det sparande den driver fram
 
-Exporten beror på utlandet och krediterna på att någon vill låna. Underskottet är den enda källan som staten kan justera direkt och medvetet. Räcker inte exporten och krediterna är det underskottet som återstår. Men det finanspolitiska ramverket kräver från 2027 att den offentliga sektorns budget ska vara i balans över en konjunkturcykel. Sett över cykeln tillför staten då ingenting till vårt sparande. Ibland räcker skuldsättningen och exporten. Oftast gör de inte det.
+Hushåll och företag vill redan av egen kraft spara en del av sina inkomster. Genom skatter och övrig politik driver staten på den önskan ytterligare: pensionssystemet bygger på att en del av lönen sparas, amorteringskravet får hushållen att betala av på sina bolån och skattereglerna gynnar sparande på investeringssparkonto.
 
-Det är ramverkets paradox: staten skapar en vilja att spara, men förbjuder sig själv att tillgodose den.
+Den som sparar lägger inte hela sin inkomst på varor och tjänster. Efterfrågan faller därför om sparandet inte tillgodoses, och det kan bara ske från tre källor: offentliga underskott, att någon annan skuldsätter sig eller ett exportöverskott. Underskottet är den enda av dem som staten kan justera direkt och medvetet. Men från 2027 kräver ramverket att den offentliga sektorns budget ska vara i balans över en konjunkturcykel, och dessförinnan var målet till och med ett överskott.
+
+Det är ramverkets paradox: **staten driver fram en önskan att spara som den sedan, genom sitt eget överskotts- eller balansmål, vägrar att tillgodose.**
 
 *Källa: regeringens skrivelse 2025/26:76, Det finanspolitiska ramverket.*
 
-### Vad betyder det?
+### Följden: skulder, export och arbetslöshet
 
-Om målet är full sysselsättning behövs offentliga underskott så länge vi vill spara mer än vad skuldsättningen och exporten tillgodoser, även i högkonjunktur. Hur stora underskotten ska vara avgörs av arbetslösheten och av om priserna börjar stiga för att efterfrågan slår i taket, inte av en siffra i budgeten.
+När staten inte använder sina utgifter och skatter för att hålla efterfrågan uppe tvingas ekonomin förlita sig på ökad privat skuldsättning och nettoexport. Räcker inte vår vilja att låna av bankerna och utlandets efterfrågan på våra varor och tjänster till, faller efterfrågan under vad ekonomin har kapacitet att producera.
 
-Politiker och nationalekonomer tänker för lite på att balansera efterfrågan och för mycket på att balansera statsfinanserna.
+Politikerna kallar en balanserad budget för ”ansvarstagande”. I själva verket leder den till att de privata skulderna skenar, att vi tvingas skicka frukterna av vårt arbete utomlands och att vi accepterar en permanent massarbetslöshet. Och ju mer politiken driver fram privat sparande, samtidigt som staten genom sina budgetmål stryper sitt eget tillförande av kronor, desto högre blir arbetslösheten.
+
+Människor går alltså utan jobb och vi underutnyttjar vår gemensamma potential. Det beror inte på att det saknas arbete att utföra eller resurser för att göra det, utan på att de som styr ekonomin inte förstår hur den fungerar.
+
+### Priset: en svagare ekonomi, utan att något har vunnits
+
+Att producera under vår kapacitet är inte bara ett slöseri för stunden. Det leder till en bestående försvagning av vår nationella förmåga. När politiken uppmuntrar sparande och samtidigt ska balansera budgeten låter den landets muskler förtvina, och muskler tar lång tid att bygga upp igen. Då får vi svårare att möta stora utmaningar, såsom klimatomställningen eller ett försämrat säkerhetsläge.
+
+Detta utan att vi har vunnit något. Statliga underskott i dag kan aldrig minska statens framtida betalningsförmåga. Staten skapar sin valuta när den betalar och kan alltid köpa allt som är till salu i den egna valutan.
 
 Läs mer: [Kraftverksmetaforen](/publicerat/kraftverksmetaforen/), essän [Den svenska massarbetslösheten och det finanspolitiska ramverkets paradox](/publicerat/2026-06-14-ramverkets-paradox-arena/) och [Vem ansvarar för sysselsättningen?](/kunskapsbank/vem-ansvarar/)

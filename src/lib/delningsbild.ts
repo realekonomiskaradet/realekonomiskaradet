@@ -49,16 +49,10 @@ const steg = (nr: string, rubrik: string, text: string, markera = false) =>
       h('div', { fontSize: 36, fontWeight: 700, color: markera ? ACC : ON }, rubrik),
       h('div', { fontSize: 26, opacity: 0.85, marginTop: 4 }, text)));
 
-const kolumn = (nr: string, rubrik: string, rader: [string, boolean][], sist = false) =>
-  h('div', { width: 316, flexDirection: 'column', background: 'rgba(242,248,249,.08)', borderRadius: 12, padding: '16px 20px', borderTop: `6px solid ${sist ? ACC : ON}` },
-    h('div', { fontSize: 22, fontWeight: 700, opacity: 0.7, marginBottom: 6 }, nr),
-    h('div', { fontSize: 27, fontWeight: 700, lineHeight: 1.2, marginBottom: 14, color: sist ? ACC : ON }, rubrik),
-    ...rader.map(([t, markera]) =>
-      h('div', { fontSize: 21, lineHeight: 1.3, marginTop: 10, color: markera ? ACC : ON, fontWeight: markera ? 700 : 400 }, t)));
-
-// Typsnittet saknar pilen, så den ritas som en triangel.
-const pil = () => h('div', { width: 54, alignItems: 'center', justifyContent: 'center' },
-  h('div', { width: 0, height: 0, borderTop: '18px solid transparent', borderBottom: '18px solid transparent', borderLeft: `24px solid ${ON}`, opacity: 0.85 }));
+const halva = (rubrik: string, text: string, markera = false) =>
+  h('div', { width: 484, flexDirection: 'column', background: 'rgba(242,248,249,.08)', borderRadius: 12, padding: '16px 22px 20px', borderTop: `6px solid ${markera ? ACC : ON}` },
+    h('div', { fontSize: 30, fontWeight: 700, lineHeight: 1.2, color: markera ? ACC : ON }, rubrik),
+    h('div', { fontSize: 24, lineHeight: 1.35, marginTop: 10 }, text));
 
 export const kort: Record<string, () => Nod> = {
   standard: () =>
@@ -79,25 +73,16 @@ export const kort: Record<string, () => Nod> = {
     ),
   'ramverkets-paradox': () =>
     ram(
-      h('div', { fontSize: 42, fontWeight: 700, lineHeight: 1.1 }, 'Det finanspolitiska ramverkets paradox'),
-      h('div', { fontSize: 25, marginTop: 8, marginBottom: 20, opacity: 0.9 }, 'Staten uppmuntrar oss att spara, men förbjuder sig själv att tillgodose sparandet.'),
+      h('div', { fontSize: 46, fontWeight: 700, lineHeight: 1.1 }, 'Det finanspolitiska ramverkets paradox'),
+      h('div', { fontSize: 25, marginTop: 12, marginBottom: 22, opacity: 0.9 }, 'Politiken tror att privat sparande finansierar staten och investeringarna. Därför:'),
       h('div', { alignItems: 'stretch' },
-        kolumn('1', 'Vi vill spara pengar', [
-          ['Buffertar, pension och nya maskiner', false],
-          ['Politiken uppmuntrar mer: pension, amorteringskrav, ISK', false],
-        ]),
-        pil(),
-        kolumn('2', 'Tre källor kan tillgodose sparandet', [
-          ['Exportöverskott: beror på utlandet', false],
-          ['Krediter: beror på att någon vill låna', false],
-          ['Offentligt underskott: den enda som går att justera', true],
-        ]),
-        pil(),
-        kolumn('3', 'Ramverket låser den justerbara källan', [
-          ['Budget i balans över en konjunkturcykel', true],
-          ['Räcker inte export och krediter faller produktionen', false],
-          [`${glapp()} arbetstimmar går förlorade varje arbetsdag`, true],
-        ], true)),
+        halva('Staten driver fram sparande', 'Genom skatter, pensionssystem, amorteringskrav och ISK får den oss att vilja spara mer.'),
+        h('div', { width: 88, alignItems: 'center', justifyContent: 'center', fontSize: 30, fontWeight: 700 }, 'men'),
+        halva('Staten vägrar tillgodose det', 'Budgeten ska vara i balans. Sparandet får bäras av privata skulder och export.', true)),
+      h('div', { fontSize: 25, marginTop: 24, lineHeight: 1.35 }, 'När skulderna och exporten inte räcker faller efterfrågan och jobben försvinner.'),
+      h('div', { alignItems: 'baseline', marginTop: 6 },
+        h('div', { fontSize: 50, fontWeight: 700, color: ACC, marginRight: 16 }, glapp()),
+        h('div', { fontSize: 25 }, 'arbetstimmar går förlorade varje arbetsdag')),
     ),
 };
 
