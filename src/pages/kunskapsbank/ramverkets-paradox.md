@@ -12,6 +12,10 @@ delningsbild: /delning/ramverkets-paradox.png
 
 Kronan är statens egen valuta, och skatterna ska betalas i kronor. Alla som ska betala skatt behöver därför skaffa kronor, och det gör vi genom att sälja vårt arbete och det vi producerar. Staten måste betala ut kronorna innan någon kan betala tillbaka dem i skatt. Det är skatteplikten som gör att vi vill tjäna kronor, och därmed också vill spara kronor.
 
+Sparande är helt enkelt kronor som vi håller kvar i stället för att använda dem: sedlarna i plånboken, växelkassan i butiken, bufferten på lönekontot, pengarna som läggs undan till semesterresan och det som står i pensionsfonder och statsobligationer.
+
+En del av de kronorna är egentligen fordringar på varandra. Pengarna på lönekontot är ofta någon annans banklån, och mot varje sådan tillgång står en lika stor skuld. Räknar man bort det som vi är skyldiga varandra återstår de kronor som staten har betalat ut men ännu inte tagit tillbaka i skatt. Det är vårt samlade nettosparande i kronor.
+
 ### En familj med visitkort
 
 Ekonomen Warren Mosler förklarar det med en familj. Föräldrarna betalar barnen med sina egna visitkort för att diska, klippa gräset och städa. Varje vecka ska barnen lämna tillbaka tio kort, annars blir det ingen tv. Plötsligt vill barnen arbeta för korten.
@@ -24,7 +28,7 @@ Om föräldrarna i stället bestämmer att de bara ska betala ut lika många kor
 
 Hushåll och företag i Sverige vill inte bara betala sina skatter. De vill också spara kronor, och politiken förstärker den viljan: en del av lönen sätts av till pension, amorteringskravet får hushållen att betala av på sina bolån och skattereglerna gynnar sparande på investeringssparkonto.
 
-Bankernas lån hjälper inte, eftersom varje lån skapar både en tillgång och en lika stor skuld. Det samlade sparandet i kronor kan bara öka om någon utanför den privata sektorn tillför kronor: staten genom ett underskott, eller omvärlden genom att köpa mer av oss än vi köper av den. Det följer av hur nationalräkenskaperna är uppställda. Den offentliga sektorns, den privata sektorns och utlandets saldon summerar alltid till noll.
+Bankernas lån hjälper inte, eftersom varje lån skapar både en tillgång och en lika stor skuld. Det samlade nettosparandet kan bara öka om någon utanför den privata sektorn tillför kronor: staten genom ett underskott, eller omvärlden genom att köpa mer av oss än vi köper av den. Det följer av hur nationalräkenskaperna är uppställda. Den offentliga sektorns, den privata sektorns och utlandets saldon summerar alltid till noll.
 
 ### Balansmålet stänger statens bidrag
 
