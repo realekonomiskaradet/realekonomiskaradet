@@ -23,6 +23,13 @@ const h = (type: string, style: Record<string, any>, ...children: any[]): Nod =>
 const nf = (n: number) => Math.round(n).toLocaleString('sv-SE').replace(/\u00a0/g, ' ');
 const glapp = () => nf(glappPerDag);
 
+// Samma märke som i sajtens sidhuvud (src/layouts/Bas.astro).
+const LOGGA = `<svg xmlns="http://www.w3.org/2000/svg" width="34" height="34" viewBox="0 0 34 34"><rect x="1" y="1" width="32" height="32" rx="3" fill="none" stroke="${ON}" stroke-width="2"/><rect x="7" y="18" width="4" height="9" fill="${ON}"/><rect x="15" y="12" width="4" height="15" fill="${ON}"/><rect x="23" y="7" width="4" height="20" fill="${ACC}"/></svg>`;
+const logga = (storlek: number): Nod => ({
+  type: 'img',
+  props: { src: `data:image/svg+xml;base64,${Buffer.from(LOGGA).toString('base64')}`, width: storlek, height: storlek },
+});
+
 const ram = (...innehall: Nod[]) =>
   // Satori räknar padding utanför bredden, så marginalerna ligger i en inre ruta med fast mått.
   h('div', { width: 1200, height: 630, background: MAIN },
@@ -30,7 +37,10 @@ const ram = (...innehall: Nod[]) =>
     ...innehall,
     h('div', { flexGrow: 1 }),
     // X lägger sidans titel nere till vänster i bilden, så avsändaren står till höger.
-    h('div', { justifyContent: 'flex-end', fontSize: 26, opacity: 0.85 }, 'Realekonomiska rådet · realekonomiskaradet.se')));
+    h('div', { justifyContent: 'flex-end', alignItems: 'center', fontSize: 26 },
+      logga(44),
+      h('div', { fontWeight: 700, marginLeft: 14 }, 'Realekonomiska rådet'),
+      h('div', { marginLeft: 18, opacity: 0.85 }, 'realekonomiskaradet.se'))));
 
 const siffra = (storlek: number) =>
   h('div', { flexDirection: 'column' },
@@ -41,6 +51,18 @@ const rad = (vem: string, mal: string, markera = false) =>
   h('div', { alignItems: 'baseline', borderTop: '2px solid rgba(242,248,249,.25)', padding: '14px 0' },
     h('div', { width: 330, fontSize: 30, opacity: 0.85 }, vem),
     h('div', { fontSize: 34, fontWeight: 700, color: markera ? ACC : ON }, mal));
+
+const steg = (nr: string, rubrik: string, text: string, markera = false) =>
+  h('div', { alignItems: 'center', borderTop: '2px solid rgba(242,248,249,.25)', padding: '14px 0' },
+    h('div', { width: 56, height: 56, borderRadius: 28, background: markera ? ACC : ON, color: MAIN, fontSize: 30, fontWeight: 700, alignItems: 'center', justifyContent: 'center', marginRight: 28 }, nr),
+    h('div', { flexDirection: 'column' },
+      h('div', { fontSize: 36, fontWeight: 700, color: markera ? ACC : ON }, rubrik),
+      h('div', { fontSize: 26, opacity: 0.85, marginTop: 4 }, text)));
+
+const halva = (rubrik: string, text: string, markera = false) =>
+  h('div', { width: 484, flexDirection: 'column', background: 'rgba(242,248,249,.08)', borderRadius: 12, padding: '16px 22px 20px', borderTop: `6px solid ${markera ? ACC : ON}` },
+    h('div', { fontSize: 30, fontWeight: 700, lineHeight: 1.2, color: markera ? ACC : ON }, rubrik),
+    h('div', { fontSize: 23, lineHeight: 1.32, marginTop: 8 }, text));
 
 export const kort: Record<string, () => Nod> = {
   standard: () =>
@@ -58,6 +80,18 @@ export const kort: Record<string, () => Nod> = {
       h('div', { marginTop: 28, alignItems: 'baseline' },
         h('div', { fontSize: 72, fontWeight: 700, color: ACC, marginRight: 20 }, glapp()),
         h('div', { fontSize: 30 }, 'arbetstimmar går förlorade varje arbetsdag')),
+    ),
+  'ramverkets-paradox': () =>
+    ram(
+      h('div', { fontSize: 50, fontWeight: 700, lineHeight: 1.1, marginBottom: 24 }, 'Det finanspolitiska ramverkets paradox'),
+      h('div', { alignItems: 'stretch' },
+        halva('Staten uppmuntrar sparande', 'Staten tros behöva låna det vi sparar, investeringar tros kräva sparande och privat förmögenhet tros avlasta staten. Därför drivs sparandet på: pension, ISK, nedmonterade skyddsnät.'),
+        h('div', { width: 88, alignItems: 'center', justifyContent: 'center', fontSize: 30, fontWeight: 700 }, 'men'),
+        halva('Staten vägrar tillgodose det', 'Staten ger ut valutan och kan tillgodose sparandet utan att någon skuldsätter sig och utan att vi skickar reala resurser utomlands. Men ramverket kräver budget i balans.', true)),
+      h('div', { fontSize: 25, marginTop: 18, lineHeight: 1.3 }, 'När privata skulder och export inte räcker faller efterfrågan och jobben försvinner.'),
+      h('div', { alignItems: 'baseline', marginTop: 2 },
+        h('div', { fontSize: 50, fontWeight: 700, color: ACC, marginRight: 16 }, glapp()),
+        h('div', { fontSize: 25 }, 'arbetstimmar går förlorade varje arbetsdag')),
     ),
 };
 
