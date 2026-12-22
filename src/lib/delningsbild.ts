@@ -93,6 +93,15 @@ export const kort: Record<string, () => Nod> = {
         h('div', { fontSize: 50, fontWeight: 700, color: ACC, marginRight: 16 }, glapp()),
         h('div', { fontSize: 25 }, 'arbetstimmar går förlorade varje arbetsdag')),
     ),
+  'rantevapnets-paradox': () =>
+    ram(
+      h('div', { fontSize: 54, fontWeight: 700, lineHeight: 1.1, marginBottom: 28 }, 'Räntevapnets paradox'),
+      h('div', { alignItems: 'stretch' },
+        halva('Räntan ska bromsa', 'Den som har lån får mindre kvar att handla för, färre tar nya lån och fler amorterar. Efterfrågan faller.'),
+        h('div', { width: 88, alignItems: 'center', justifyContent: 'center', fontSize: 30, fontWeight: 700 }, 'men'),
+        halva('Samma ränta gasar', 'Staten betalar mer till dem som redan har pengar, mest till dem som har mest. Och räntan höjer priset på allt som ska levereras i framtiden.', true)),
+      h('div', { fontSize: 30, marginTop: 30, lineHeight: 1.35 }, 'Vad som än väger tyngst flyttas inkomster från dem som har lån till dem som redan har pengar.'),
+    ),
 };
 
 export async function rita(namn: string): Promise<Uint8Array> {
