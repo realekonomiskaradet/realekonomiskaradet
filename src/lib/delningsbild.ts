@@ -50,7 +50,7 @@ const steg = (nr: string, rubrik: string, text: string, markera = false) =>
       h('div', { fontSize: 26, opacity: 0.85, marginTop: 4 }, text)));
 
 const kolumn = (nr: string, rubrik: string, rader: [string, boolean][], sist = false) =>
-  h('div', { width: 316, flexDirection: 'column', background: 'rgba(242,248,249,.08)', borderRadius: 12, padding: '20px 22px', borderTop: `6px solid ${sist ? ACC : ON}` },
+  h('div', { width: 316, flexDirection: 'column', background: 'rgba(242,248,249,.08)', borderRadius: 12, padding: '16px 20px', borderTop: `6px solid ${sist ? ACC : ON}` },
     h('div', { fontSize: 22, fontWeight: 700, opacity: 0.7, marginBottom: 6 }, nr),
     h('div', { fontSize: 27, fontWeight: 700, lineHeight: 1.2, marginBottom: 14, color: sist ? ACC : ON }, rubrik),
     ...rader.map(([t, markera]) =>
@@ -79,21 +79,23 @@ export const kort: Record<string, () => Nod> = {
     ),
   'ramverkets-paradox': () =>
     ram(
-      h('div', { fontSize: 46, fontWeight: 700, lineHeight: 1.1, marginBottom: 26 }, 'Det finanspolitiska ramverkets paradox'),
+      h('div', { fontSize: 42, fontWeight: 700, lineHeight: 1.1 }, 'Det finanspolitiska ramverkets paradox'),
+      h('div', { fontSize: 25, marginTop: 8, marginBottom: 20, opacity: 0.9 }, 'Staten skapar en vilja att spara, men förbjuder sig själv att tillgodose den.'),
       h('div', { alignItems: 'stretch' },
-        kolumn('1', 'Staten uppmuntrar sparande', [
-          ['Vi vill ha buffertar och spara till pensionen', false],
-          ['Pension, amorteringskrav och ISK förstärker viljan', false],
+        kolumn('1', 'Vi vill spara', [
+          ['Buffertar, pension och nya maskiner', false],
+          ['Politiken förstärker viljan', false],
         ]),
         pil(),
-        kolumn('2', 'Sparandet lämnas åt utlandet och bankerna', [
-          ['Statens underskott: plomberat av balansmålet', true],
-          ['Exportöverskott: beror på utlandet', false],
-          ['Krediter: kräver växande privata skulder', false],
+        kolumn('2', 'Tre sätt att tillgodose sparandet', [
+          ['Offentliga underskott', false],
+          ['Att någon annan skuldsätter sig', false],
+          ['Exportöverskott', false],
         ]),
         pil(),
-        kolumn('3', 'Räcker det inte, köper vi mindre', [
-          ['Försäljning och produktion faller', false],
+        kolumn('3', 'Ramverket låser det enda verktyget', [
+          ['Budget i balans över en konjunkturcykel', true],
+          ['Räcker inte de andra två faller produktionen', false],
           [`${glapp()} arbetstimmar går förlorade varje arbetsdag`, true],
         ], true)),
     ),

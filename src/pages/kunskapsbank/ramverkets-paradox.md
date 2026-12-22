@@ -6,7 +6,7 @@ tillbaka: ["/kunskapsbank/", "Kunskapsbank"]
 delningsbild: /delning/ramverkets-paradox.png
 ---
 
-![Det finanspolitiska ramverkets paradox i tre led: staten uppmuntrar sparande; sparandet lämnas åt utlandet och bankerna, eftersom statens underskott plomberas av balansmålet, exportöverskottet beror på utlandet och krediterna kräver växande privata skulder; räcker det inte köper vi mindre, produktionen faller och arbetstimmar går förlorade.](/delning/ramverkets-paradox.png)
+![Det finanspolitiska ramverkets paradox i tre led: vi vill spara; sparandet kan tillgodoses genom offentliga underskott, att någon annan skuldsätter sig eller exportöverskott; ramverket låser det enda verktyget med budget i balans över en konjunkturcykel, och räcker inte de andra två faller produktionen. Staten skapar en vilja att spara, men förbjuder sig själv att tillgodose den.](/delning/ramverkets-paradox.png)
 
 ### Vi vill spara
 
