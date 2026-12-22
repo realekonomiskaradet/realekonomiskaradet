@@ -3,6 +3,7 @@ layout: ../../layouts/Sida.astro
 titel: Vem ansvarar för sysselsättningen?
 ingress: Ingen myndighet i Sverige har i uppdrag att hålla arbetslösheten så låg som möjligt. Det framgår av lagen och av det finanspolitiska ramverket.
 tillbaka: ["/kunskapsbank/", "Kunskapsbank"]
+delningsbild: /delning/vem-ansvarar.png
 ---
 
 ### Riksbanken: inflation först

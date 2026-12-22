@@ -6,7 +6,7 @@ const titel = frontmatter?.titel ?? '';
 const ingress = frontmatter?.ingress;
 const tillbaka = frontmatter?.tillbaka;
 ---
-<Bas titel={titel} beskrivning={ingress}>
+<Bas titel={titel} beskrivning={ingress} bild={frontmatter?.delningsbild}>
 <div class="sub"><div class="band"><div class="wrap">
 {tillbaka && <a class="back" href={tillbaka[0]}>← {tillbaka[1]}</a>}
 <h1>{titel}</h1>
