@@ -8,17 +8,27 @@ delningsbild: /delning/ramverkets-paradox.png
 
 ![Det finanspolitiska ramverkets paradox i tre steg: staten driver fram en vilja att spara, vägrar tillföra kronorna, och sparviljan blir arbetslöshet.](/delning/ramverkets-paradox.png)
 
-### Staten driver fram en vilja att spara
+### Varför vill vi ha kronor?
 
-Skatterna tas ut i kronor. Alla som ska betala skatt behöver därför kronor, och det är skatteplikten som gör att vi vill tjäna och spara just kronor. Till det kommer en politik som uppmuntrar sparande: en del av lönen sätts av till pension, amorteringskravet får hushållen att betala av på sina bolån och skattereglerna gynnar sparande på investeringssparkonto.
+Kronan är statens egen valuta, och skatterna ska betalas i kronor. Alla som ska betala skatt behöver därför skaffa kronor, och det gör vi genom att sälja vårt arbete och det vi producerar. Staten måste betala ut kronorna innan någon kan betala tillbaka dem i skatt. Det är skatteplikten som gör att vi vill tjäna kronor, och därmed också vill spara kronor.
 
-### Sparande kräver kronor som någon tillför
+### En familj med visitkort
 
-Hushållens och företagens samlade sparande i kronor kan bara öka om någon utanför den privata sektorn tillför kronor. Bankernas lån skapar både en tillgång och en lika stor skuld, så de ökar inte det samlade nettosparandet. Det som återstår är statens underskott och ett överskott i handeln med omvärlden. Det följer av hur nationalräkenskaperna är uppställda: den offentliga sektorns, den privata sektorns och utlandets saldon summerar alltid till noll.
+Ekonomen Warren Mosler förklarar det med en familj. Föräldrarna betalar barnen med sina egna visitkort för att diska, klippa gräset och städa. Varje vecka ska barnen lämna tillbaka tio kort, annars blir det ingen tv. Plötsligt vill barnen arbeta för korten.
+
+Säg nu att barnen också vill spara några kort varje vecka, till exempel inför sommarlovet. Då måste föräldrarna betala ut fler kort än de tar tillbaka. Skillnaden blir barnens sparande.
+
+Om föräldrarna i stället bestämmer att de bara ska betala ut lika många kort som de tar tillbaka, har de budgeten i balans. Men då kan barnen inte spara. Barnen söker fler sysslor än vad föräldrarna erbjuder, och de som inte får någon syssla är arbetslösa. Det beror inte på att det saknas saker att göra hemma, utan på att föräldrarna betalar ut för få kort.
+
+### Samma sak i Sverige
+
+Hushåll och företag i Sverige vill inte bara betala sina skatter. De vill också spara kronor, och politiken förstärker den viljan: en del av lönen sätts av till pension, amorteringskravet får hushållen att betala av på sina bolån och skattereglerna gynnar sparande på investeringssparkonto.
+
+Bankernas lån hjälper inte, eftersom varje lån skapar både en tillgång och en lika stor skuld. Det samlade sparandet i kronor kan bara öka om någon utanför den privata sektorn tillför kronor: staten genom ett underskott, eller omvärlden genom att köpa mer av oss än vi köper av den. Det följer av hur nationalräkenskaperna är uppställda. Den offentliga sektorns, den privata sektorns och utlandets saldon summerar alltid till noll.
 
 ### Balansmålet stänger statens bidrag
 
-Från 2027 ska den offentliga sektorns budget vara i balans över en konjunkturcykel. Underskott tillåts i lågkonjunktur, men de ska vägas upp av överskott i högkonjunktur. Sett över hela cykeln tillför staten då inga kronor alls.
+Från 2027 ska den offentliga sektorns budget vara i balans över en konjunkturcykel. Underskott tillåts i lågkonjunktur, men de ska vägas upp av överskott i högkonjunktur. Sett över hela cykeln tillför staten då inga kronor alls. Staten gör som föräldrarna som bara betalar ut lika många kort som de tar tillbaka.
 
 *Källa: regeringens skrivelse 2025/26:76, Det finanspolitiska ramverket.*
 
