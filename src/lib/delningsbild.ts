@@ -81,9 +81,9 @@ export const kort: Record<string, () => Nod> = {
     ram(
       h('div', { fontSize: 46, fontWeight: 700, lineHeight: 1.1, marginBottom: 26 }, 'Det finanspolitiska ramverkets paradox'),
       h('div', { alignItems: 'stretch' },
-        kolumn('1', 'Staten skapar viljan att spara kronor', [
-          ['Skatterna måste betalas i kronor', false],
-          ['Pension, amorteringskrav och ISK uppmuntrar sparande', false],
+        kolumn('1', 'Staten uppmuntrar sparande', [
+          ['Vi vill ha buffertar och spara till pensionen', false],
+          ['Pension, amorteringskrav och ISK förstärker viljan', false],
         ]),
         pil(),
         kolumn('2', 'Sparandet lämnas åt utlandet och bankerna', [
