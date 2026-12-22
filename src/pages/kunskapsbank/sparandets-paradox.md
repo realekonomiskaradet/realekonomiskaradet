@@ -6,7 +6,7 @@ tillbaka: ["/kunskapsbank/", "Kunskapsbank"]
 delningsbild: /delning/sparandets-paradox.png
 ---
 
-![Sparandets paradox i tre led. Någon sparar mer och köper därför mindre av andra. Andra förlorar inkomst: Produktionen minskar och jobb försvinner. Då kan de spara mindre: Lägre inkomst ger mindre att spara av. Försöket att spara mer leder till lägre produktion, inte till mer totalt sparande.](/delning/sparandets-paradox.png)
+![Sparandets paradox. När en sparar mer får den personen en buffert och större trygghet. Men när många sparar samtidigt faller efterfrågan, produktionen bromsar in och kakan som alla ska spara ifrån krymper. Den enes sparande är den andres förlorade inkomst. Försöket att spara mer leder till lägre produktion, inte till mer totalt sparande.](/delning/sparandets-paradox.png)
 
 ### Den enes sparande är den andres förlorade inkomst
 
