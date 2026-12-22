@@ -1,12 +1,12 @@
 ---
 layout: ../../layouts/Sida.astro
 titel: Det finanspolitiska ramverkets paradox
-ingress: Staten driver fram en önskan att spara, men vägrar genom sitt eget budgetmål att tillgodose den. Båda delarna framstår som ansvarsfulla för den som tror att privat sparande finansierar staten och investeringarna. Tillsammans skapar de arbetslöshet.
+ingress: Staten uppmuntrar oss att spara, men vägrar genom sitt eget budgetmål att tillgodose sparandet, trots att den ger ut valutan. Båda delarna framstår som ansvarsfulla för den som tror att privat sparande finansierar staten och investeringarna. Tillsammans skapar de arbetslöshet.
 tillbaka: ["/kunskapsbank/", "Kunskapsbank"]
 delningsbild: /delning/ramverkets-paradox.png
 ---
 
-![Det finanspolitiska ramverkets paradox. Staten driver fram sparande: den tror att sparandet betalar för staten och investeringarna, och därför ska vi spara mer, genom pensionssystem, amorteringskrav och ISK. Men staten vägrar tillgodose det: budgeten ska vara i balans över en konjunkturcykel, och sparandet får i stället bäras av privata skulder och export. När de inte räcker faller efterfrågan och jobben försvinner.](/delning/ramverkets-paradox.png)
+![Det finanspolitiska ramverkets paradox. Staten uppmuntrar sparande: Staten tros behöva låna det vi sparar, investeringar tros kräva sparande och privat förmögenhet tros avlasta staten. Därför uppmuntras vi att spara: pension, amorteringskrav, ISK. Men staten vägrar tillgodose det: Staten ger ut valutan och kan tillgodose sparandet utan att någon skuldsätter sig och utan att vi skickar reala resurser utomlands. Men ramverket kräver budget i balans. När privata skulder och export inte räcker faller efterfrågan och jobben försvinner.](/delning/ramverkets-paradox.png)
 
 ### Föreställningen: sparandet kommer först
 
@@ -18,13 +18,15 @@ Om staten tros behöva låna ur en begränsad privat pool av sparade pengar, om 
 
 Staten lånar inte ur en pool av redan existerande pengar, utan statens betalningar tillför pengar som sedan kan sparas. Investeringar kräver inte tidigare sparande, utan skapar nytt sparande genom banklån och statligt spenderande. Och privat förmögenhetsuppbyggnad avlastar inte staten, tvärtom. Ju mer politiken driver fram privat sparande, desto mer sjunker efterfrågan och den framtida produktionsförmågan.
 
-### Paradoxen: staten vägrar tillgodose det sparande den driver fram
+### Paradoxen: staten vägrar tillgodose det sparande den uppmuntrar
 
 Hushåll och företag vill redan av egen kraft spara en del av sina inkomster. Genom skatter och övrig politik driver staten på den önskan ytterligare: pensionssystemet bygger på att en del av lönen sparas, amorteringskravet får hushållen att betala av på sina bolån och skattereglerna gynnar sparande på investeringssparkonto.
 
-Den som sparar lägger inte hela sin inkomst på varor och tjänster. Efterfrågan faller därför om sparandet inte tillgodoses, och det kan bara ske från tre källor: offentliga underskott, att någon annan skuldsätter sig eller ett exportöverskott. Underskottet är den enda av dem som staten kan justera direkt och medvetet. Men från 2027 kräver ramverket att den offentliga sektorns budget ska vara i balans över en konjunkturcykel, och dessförinnan var målet till och med ett överskott.
+Den som sparar lägger inte hela sin inkomst på varor och tjänster. Efterfrågan faller därför om sparandet inte tillgodoses, och det kan bara ske från tre källor: offentliga underskott, att någon annan skuldsätter sig eller ett exportöverskott. Underskottet är den enda av dem som staten kan justera direkt och medvetet.
 
-Det är ramverkets paradox: **staten driver fram en önskan att spara som den sedan, genom sitt eget överskotts- eller balansmål, vägrar att tillgodose.**
+Staten ger dessutom ut valutan och kan därför förse ekonomin med sparande utan att någon av oss behöver skuldsätta sig, och utan att vi behöver skicka våra reala resurser utomlands. Men från 2027 kräver ramverket att den offentliga sektorns budget ska vara i balans över en konjunkturcykel, och dessförinnan var målet till och med ett överskott.
+
+Det är ramverkets paradox: **staten vägrar, genom sitt eget överskotts- eller balansmål, att tillgodose det sparande som den själv uppmuntrar.**
 
 *Källa: regeringens skrivelse 2025/26:76, Det finanspolitiska ramverket.*
 

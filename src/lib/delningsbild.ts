@@ -62,7 +62,7 @@ const steg = (nr: string, rubrik: string, text: string, markera = false) =>
 const halva = (rubrik: string, text: string, markera = false) =>
   h('div', { width: 484, flexDirection: 'column', background: 'rgba(242,248,249,.08)', borderRadius: 12, padding: '16px 22px 20px', borderTop: `6px solid ${markera ? ACC : ON}` },
     h('div', { fontSize: 30, fontWeight: 700, lineHeight: 1.2, color: markera ? ACC : ON }, rubrik),
-    h('div', { fontSize: 24, lineHeight: 1.35, marginTop: 10 }, text));
+    h('div', { fontSize: 23, lineHeight: 1.32, marginTop: 8 }, text));
 
 export const kort: Record<string, () => Nod> = {
   standard: () =>
@@ -83,13 +83,13 @@ export const kort: Record<string, () => Nod> = {
     ),
   'ramverkets-paradox': () =>
     ram(
-      h('div', { fontSize: 50, fontWeight: 700, lineHeight: 1.1, marginBottom: 28 }, 'Det finanspolitiska ramverkets paradox'),
+      h('div', { fontSize: 50, fontWeight: 700, lineHeight: 1.1, marginBottom: 24 }, 'Det finanspolitiska ramverkets paradox'),
       h('div', { alignItems: 'stretch' },
-        halva('Staten driver fram sparande', 'Den tror att sparandet betalar för staten och investeringarna. Därför ska vi spara mer, genom pensionssystem, amorteringskrav och ISK.'),
+        halva('Staten uppmuntrar sparande', 'Staten tros behöva låna det vi sparar, investeringar tros kräva sparande och privat förmögenhet tros avlasta staten. Därför uppmuntras vi att spara: pension, amorteringskrav, ISK.'),
         h('div', { width: 88, alignItems: 'center', justifyContent: 'center', fontSize: 30, fontWeight: 700 }, 'men'),
-        halva('Staten vägrar tillgodose det', 'Budgeten ska vara i balans över en konjunkturcykel. Sparandet får i stället bäras av privata skulder och export.', true)),
-      h('div', { fontSize: 25, marginTop: 24, lineHeight: 1.35 }, 'När skulderna och exporten inte räcker faller efterfrågan och jobben försvinner.'),
-      h('div', { alignItems: 'baseline', marginTop: 6 },
+        halva('Staten vägrar tillgodose det', 'Staten ger ut valutan och kan tillgodose sparandet utan att någon skuldsätter sig och utan att vi skickar reala resurser utomlands. Men ramverket kräver budget i balans.', true)),
+      h('div', { fontSize: 25, marginTop: 18, lineHeight: 1.3 }, 'När privata skulder och export inte räcker faller efterfrågan och jobben försvinner.'),
+      h('div', { alignItems: 'baseline', marginTop: 2 },
         h('div', { fontSize: 50, fontWeight: 700, color: ACC, marginRight: 16 }, glapp()),
         h('div', { fontSize: 25 }, 'arbetstimmar går förlorade varje arbetsdag')),
     ),
