@@ -60,10 +60,10 @@ const steg = (nr: string, rubrik: string, text: string, markera = false) =>
       h('div', { fontSize: 36, fontWeight: 700, color: markera ? ACC : ON }, rubrik),
       h('div', { fontSize: 26, opacity: 0.85, marginTop: 4 }, text)));
 
-const halva = (rubrik: string, text: string, markera = false) =>
+const halva = (rubrik: string, text: string, markera = false, storlek = 23) =>
   h('div', { width: 484, flexDirection: 'column', background: 'rgba(242,248,249,.08)', borderRadius: 12, padding: '16px 22px 20px', borderTop: `6px solid ${markera ? ACC : ON}` },
     h('div', { fontSize: 30, fontWeight: 700, lineHeight: 1.2, color: markera ? ACC : ON }, rubrik),
-    h('div', { fontSize: 23, lineHeight: 1.32, marginTop: 8 }, text));
+    h('div', { fontSize: storlek, lineHeight: 1.32, marginTop: 8 }, text));
 
 export const kort: Record<string, () => Nod> = {
   standard: () =>
@@ -81,6 +81,16 @@ export const kort: Record<string, () => Nod> = {
       h('div', { marginTop: 28, alignItems: 'baseline' },
         h('div', { fontSize: 72, fontWeight: 700, color: ACC, marginRight: 20 }, glapp()),
         h('div', { fontSize: 30 }, 'arbetstimmar går förlorade varje arbetsdag')),
+    ),
+  'sparandets-paradox': () =>
+    ram(
+      h('div', { fontSize: 56, fontWeight: 700, lineHeight: 1.1, marginBottom: 26 }, 'Sparandets paradox'),
+      h('div', { alignItems: 'stretch' },
+        halva('När en sparar mer', 'får den personen en buffert och större trygghet.', false, 27),
+        h('div', { width: 88, alignItems: 'center', justifyContent: 'center', fontSize: 30, fontWeight: 700 }, 'men'),
+        halva('När många sparar samtidigt', 'faller efterfrågan, produktionen bromsar in och kakan som alla ska spara ifrån krymper.', true, 27)),
+      h('div', { fontSize: 27, marginTop: 24, lineHeight: 1.3 }, 'Den enes sparande är den andres förlorade inkomst.'),
+      h('div', { fontSize: 36, fontWeight: 700, marginTop: 8, lineHeight: 1.2 }, 'Försöket att spara mer leder till lägre produktion, inte till mer totalt sparande.'),
     ),
   'ramverkets-paradox': () =>
     ram(
