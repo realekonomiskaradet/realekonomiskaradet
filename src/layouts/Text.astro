@@ -7,7 +7,7 @@ const t = typ(f.typ);
 // Bild och sammanhangsrad länkar till det egna inlägget om det finns, annars till det kommenterade.
 const xLank = f.kalla ?? f.original;
 ---
-<Bas titel={f.titel} beskrivning={f.ingress ?? f.sammanhang}>
+<Bas titel={f.titel} beskrivning={f.ingress ?? f.sammanhang} bild={f.delningsbild ?? f.bild}>
 <div class="sub"><div class="band"><div class="wrap">
 <a class="back" href="/publicerat/">← Publicerat</a>
 <h1>{f.titel}</h1>

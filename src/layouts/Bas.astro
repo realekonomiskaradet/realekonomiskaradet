@@ -8,10 +8,14 @@ import '../styles/global.css';
 interface Props {
   titel?: string;
   beskrivning?: string;
+  bild?: string;
 }
-const { titel, beskrivning = 'Från siffror till verklighet. Realekonomiska rådet granskar Sveriges ekonomi utifrån arbetskraft, material och energi.' } = Astro.props;
+const { titel, bild = '/delning/standard.png', beskrivning = 'Från siffror till verklighet. Realekonomiska rådet granskar Sveriges ekonomi utifrån arbetskraft, material och energi.' } = Astro.props;
 const fullTitel = titel ? `${titel} – Realekonomiska rådet` : 'Realekonomiska rådet';
 const sokvag = Astro.url.pathname;
+// Länkkort på X, LinkedIn och Facebook: adressen och bilden måste vara fullständiga.
+const sidUrl = new URL(sokvag, Astro.site).href;
+const bildUrl = new URL(bild, Astro.site).href;
 const meny = [
   ['/publicerat/', 'Publicerat'],
   ['/resursmonitor/', 'Resursmonitor'],
@@ -30,6 +34,18 @@ const aktiv = (href: string) => sokvag.startsWith(href) || (href === '/kunskapsb
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{fullTitel}</title>
 <meta name="description" content={beskrivning}>
+<link rel="canonical" href={sidUrl}>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Realekonomiska rådet">
+<meta property="og:locale" content="sv_SE">
+<meta property="og:url" content={sidUrl}>
+<meta property="og:title" content={titel ?? 'Realekonomiska rådet'}>
+<meta property="og:description" content={beskrivning}>
+<meta property="og:image" content={bildUrl}>
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content={titel ?? 'Realekonomiska rådet'}>
+<meta name="twitter:description" content={beskrivning}>
+<meta name="twitter:image" content={bildUrl}>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <script is:inline>
 // Läs in valt läge innan sidan ritas, så att den inte blinkar.
