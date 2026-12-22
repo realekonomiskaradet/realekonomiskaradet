@@ -49,6 +49,17 @@ const steg = (nr: string, rubrik: string, text: string, markera = false) =>
       h('div', { fontSize: 36, fontWeight: 700, color: markera ? ACC : ON }, rubrik),
       h('div', { fontSize: 26, opacity: 0.85, marginTop: 4 }, text)));
 
+const kolumn = (nr: string, rubrik: string, rader: [string, boolean][], sist = false) =>
+  h('div', { width: 316, flexDirection: 'column', background: 'rgba(242,248,249,.08)', borderRadius: 12, padding: '20px 22px', borderTop: `6px solid ${sist ? ACC : ON}` },
+    h('div', { fontSize: 22, fontWeight: 700, opacity: 0.7, marginBottom: 6 }, nr),
+    h('div', { fontSize: 27, fontWeight: 700, lineHeight: 1.2, marginBottom: 14, color: sist ? ACC : ON }, rubrik),
+    ...rader.map(([t, markera]) =>
+      h('div', { fontSize: 21, lineHeight: 1.3, marginTop: 10, color: markera ? ACC : ON, fontWeight: markera ? 700 : 400 }, t)));
+
+// Typsnittet saknar pilen, så den ritas som en triangel.
+const pil = () => h('div', { width: 54, alignItems: 'center', justifyContent: 'center' },
+  h('div', { width: 0, height: 0, borderTop: '18px solid transparent', borderBottom: '18px solid transparent', borderLeft: `24px solid ${ON}`, opacity: 0.85 }));
+
 export const kort: Record<string, () => Nod> = {
   standard: () =>
     ram(
@@ -68,11 +79,23 @@ export const kort: Record<string, () => Nod> = {
     ),
   'ramverkets-paradox': () =>
     ram(
-      h('div', { fontSize: 50, fontWeight: 700, lineHeight: 1.1, marginBottom: 24 }, 'Det finanspolitiska ramverkets paradox'),
-      h('div', { flexDirection: 'column' },
-        steg('1', 'Staten driver fram en vilja att spara', 'Skatter i kronor, pensionssparande, amorteringskrav'),
-        steg('2', 'men vägrar tillföra kronorna', 'Budget i balans över en konjunkturcykel'),
-        steg('3', 'Sparviljan blir arbetslöshet', `${glapp()} arbetstimmar går förlorade varje arbetsdag`, true)),
+      h('div', { fontSize: 46, fontWeight: 700, lineHeight: 1.1, marginBottom: 26 }, 'Det finanspolitiska ramverkets paradox'),
+      h('div', { alignItems: 'stretch' },
+        kolumn('1', 'Staten skapar viljan att spara kronor', [
+          ['Skatterna måste betalas i kronor', false],
+          ['Pension, amorteringskrav och ISK uppmuntrar sparande', false],
+        ]),
+        pil(),
+        kolumn('2', 'Nettosparande kräver nya kronor', [
+          ['Statens underskott: stoppas av balansmålet', true],
+          ['Exportöverskott: beror på utlandet', false],
+          ['Banklån: varje krona motsvaras av en skuld', false],
+        ]),
+        pil(),
+        kolumn('3', 'Räcker det inte, köper vi mindre', [
+          ['Försäljning och produktion faller', false],
+          [`${glapp()} arbetstimmar går förlorade varje arbetsdag`, true],
+        ], true)),
     ),
 };
 

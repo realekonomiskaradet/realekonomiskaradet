@@ -1,12 +1,12 @@
 ---
 layout: ../../layouts/Sida.astro
 titel: Det finanspolitiska ramverkets paradox
-ingress: Staten skapar en efterfrågan på kronor, genom skatteplikten och genom en politik som uppmuntrar sparande. Samtidigt hindrar staten sig själv, genom det finanspolitiska ramverket, från att tillgodose den efterfrågan. Resultatet blir att ekonomin saktar in och arbetslösheten stiger.
+ingress: Staten är ensam om att ge ut kronan och måste därför tillgodose hushållens och företagens behov av att betala skatt och deras önskan att spara. Genom skatteplikten, pensionssystemet och annan politik som uppmuntrar sparande skapar staten själv den efterfrågan på kronor som ramverket sedan hindrar staten från att tillgodose. Med en budget i balans måste privata lån och exportöverskott bära sparandet, och när de inte räcker blir resultatet arbetslöshet.
 tillbaka: ["/kunskapsbank/", "Kunskapsbank"]
 delningsbild: /delning/ramverkets-paradox.png
 ---
 
-![Det finanspolitiska ramverkets paradox i tre steg: staten driver fram en vilja att spara, vägrar tillföra kronorna, och sparviljan blir arbetslöshet.](/delning/ramverkets-paradox.png)
+![Det finanspolitiska ramverkets paradox i tre led: staten skapar viljan att spara kronor; nettosparande kräver nya kronor, men statens underskott stoppas av balansmålet, exportöverskottet beror på utlandet och varje krona från banklån motsvaras av en skuld; räcker det inte köper vi mindre, produktionen faller och arbetstimmar går förlorade.](/delning/ramverkets-paradox.png)
 
 ### Ekonomin som ett kraftverk
 
