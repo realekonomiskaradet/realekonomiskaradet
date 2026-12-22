@@ -23,6 +23,13 @@ const h = (type: string, style: Record<string, any>, ...children: any[]): Nod =>
 const nf = (n: number) => Math.round(n).toLocaleString('sv-SE').replace(/\u00a0/g, ' ');
 const glapp = () => nf(glappPerDag);
 
+// Samma märke som i sajtens sidhuvud (src/layouts/Bas.astro).
+const LOGGA = `<svg xmlns="http://www.w3.org/2000/svg" width="34" height="34" viewBox="0 0 34 34"><rect x="1" y="1" width="32" height="32" rx="3" fill="none" stroke="${ON}" stroke-width="2"/><rect x="7" y="18" width="4" height="9" fill="${ON}"/><rect x="15" y="12" width="4" height="15" fill="${ON}"/><rect x="23" y="7" width="4" height="20" fill="${ACC}"/></svg>`;
+const logga = (storlek: number): Nod => ({
+  type: 'img',
+  props: { src: `data:image/svg+xml;base64,${Buffer.from(LOGGA).toString('base64')}`, width: storlek, height: storlek },
+});
+
 const ram = (...innehall: Nod[]) =>
   // Satori räknar padding utanför bredden, så marginalerna ligger i en inre ruta med fast mått.
   h('div', { width: 1200, height: 630, background: MAIN },
@@ -30,7 +37,10 @@ const ram = (...innehall: Nod[]) =>
     ...innehall,
     h('div', { flexGrow: 1 }),
     // X lägger sidans titel nere till vänster i bilden, så avsändaren står till höger.
-    h('div', { justifyContent: 'flex-end', fontSize: 26, opacity: 0.85 }, 'Realekonomiska rådet · realekonomiskaradet.se')));
+    h('div', { justifyContent: 'flex-end', alignItems: 'center', fontSize: 26 },
+      logga(44),
+      h('div', { fontWeight: 700, marginLeft: 14 }, 'Realekonomiska rådet'),
+      h('div', { marginLeft: 18, opacity: 0.85 }, 'realekonomiskaradet.se'))));
 
 const siffra = (storlek: number) =>
   h('div', { flexDirection: 'column' },
