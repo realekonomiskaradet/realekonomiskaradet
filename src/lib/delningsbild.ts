@@ -36,10 +36,11 @@ const ram = (...innehall: Nod[]) =>
    h('div', { width: 1056, height: 518, margin: '56px 72px', color: ON, flexDirection: 'column', fontFamily: 'Public Sans' },
     ...innehall,
     h('div', { flexGrow: 1 }),
-    // X lägger sidans titel nere till vänster i bilden, så avsändaren står till höger.
-    h('div', { justifyContent: 'flex-end', alignItems: 'center', fontSize: 26 },
-      logga(44),
-      h('div', { fontWeight: 700, marginLeft: 14 }, 'Realekonomiska rådet'),
+    // Loggan och namnet till vänster, adressen till höger. X lägger sidans titel nere till vänster, så adressen syns alltid.
+    h('div', { justifyContent: 'space-between', alignItems: 'center', fontSize: 26 },
+      h('div', { alignItems: 'center' },
+        logga(44),
+        h('div', { fontWeight: 700, marginLeft: 14 }, 'Realekonomiska rådet')),
       h('div', { marginLeft: 18, opacity: 0.85 }, 'realekonomiskaradet.se'))));
 
 const siffra = (storlek: number) =>
