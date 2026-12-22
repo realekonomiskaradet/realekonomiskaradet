@@ -26,9 +26,9 @@ Den som sparar lägger inte hela sin inkomst på varor och tjänster. Efterfråg
 
 Staten ger dessutom ut valutan och kan därför förse ekonomin med sparande utan att någon av oss behöver skuldsätta sig, och utan att vi behöver skicka våra reala resurser utomlands. Men från 2027 kräver ramverket att den offentliga sektorns budget ska vara i balans över en konjunkturcykel, och dessförinnan var målet till och med ett överskott.
 
-Det är ramverkets paradox: **staten vägrar, genom sitt eget överskotts- eller balansmål, att tillgodose det sparande som den själv uppmuntrar.**
+*Källa till budgetmålen: [Det finanspolitiska ramverket](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/regeringens-skrivelse/det-finanspolitiska-ramverket_hd0376/html/), regeringens skrivelse 2025/26:76, avsnitt 3.1. Till och med 2026 är målet ett överskott på en tredjedels procent av BNP i genomsnitt över en konjunkturcykel. Från 2027 är det balans.*
 
-*Källa: regeringens skrivelse 2025/26:76, Det finanspolitiska ramverket.*
+Det är ramverkets paradox: **staten vägrar, genom sitt eget överskotts- eller balansmål, att tillgodose det sparande som den själv uppmuntrar.**
 
 ### Följden: skulder, export och arbetslöshet
 
