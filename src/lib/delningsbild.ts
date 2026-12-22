@@ -83,12 +83,11 @@ export const kort: Record<string, () => Nod> = {
     ),
   'ramverkets-paradox': () =>
     ram(
-      h('div', { fontSize: 46, fontWeight: 700, lineHeight: 1.1 }, 'Det finanspolitiska ramverkets paradox'),
-      h('div', { fontSize: 25, marginTop: 12, marginBottom: 22, opacity: 0.9 }, 'Politiken tror att privat sparande finansierar staten och investeringarna. Därför:'),
+      h('div', { fontSize: 50, fontWeight: 700, lineHeight: 1.1, marginBottom: 28 }, 'Det finanspolitiska ramverkets paradox'),
       h('div', { alignItems: 'stretch' },
-        halva('Staten driver fram sparande', 'Genom skatter, pensionssystem, amorteringskrav och ISK får den oss att vilja spara mer.'),
+        halva('Staten driver fram sparande', 'Den tror att sparandet betalar för staten och investeringarna. Därför ska vi spara mer, genom pensionssystem, amorteringskrav och ISK.'),
         h('div', { width: 88, alignItems: 'center', justifyContent: 'center', fontSize: 30, fontWeight: 700 }, 'men'),
-        halva('Staten vägrar tillgodose det', 'Budgeten ska vara i balans. Sparandet får bäras av privata skulder och export.', true)),
+        halva('Staten vägrar tillgodose det', 'Budgeten ska vara i balans över en konjunkturcykel. Sparandet får i stället bäras av privata skulder och export.', true)),
       h('div', { fontSize: 25, marginTop: 24, lineHeight: 1.35 }, 'När skulderna och exporten inte räcker faller efterfrågan och jobben försvinner.'),
       h('div', { alignItems: 'baseline', marginTop: 6 },
         h('div', { fontSize: 50, fontWeight: 700, color: ACC, marginRight: 16 }, glapp()),

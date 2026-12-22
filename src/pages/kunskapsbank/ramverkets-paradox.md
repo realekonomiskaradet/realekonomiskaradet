@@ -6,7 +6,7 @@ tillbaka: ["/kunskapsbank/", "Kunskapsbank"]
 delningsbild: /delning/ramverkets-paradox.png
 ---
 
-![Det finanspolitiska ramverkets paradox. Föreställningen är att privat sparande finansierar staten och investeringarna. Därför driver staten fram sparande, genom skatter, pensionssystem, amorteringskrav och ISK. Men av samma skäl vägrar staten att tillgodose sparandet, eftersom budgeten ska vara i balans över en konjunkturcykel. Följden är att sparandet hänger på privat skuldsättning och export, och när de inte räcker faller efterfrågan och arbetstimmar går förlorade.](/delning/ramverkets-paradox.png)
+![Det finanspolitiska ramverkets paradox. Staten driver fram sparande: den tror att sparandet betalar för staten och investeringarna, och därför ska vi spara mer, genom pensionssystem, amorteringskrav och ISK. Men staten vägrar tillgodose det: budgeten ska vara i balans över en konjunkturcykel, och sparandet får i stället bäras av privata skulder och export. När de inte räcker faller efterfrågan och jobben försvinner.](/delning/ramverkets-paradox.png)
 
 ### Föreställningen: sparandet kommer först
 
