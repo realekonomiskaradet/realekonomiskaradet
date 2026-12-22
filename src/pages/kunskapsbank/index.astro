@@ -4,6 +4,11 @@ import SektorSimulator from '../../components/SektorSimulator.astro';
 import Betalningsschema from '../../components/Betalningsschema.astro';
 import { Content as Steg } from '../../innehall/arbetsloshet-steg.md';
 import { Content as Betalar } from '../../innehall/sa-betalar-staten.md';
+// Förklaringar: varje .md-fil i den här mappen hamnar i listan automatiskt.
+const filer = import.meta.glob('./*.md', { eager: true }) as Record<string, any>;
+const forklaringar = Object.entries(filer)
+  .map(([fil, m]) => ({ url: `/kunskapsbank/${fil.slice(2, -3)}/`, ...m.frontmatter }))
+  .sort((a, b) => a.titel.localeCompare(b.titel, 'sv'));
 // Faktasidor: skapa sidan i src/pages/fakta/ och ändra status till 'Klar'.
 const sidor = [
   { url: '/fakta/arbetsloshet/', titel: 'Arbetslöshet', text: 'Hur många som vill arbeta men inte får, månad för månad.', status: 'Klar' },
@@ -21,6 +26,16 @@ const sidor = [
 <h1>Kunskapsbank</h1>
 <p class="lead" style="opacity:1;margin:0">Kronan är ett statligt monopol, och hela ekonomin är byggd kring den. Här beskrivs hur statens betalningar faktiskt går till, med källor från Riksbanken, Riksgälden och Ekonomistyrningsverket. Här finns också faktasidor med officiell statistik som uppdateras automatiskt.</p>
 </div></div></div>
+<div class="band"><div class="wrap">
+<h2 id="forklaringar" style="margin-top:0">Förklaringar</h2>
+<div class="policy">
+{forklaringar.map((f) => (
+  <article>
+    <div><h3><a href={f.url}>{f.titel}</a></h3><p>{f.ingress}</p></div>
+  </article>
+))}
+</div>
+</div></div>
 <div class="band"><div class="wrap">
 <h2 id="fakta" style="margin-top:0">Fakta och räknare</h2>
 <p style="max-width:70ch">Officiell statistik om Sveriges ekonomi, en sida per mått. Siffrorna hämtas automatiskt från SCB och andra myndigheter.</p>
