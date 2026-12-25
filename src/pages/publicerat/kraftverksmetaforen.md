@@ -159,7 +159,7 @@ Man kan i stället tänka sig att de pengar som kommer från kranen privata kred
 
 Vatten ur kranen export tar vägen direkt genom turbinen eftersom vattnet uppstår genom försäljning. Men export innebär inte ”gratis” arbetstillfällen eftersom den innebär att vi skickar våra reala resurser och frukten av vårt arbete utomlands i stället för att njuta av dem själva. Export leder till ökad efterfrågan och högre resursutnyttjande men till produktion av sådant som vi själva inte kommer i åtnjutande av.
 
-### Räntevapnets paradox: strypning och stimulans
+### Räntevapnets paradox: att bekämpa inflation med inflation
 
 När inflation uppstår och densiteten på vattnet minskar, oavsett om det beror på ett fullt rör eller utbudschocker, griper centralbanken till sitt enda verktyg: styrräntan. Men vad händer egentligen i kraftverket när räntan höjs?
 
