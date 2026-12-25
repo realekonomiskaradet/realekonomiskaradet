@@ -1,12 +1,12 @@
 ---
 layout: ../../layouts/Sida.astro
 titel: Räntevapnets paradox
-ingress: Riksbanken höjer räntan för att minska efterfrågan och därmed inflationen. Men räntan är också en inkomst som staten betalar ut, en kostnad för företagen och ett påslag på priset för allt som ska levereras längre fram. Staten bekämpar alltså inflationen med ett verktyg som självt driver på den, och inkomsterna går till de redan förmögna.
+ingress: Riksbanken höjer räntan för att minska efterfrågan och därmed inflationen. Men räntan är också en inkomst som staten betalar ut, en kostnad för företagen och ett påslag på priset för allt som ska levereras längre fram. Staten bekämpar alltså inflationen med ett verktyg som självt driver på den. Dessutom är räntan regressiv: den som har mest finansiella tillgångar får mest.
 tillbaka: ["/kunskapsbank/", "Kunskapsbank"]
 delningsbild: /delning/rantevapnets-paradox.png
 ---
 
-![Räntevapnets paradox. Räntan ska minska inflationen: Låntagare får mindre kvar att handla för och färre tar nya lån. När efterfrågan minskar ska priserna sluta stiga. Men räntan driver också på den: Den är en inkomst som staten betalar ut, en kostnad för företagen och ett påslag på priset för allt som levereras längre fram. Staten bekämpar inflationen med ett verktyg som självt driver på den. Samtidigt omfördelas inkomster till de redan förmögna.](/delning/rantevapnets-paradox.png)
+![Räntevapnets paradox. Räntan ska minska inflationen: Låntagare får mindre kvar att handla för och färre tar nya lån. När efterfrågan minskar ska priserna sluta stiga. Men räntan driver också på den: Den är en inkomst som staten betalar ut, en kostnad för företagen och ett påslag på priset för allt som levereras längre fram. Staten bekämpar inflationen med ett verktyg som självt driver på den. Och den som har mest finansiella tillgångar får mest ränta.](/delning/rantevapnets-paradox.png)
 
 ### Tanken: högre ränta minskar efterfrågan
 
@@ -42,9 +42,11 @@ I Sverige har hushållen stora lån, de flesta med rörlig ränta, och staten ha
 
 Räntan kan alltså se ut att fungera. Men det sker genom att människor får mindre att handla för och att en del förlorar jobbet, samtidigt som räntan höjer både företagens kostnader och priserna för framtida leverans.
 
-### Priset: en omfördelning till de redan förmögna
+### Priset: den som har mest får mest
 
-Vilken sida som än väger tyngst flyttar en höjd ränta köpkraft från löntagare och välfärd till dem som redan äger finansiella tillgångar. Det gäller både de privata och de statliga betalningarna. Låntagarnas räntekostnader blir inkomster för bankerna, deras ägare och dem som har sparat. Statens räntebetalningar går till de redan förmögna, medan nedskärningarna och skattehöjningarna riskerar att drabba dem som inte är det.
+Ränta betalas till den som har finansiella tillgångar, ungefär i förhållande till hur stora de är. Den som inte har några får ingenting, och den som har lån får betala. Finansiella tillgångar är dessutom mer ojämnt fördelade än inkomster. Därför är en höjd ränta regressiv, vilken sida som än väger tyngst.
+
+Det gäller både de privata och de statliga betalningarna. Låntagarnas räntekostnader blir inkomster för bankerna, deras ägare och dem som har sparat. Statens räntebetalningar når på samma sätt dem som har tillgångar, direkt eller via till exempel banker och pensionsfonder. De nedskärningar och skattehöjningar som kan följa drabbar däremot även dem som inte får någon ränta.
 
 Räntan är inte heller något som marknaden tvingar på oss. Staten ger ut valutan, och vad den betalar i ränta på den är ett politiskt beslut.
 
