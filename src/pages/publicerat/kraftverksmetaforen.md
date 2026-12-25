@@ -163,7 +163,7 @@ Vatten ur kranen export tar vägen direkt genom turbinen eftersom vattnet uppst�
 
 När inflation uppstår och densiteten på vattnet minskar, oavsett om det beror på ett fullt rör eller utbudschocker, griper centralbanken till sitt enda verktyg: styrräntan. Men vad händer egentligen i kraftverket när räntan höjs?
 
-Den ortodoxa teorin hävdar att en högre ränta får hushåll att rationellt skjuta upp konsumtion. Verkligheten är en helt annan. Räntevapnet utlöser en rad komplexa och ofta motriktade mekanismer i vårt system.
+Enligt den ortodoxa teorin dämpar en högre ränta efterfrågan på flera sätt samtidigt: lån blir dyrare för företag och hushåll, tillgångspriserna faller, valutan stärks och förväntningarna om framtida inflation sjunker. Men alla dessa kanaler antar att räntan bara verkar åt ett håll. I kraftverket ser vi att den samtidigt flyttar vatten till dem som äger fordringar, och att statens räntebetalningar fyller på reservoaren.
 
 Kassaflödeschocken (Privata kranen och avloppet). För högt skuldsatta hushåll och företag fungerar räntehöjningen som en brutal strypning. Vatten sugs direkt från låntagare (som har en hög konsumtionsbenägenhet) och överförs via banksystemet till sparare (som har en låg konsumtionsbenägenhet). Den aggregerade sparventilen dras åt hårt. Samtidigt skruvas kranen för nya privata krediter åt, och fler väljer att öppna amorteringsavloppet. Efterfrågan krossas på marginalen.
 
