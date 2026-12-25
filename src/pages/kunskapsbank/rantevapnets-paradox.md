@@ -1,12 +1,12 @@
 ---
 layout: ../../layouts/Sida.astro
 titel: Räntevapnets paradox
-ingress: Riksbanken höjer räntan för att dämpa efterfrågan och därmed inflationen. Men en högre ränta är också inflationsdrivande. Staten betalar ut mer ränta, företagens kostnader ökar och priserna för framtida leverans stiger snabbare.
+ingress: Riksbanken höjer räntan för att minska efterfrågan och därmed inflationen. Men räntan är också en inkomst som staten betalar ut, en kostnad för företagen och ett påslag på priset för allt som ska levereras längre fram. Staten bekämpar alltså inflationen med ett verktyg som självt driver på den, och inkomsterna går till de redan förmögna.
 tillbaka: ["/kunskapsbank/", "Kunskapsbank"]
 delningsbild: /delning/rantevapnets-paradox.png
 ---
 
-![Räntevapnets paradox. Räntan ska minska inflationen: Låntagare får mindre kvar att handla för och färre tar nya lån. Efterfrågan minskar. Men räntan är också inflationsdrivande: Staten betalar ut mer ränta, företagens kostnader ökar och priserna för framtida leverans stiger snabbare. Staten bekämpar inflationen med ett verktyg som självt driver på den.](/delning/rantevapnets-paradox.png)
+![Räntevapnets paradox. Räntan ska minska inflationen: Låntagare får mindre kvar att handla för och färre tar nya lån. När efterfrågan minskar ska priserna sluta stiga. Men räntan driver också på den: Den är en inkomst som staten betalar ut, en kostnad för företagen och ett påslag på priset för allt som levereras längre fram. Staten bekämpar inflationen med ett verktyg som självt driver på den. Samtidigt omfördelas inkomster till de redan förmögna.](/delning/rantevapnets-paradox.png)
 
 ### Tanken: högre ränta minskar efterfrågan
 
