@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/Sida.astro
 titel: Räntevapnets paradox
-ingress: Riksbanken höjer räntan för att minska efterfrågan och därmed inflationen. Men räntan är också en inkomst som staten betalar ut, en kostnad för företagen och ett påslag på priset för allt som ska levereras längre fram. Staten bekämpar alltså inflationen med ett verktyg som självt driver på den. Dessutom är räntan regressiv: den som har mest finansiella tillgångar får mest.
+ingress: Riksbanken höjer räntan för att minska efterfrågan och därmed inflationen. Men räntan är också en inkomst som staten betalar ut, en kostnad för företagen och ett påslag på priset för allt som ska levereras längre fram. Staten bekämpar alltså inflationen med ett verktyg som självt driver på den. Dessutom är räntan regressiv, eftersom den som har mest finansiella tillgångar får mest.
 tillbaka: ["/kunskapsbank/", "Kunskapsbank"]
 delningsbild: /delning/rantevapnets-paradox.png
 ---
