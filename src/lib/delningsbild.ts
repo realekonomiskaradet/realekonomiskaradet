@@ -110,8 +110,8 @@ export const kort: Record<string, () => Nod> = {
       h('div', { alignItems: 'stretch' },
         halva('Räntan höjs för att få ned inflationen', 'Lån blir dyrare, efterfrågan minskar och jobb försvinner.', false, 27),
         h('div', { width: 88, alignItems: 'center', justifyContent: 'center', fontSize: 30, fontWeight: 700 }, 'men'),
-        halva('Räntan är själv inflation', 'Staten bestämmer att dess valuta ska vara mindre värd för varje år. Ju högre ränta, desto snabbare.', true, 27)),
-      h('div', { fontSize: 38, fontWeight: 700, marginTop: 30, lineHeight: 1.25 }, 'Staten bekämpar inflation med inflation.'),
+        halva('Räntan höjer priserna framåt', 'Ju högre ränta, desto mer stiger priset för varje år som leveransen ligger längre fram.', true, 27)),
+      h('div', { fontSize: 34, fontWeight: 700, marginTop: 30, lineHeight: 1.25 }, 'Verktyget mot inflationen är självt inflationsdrivande.'),
     ),
 };
 

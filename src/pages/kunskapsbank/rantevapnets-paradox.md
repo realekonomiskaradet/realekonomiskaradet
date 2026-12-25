@@ -1,24 +1,26 @@
 ---
 layout: ../../layouts/Sida.astro
 titel: Räntevapnets paradox
-ingress: Riksbanken höjer räntan för att få ned inflationen. Men räntan är själv den takt i vilken staten låter sin egen valuta förlora i värde. Staten bekämpar alltså inflation med inflation.
+ingress: Riksbanken höjer räntan för att få ned inflationen. Men räntan bestämmer också hur mycket högre priset är på det som ska levereras längre fram. Ju högre ränta, desto snabbare stiger de priserna. Verktyget mot inflationen är alltså självt inflationsdrivande.
 tillbaka: ["/kunskapsbank/", "Kunskapsbank"]
 delningsbild: /delning/rantevapnets-paradox.png
 ---
 
-![Räntevapnets paradox. Räntan höjs för att få ned inflationen: Lån blir dyrare, efterfrågan minskar och jobb försvinner. Men räntan är själv inflation: Staten bestämmer att dess valuta ska vara mindre värd för varje år. Ju högre ränta, desto snabbare. Staten bekämpar inflation med inflation.](/delning/rantevapnets-paradox.png)
+![Räntevapnets paradox. Räntan höjs för att få ned inflationen: Lån blir dyrare, efterfrågan minskar och jobb försvinner. Men räntan höjer priserna framåt: Ju högre ränta, desto mer stiger priset för varje år som leveransen ligger längre fram. Verktyget mot inflationen är självt inflationsdrivande.](/delning/rantevapnets-paradox.png)
 
 ### Föreställningen: högre ränta ger lägre inflation
 
 När priserna stiger höjer Riksbanken styrräntan, oavsett om orsaken är att efterfrågan är större än vad vi kan producera eller att till exempel energin har blivit dyrare. Enligt den gängse teorin dämpar en högre ränta efterfrågan på flera sätt samtidigt: lån blir dyrare för företag och hushåll, tillgångspriserna faller, kronan stärks och förväntningarna om framtida inflation sjunker. När efterfrågan dämpas ska priserna sluta stiga.
 
-### Paradoxen: räntan är själv inflation
+### Paradoxen: räntan höjer priserna framåt
 
-Staten är ensam om att ge ut kronor och bestämmer därför räntan på dem. Med räntan bestämmer staten hur många fler kronor en krona i dag ska bli i framtiden, och därmed också vad det kostar att få något levererat längre fram.
+Staten är ensam om att ge ut kronor och sätter därför två priser på dem. Det ena är räntan, alltså hur många kronor en krona i dag ger längre fram. Det andra är vad staten betalar när den köper arbete, varor och tjänster.
 
-Den som har en vara kan nämligen sälja den i dag och få ränta på pengarna. För att vänta ett år med både leverans och betalning behöver säljaren ett pris som är så mycket högre att det motsvarar räntan. Är räntan 2 procent blir priset för leverans om ett år ungefär 2 procent högre än priset i dag. Höjs räntan till 4 procent blir det ungefär 4 procent högre.
+Räntan slår direkt igenom i priserna för framtida leverans. Den som har en vara kan sälja den i dag och få ränta på pengarna. För att vänta ett år med både leverans och betalning behöver säljaren ett pris som är så mycket högre att det motsvarar räntan. Är räntan 2 procent blir priset för leverans om ett år ungefär 2 procent högre än priset i dag. Höjs räntan till 4 procent blir det ungefär 4 procent högre.
 
-Priser som fortlöpande stiger ju längre fram i tiden leveransen ligger är just vad vi menar med inflation. Den takten bestämmer staten själv med räntan. Det är räntevapnets paradox: **staten försöker bekämpa inflationen genom att garantera att dess egen valuta fortlöpande förlorar i värde.** Ju mer räntan höjs, desto snabbare går det.
+Det är räntevapnets paradox: **staten försöker få ned inflationen med ett verktyg som självt bygger in stigande priser.** Ju högre ränta, desto snabbare stiger priserna för leverans längre fram.
+
+Det är ingen prognos för vad saker faktiskt kommer att kosta. Hur prisnivån förändras över tid beror på det andra priset, alltså på vad staten betalar när den köper något. Men priserna för framtida leverans är priser som företag möter redan i dag, och de kan påverka vart prisnivån tar vägen.
 
 ### Varför ser räntan ändå ut att fungera?
 
@@ -32,7 +34,7 @@ Vilken sida som väger tyngst beror på hur stora de privata skulderna är, hur 
 
 I Sverige har hushållen stora lån, de flesta med rörlig ränta, och staten har gett ut förhållandevis lite statspapper. Statens ränteutgifter räknas dessutom in i budgetmålet, så de kan mötas av nedskärningar på annat håll eller höjda skatter. Därför bromsar räntan ekonomin här, och när efterfrågan minskar försvinner jobb.
 
-Det som ser ut som att räntan botar inflationen är alltså att människor får mindre att handla för och att en del förlorar jobbet. Samtidigt fortsätter räntan att skriva ned valutans värde.
+Det som ser ut som att räntan botar inflationen är alltså att människor får mindre att handla för och att en del förlorar jobbet. Samtidigt höjer räntan priserna för allt som avtalas för framtida leverans.
 
 ### Priset: en omfördelning till de redan förmögna
 
