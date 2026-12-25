@@ -1,12 +1,12 @@
 ---
 layout: ../../layouts/Sida.astro
 titel: Räntevapnets paradox
-ingress: Riksbanken höjer räntan för att minska efterfrågan och därmed inflationen. Men räntan är också en inkomst som staten betalar ut, en kostnad för företagen och ett påslag på priset för allt som ska levereras längre fram. Staten bekämpar alltså inflationen med ett verktyg som självt driver på den. Dessutom är räntan regressiv, eftersom den som har mest finansiella tillgångar får mest.
+ingress: Riksbanken höjer räntan för att få ned inflationen. Enligt den gängse teorin blir lån dyrare, tillgångspriserna faller, kronan stärks och förväntningarna om inflation sjunker, och då minskar efterfrågan. Men räntan är också en inkomst som staten betalar ut, en kostnad för företagen och ett påslag på priset för allt som ska levereras längre fram. Staten bekämpar alltså inflationen med ett verktyg som självt driver på den. Dessutom är räntan regressiv, eftersom den som har mest finansiella tillgångar får mest.
 tillbaka: ["/kunskapsbank/", "Kunskapsbank"]
 delningsbild: /delning/rantevapnets-paradox.png
 ---
 
-![Räntevapnets paradox. Räntan ska minska inflationen: Låntagare får mindre kvar att handla för och färre tar nya lån. När efterfrågan minskar ska priserna sluta stiga. Men räntan driver också på den: Den är en inkomst som staten betalar ut, en kostnad för företagen och ett påslag på priset för allt som levereras längre fram. Staten bekämpar inflationen med ett verktyg som självt driver på den. Och den som har mest finansiella tillgångar får mest ränta.](/delning/rantevapnets-paradox.png)
+![Räntevapnets paradox. Räntan ska minska inflationen: Enligt den gängse teorin blir lån dyrare, tillgångspriserna faller, kronan stärks och förväntningarna om inflation sjunker. Då ska efterfrågan minska. Men räntan driver också på den: När räntan höjs betalar staten ut mer ränta, företagens kostnader ökar och priset stiger på allt som ska levereras längre fram. Staten bekämpar inflationen med ett verktyg som självt driver på den.](/delning/rantevapnets-paradox.png)
 
 ### Tanken: högre ränta minskar efterfrågan
 

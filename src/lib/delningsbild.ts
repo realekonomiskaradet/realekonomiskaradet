@@ -106,13 +106,12 @@ export const kort: Record<string, () => Nod> = {
     ),
   'rantevapnets-paradox': () =>
     ram(
-      h('div', { fontSize: 56, fontWeight: 700, lineHeight: 1.1, marginBottom: 26 }, 'Räntevapnets paradox'),
+      h('div', { fontSize: 56, fontWeight: 700, lineHeight: 1.1, marginBottom: 22 }, 'Räntevapnets paradox'),
       h('div', { alignItems: 'stretch' },
-        halva('Räntan ska minska inflationen', 'Låntagare får mindre kvar att handla för och färre tar nya lån. När efterfrågan minskar ska priserna sluta stiga.', false, 27),
+        halva('Räntan ska minska inflationen', 'Enligt den gängse teorin blir lån dyrare, tillgångspriserna faller, kronan stärks och förväntningarna om inflation sjunker. Då ska efterfrågan minska.', false, 26),
         h('div', { width: 88, alignItems: 'center', justifyContent: 'center', fontSize: 30, fontWeight: 700 }, 'men'),
-        halva('Räntan driver också på den', 'Den är en inkomst som staten betalar ut, en kostnad för företagen och ett påslag på priset för allt som levereras längre fram.', true, 27)),
+        halva('Räntan driver också på den', 'När räntan höjs betalar staten ut mer ränta, företagens kostnader ökar och priset stiger på allt som ska levereras längre fram.', true, 26)),
       h('div', { fontSize: 31, fontWeight: 700, marginTop: 30, lineHeight: 1.25 }, 'Staten bekämpar inflationen med ett verktyg som självt driver på den.'),
-      h('div', { fontSize: 27, marginTop: 8, lineHeight: 1.3 }, 'Och den som har mest finansiella tillgångar får mest ränta.'),
     ),
 };
 
