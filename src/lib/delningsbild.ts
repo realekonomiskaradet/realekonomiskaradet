@@ -108,10 +108,10 @@ export const kort: Record<string, () => Nod> = {
     ram(
       h('div', { fontSize: 56, fontWeight: 700, lineHeight: 1.1, marginBottom: 26 }, 'Räntevapnets paradox'),
       h('div', { alignItems: 'stretch' },
-        halva('Räntan ska bromsa', 'Låntagarna får mindre kvar att handla för och färre tar nya lån. Efterfrågan minskar.', false, 27),
+        halva('Räntan höjs för att få ned inflationen', 'Lån blir dyrare, efterfrågan minskar och jobb försvinner.', false, 27),
         h('div', { width: 88, alignItems: 'center', justifyContent: 'center', fontSize: 30, fontWeight: 700 }, 'men'),
-        halva('Samma ränta gasar', 'Staten betalar ut mer ränta till de redan förmögna, och priset på allt som ska levereras i framtiden höjs.', true, 27)),
-      h('div', { fontSize: 34, fontWeight: 700, marginTop: 28, lineHeight: 1.25 }, 'Staten försöker bekämpa inflationen genom att garantera att dess egen valuta fortlöpande förlorar i värde.'),
+        halva('Räntan är själv inflation', 'Staten bestämmer att dess valuta ska vara mindre värd för varje år. Ju högre ränta, desto snabbare.', true, 27)),
+      h('div', { fontSize: 38, fontWeight: 700, marginTop: 30, lineHeight: 1.25 }, 'Staten bekämpar inflation med inflation.'),
     ),
 };
 
