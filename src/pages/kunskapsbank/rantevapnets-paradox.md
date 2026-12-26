@@ -1,12 +1,12 @@
 ---
 layout: ../../layouts/Sida.astro
 titel: Räntevapnets paradox
-ingress: Riksbanken höjer räntan för att få ned inflationen. Då blir lån dyrare. Enligt den gängse teorin faller också tillgångspriserna, kronan stärks och förväntningarna om inflation sjunker, och tillsammans ska det dämpa efterfrågan, löner och priser. Men räntan är också en inkomst som staten betalar ut, en kostnad för företagen och ett påslag på priset för allt som ska levereras längre fram. Staten bekämpar alltså inflationen med ett verktyg som självt driver på den. Dessutom är räntan regressiv, eftersom den som har mest finansiella tillgångar får mest.
+ingress: Riksbanken höjer räntan för att få ned inflationen. Då blir lån dyrare. Enligt den gängse teorin faller också tillgångspriserna, kronan stärks och förväntningarna om inflation sjunker, och tillsammans ska det dämpa efterfrågan, löner och priser. Men flera av de antagandena står på skakig grund. Räntan är dessutom en inkomst som staten betalar ut, en kostnad för företagen och ett påslag på priset för allt som ska levereras längre fram. Staten bekämpar alltså inflationen med ett verktyg som självt driver på den. Räntan är också regressiv, eftersom den som har mest finansiella tillgångar får mest.
 tillbaka: ["/kunskapsbank/", "Kunskapsbank"]
 delningsbild: /delning/rantevapnets-paradox.png
 ---
 
-![Räntevapnets paradox. Räntan ska minska inflationen: Lån blir dyrare. Enligt den gängse teorin faller också tillgångspriserna, inflationsförväntningarna sjunker och kronan stärks. Det ska dämpa efterfrågan, löner och priser. Men räntan driver också på den: När räntan höjs betalar staten ut mer ränta, företagens kostnader ökar och priset stiger på allt som ska levereras längre fram. Staten bekämpar inflationen med ett verktyg som självt driver på den.](/delning/rantevapnets-paradox.png)
+![Räntevapnets paradox. Räntan ska minska inflationen: Lån blir dyrare. Enligt den gängse teorin faller också tillgångspriserna, inflationsförväntningarna sjunker och kronan stärks. Det ska dämpa efterfrågan, löner och priser. Men räntan driver också på den: Flera av antagandena står på skakig grund. Dessutom betalar staten ut mer ränta, företagens kostnader ökar och priset stiger på allt som ska levereras längre fram. Staten bekämpar inflationen med ett verktyg som självt driver på den.](/delning/rantevapnets-paradox.png)
 
 ### Tanken: högre ränta dämpar efterfrågan, löner och priser
 
