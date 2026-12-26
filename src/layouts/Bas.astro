@@ -96,6 +96,15 @@ temaKnapp.addEventListener('click', () => {
   try { localStorage.setItem('rer-tema', nytt); } catch (e) {}
   visaTema();
 });
+// Länkar till andra webbplatser öppnas i nytt fönster. Det avgörs vid klicket,
+// så att även länkar som får sin adress av ett skript (t.ex. på /stotta/) kommer med.
+const egnaVardar = [location.hostname, 'realekonomiskaradet.se', 'www.realekonomiskaradet.se'];
+document.addEventListener('click', (e) => {
+  const lank = (e.target as Element).closest<HTMLAnchorElement>('a[href]');
+  if (!lank || !/^https?:$/.test(lank.protocol) || egnaVardar.includes(lank.hostname)) return;
+  lank.target = '_blank';
+  lank.relList.add('noopener');
+}, true);
 // Bilder i texterna går att förstora: klick öppnar bilden över hela skärmen.
 // På smala skärmar visas bilden i full höjd och går att dra i sidled.
 // Bilder som själva är länkar (t.ex. kort) lämnas orörda.

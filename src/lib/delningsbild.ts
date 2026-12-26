@@ -116,6 +116,15 @@ export const kort: Record<string, () => Nod> = {
         h('div', { fontSize: 50, fontWeight: 700, color: ACC, marginRight: 16 }, glapp()),
         h('div', { fontSize: 25 }, 'arbetstimmar går förlorade varje arbetsdag')),
     ),
+  'rantevapnets-paradox': () =>
+    ram(
+      h('div', { fontSize: 56, fontWeight: 700, lineHeight: 1.1, marginBottom: 22 }, 'Räntevapnets paradox'),
+      h('div', { alignItems: 'stretch' },
+        halva('Räntan ska minska inflationen', 'Lån blir dyrare och sparande ger mer. I teorin stärks växelkursen medan inflationsförväntningar och tillgångspriser faller. Det ska dämpa efterfrågan, löner och priser.', false, 26),
+        h('div', { width: 88, alignItems: 'center', justifyContent: 'center', fontSize: 30, fontWeight: 700 }, 'men'),
+        halva('Räntan är inflationsdrivande', 'Förutom att flera av antagandena står på skakig grund betalar staten ut mer ränta, företagens kostnader och avkastningskrav ökar och terminspriserna stiger.', true, 26)),
+      h('div', { fontSize: 31, fontWeight: 700, marginTop: 30, lineHeight: 1.25 }, 'Staten bekämpar inflationen med ett verktyg som självt driver på den.'),
+    ),
 };
 
 export async function rita(namn: string): Promise<Uint8Array> {
