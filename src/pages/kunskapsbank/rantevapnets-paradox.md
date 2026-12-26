@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/Sida.astro
 titel: Räntevapnets paradox
-ingress: Riksbanken höjer räntan för att få ned inflationen, men räntan driver också på den. Det gäller även när höjningen bromsar ekonomin och människor förlorar jobbet.
+ingress: Riksbanken höjer räntan för att få ned inflationen, men räntan driver också på den.
 tillbaka: ["/kunskapsbank/", "Kunskapsbank"]
 delningsbild: /delning/rantevapnets-paradox.png
 ---
