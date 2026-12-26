@@ -6,7 +6,7 @@ tillbaka: ["/kunskapsbank/", "Kunskapsbank"]
 delningsbild: /delning/rantevapnets-paradox.png
 ---
 
-![Räntevapnets paradox. Räntan ska minska inflationen: Lån blir dyrare och sparande ger mer. I teorin stärks växelkursen medan inflationsförväntningar och tillgångspriser faller. Det ska dämpa efterfrågan, löner och priser. Men räntan driver också på den: Förutom att flera av antagandena står på skakig grund betalar staten ut mer ränta, företagens kostnader och avkastningskrav ökar och terminspriserna stiger. Staten bekämpar inflationen med ett verktyg som självt driver på den.](/delning/rantevapnets-paradox.png)
+![Räntevapnets paradox. Räntan ska minska inflationen: Lån blir dyrare och sparande ger mer. I teorin stärks växelkursen medan inflationsförväntningar och tillgångspriser faller. Det ska dämpa efterfrågan, löner och priser. Men räntan är inflationsdrivande: Förutom att flera av antagandena står på skakig grund betalar staten ut mer ränta, företagens kostnader och avkastningskrav ökar och terminspriserna stiger. Staten bekämpar inflationen med ett verktyg som självt driver på den.](/delning/rantevapnets-paradox.png)
 
 ### Tanken: högre ränta dämpar efterfrågan, löner och priser
 
@@ -38,7 +38,7 @@ Företag som kan höja sina priser för då kostnaden vidare till kunderna, och 
 
 **Räntan höjer terminspriserna.** Ett terminspris är priset i dag på något som ska levereras och betalas längre fram. Den här verkan är kanske viktigast. Den beror varken på hur stor statsskulden är eller på hur mycket företagen har lånat. Den som är ensam om att sälja en vara bestämmer själv priset på den. Staten är ensam om att ge ut kronor, och den som har monopol på en valuta sätter två priser. Det ena är priset på valutan uttryckt i valutan själv. Det är räntan, alltså hur många kronor en krona i dag ger längre fram. Det andra är priset på valutan uttryckt i allt annat, alltså hur mycket arbete, varor och tjänster staten kräver för sina kronor när den köper något.
 
-Räntan slår direkt igenom i terminspriserna. Den som har en vara kan sälja den i dag och få ränta på pengarna. För att vänta ett år med både leverans och betalning behöver säljaren ett pris som är så mycket högre att det motsvarar räntan. Är räntan 2 procent blir priset för leverans om ett år ungefär 2 procent högre än priset i dag. Höjs räntan till 4 procent blir det ungefär 4 procent högre.
+Räntan slår direkt igenom i terminspriserna. Den som har en vara kan sälja den i dag och få ränta på pengarna. För att vänta ett år med både leverans och betalning behöver säljaren ett pris som är så mycket högre att det motsvarar räntan. Är räntan 2 procent blir priset för leverans om ett år ungefär 2 procent högre än priset i dag. Höjs räntan till 4 procent blir det ungefär 4 procent högre. Staten bestämmer hur många kronor en krona i dag ska bytas mot om ett år. Därmed bestämmer den också hur snabbt terminspriserna stiger.
 
 Inflation brukar i läroböckerna definieras som en fortlöpande ökning av prisnivån. En sådan ökning är just vad räntan skapar i terminspriserna: ju längre fram leveransen ligger, desto högre är priset. Företagen möter de priserna redan i dag.
 
