@@ -71,6 +71,18 @@ export const kort: Record<string, () => Nod> = {
       h('div', { fontSize: 64, fontWeight: 700, lineHeight: 1.1 }, 'Från siffror till verklighet'),
       h('div', { marginTop: 70 }, siffra(150)),
     ),
+  produktivitetsparadoxen: () =>
+    ram(
+      h('div', { fontSize: 50, fontWeight: 700, lineHeight: 1.1, marginBottom: 24 }, 'Produktivitetsparadoxen'),
+      h('div', { alignItems: 'stretch' },
+        halva('Vi kan producera mer', 'Med ny teknik och bättre arbetssätt ger varje arbetstimme mer. Vi kan få mer med samma arbete, eller lika mycket med mindre.'),
+        h('div', { width: 88, alignItems: 'center', justifyContent: 'center', fontSize: 30, fontWeight: 700 }, 'men'),
+        halva('Efterfrågan följer inte med', 'Produktivitet skapar ingen efterfrågan. Köps det inte mer behövs färre arbetstimmar, och budgetmålet hindrar staten från att fylla gapet.', true)),
+      h('div', { fontSize: 25, marginTop: 26, lineHeight: 1.3 }, 'Det som borde göra oss rikare lämnar i stället fler utan arbete.'),
+      h('div', { alignItems: 'baseline', marginTop: 6 },
+        h('div', { fontSize: 50, fontWeight: 700, color: ACC, marginRight: 16 }, glapp()),
+        h('div', { fontSize: 25 }, 'arbetstimmar går förlorade varje arbetsdag')),
+    ),
   'vem-ansvarar': () =>
     ram(
       h('div', { fontSize: 52, fontWeight: 700, lineHeight: 1.1, marginBottom: 28 }, 'Vem ansvarar för sysselsättningen?'),
