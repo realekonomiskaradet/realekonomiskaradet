@@ -1,20 +1,20 @@
 ---
 layout: ../../layouts/Sida.astro
 titel: Räntevapnets paradox
-ingress: Riksbanken höjer räntan för att få ned inflationen. Lån blir dyrare, tillgångspriserna faller, kronan stärks och förväntningarna om inflation sjunker, och enligt den gängse teorin dämpar det efterfrågan, löner och priser. Men räntan är också en inkomst som staten betalar ut, en kostnad för företagen och ett påslag på priset för allt som ska levereras längre fram. Staten bekämpar alltså inflationen med ett verktyg som självt driver på den. Dessutom är räntan regressiv, eftersom den som har mest finansiella tillgångar får mest.
+ingress: Riksbanken höjer räntan för att få ned inflationen. Då blir lån dyrare. Enligt den gängse teorin faller också tillgångspriserna, kronan stärks och förväntningarna om inflation sjunker, och tillsammans ska det dämpa efterfrågan, löner och priser. Men räntan är också en inkomst som staten betalar ut, en kostnad för företagen och ett påslag på priset för allt som ska levereras längre fram. Staten bekämpar alltså inflationen med ett verktyg som självt driver på den. Dessutom är räntan regressiv, eftersom den som har mest finansiella tillgångar får mest.
 tillbaka: ["/kunskapsbank/", "Kunskapsbank"]
 delningsbild: /delning/rantevapnets-paradox.png
 ---
 
-![Räntevapnets paradox. Räntan ska minska inflationen: Lån blir dyrare, tillgångspriserna faller, kronan stärks och förväntningarna om inflation sjunker. Enligt den gängse teorin dämpar det efterfrågan, löner och priser. Men räntan driver också på den: När räntan höjs betalar staten ut mer ränta, företagens kostnader ökar och priset stiger på allt som ska levereras längre fram. Staten bekämpar inflationen med ett verktyg som självt driver på den.](/delning/rantevapnets-paradox.png)
+![Räntevapnets paradox. Räntan ska minska inflationen: Lån blir dyrare. Enligt den gängse teorin faller också tillgångspriserna, inflationsförväntningarna sjunker och kronan stärks. Det ska dämpa efterfrågan, löner och priser. Men räntan driver också på den: När räntan höjs betalar staten ut mer ränta, företagens kostnader ökar och priset stiger på allt som ska levereras längre fram. Staten bekämpar inflationen med ett verktyg som självt driver på den.](/delning/rantevapnets-paradox.png)
 
 ### Tanken: högre ränta dämpar efterfrågan, löner och priser
 
 När priserna stiger höjer Riksbanken styrräntan, oavsett om orsaken är att efterfrågan är större än vad vi kan producera eller att till exempel energin har blivit dyrare. Enligt den gängse teorin verkar en högre ränta på två sätt.
 
-Det ena går genom efterfrågan. Lån blir dyrare för företag och hushåll, tillgångspriserna faller och en starkare krona gör svensk export dyrare för utlandet. När efterfrågan minskar får företagen svårare att höja priserna, och när arbetslösheten stiger blir det svårare att kräva högre löner.
+Det ena går genom efterfrågan. Lån blir dyrare för företag och hushåll. Tillgångspriserna väntas falla och kronan väntas stärkas, vilket gör svensk export dyrare för utlandet. När efterfrågan minskar ska det bli svårare för företagen att höja priserna, och när arbetslösheten stiger ska det bli svårare att kräva högre löner.
 
-Det andra går mer direkt till priserna. En starkare krona gör importen billigare. Dessutom ska räntan påverka förväntningarna. Den som tror att inflationen blir hög höjer sina priser och kräver högre lön redan i dag för att inte hamna efter, och då kan förväntningarna bli självuppfyllande. Genom att höja räntan ska Riksbanken visa att inflationen kommer att sjunka, så att företag och löntagare nöjer sig med mindre.
+Det andra går mer direkt till priserna. Om kronan stärks blir importen billigare. Dessutom ska räntan påverka förväntningarna. Tanken är att den som tror att inflationen blir hög höjer sina priser eller kräver högre lön redan i dag för att inte hamna efter, så att förväntningarna blir självuppfyllande. Genom att höja räntan ska Riksbanken visa att inflationen kommer att sjunka, så att företag och löntagare nöjer sig med mindre.
 
 Efterfrågan kan mycket riktigt minska. Hushåll och företag som har lån med rörlig ränta får högre räntekostnader och mindre kvar att handla för. Räntan betalar de till banken. En del av den går vidare som ränta till dem som har sparat och en del blir vinst hos banken och dess ägare. Omfördelningen minskar därför efterfrågan bara om de som får inkomsterna spenderar en mindre del av dem än låntagarna skulle ha gjort. Så är det ofta, eftersom låntagare i regel använder det mesta av det de tjänar. Allt annat lika tar dessutom färre nya lån och fler väljer att amortera.
 
