@@ -18,6 +18,10 @@ Det andra går mer direkt till priserna. Om kronan stärks blir importen billiga
 
 Efterfrågan kan mycket riktigt minska. Hushåll och företag som har lån med rörlig ränta får högre räntekostnader och mindre kvar att handla för. Räntan betalar de till banken. En del av den går vidare som ränta till dem som har sparat och en del blir vinst hos banken och dess ägare. Omfördelningen minskar därför efterfrågan bara om de som får inkomsterna spenderar en mindre del av dem än låntagarna skulle ha gjort. Så är det ofta, eftersom låntagare i regel använder det mesta av det de tjänar. Allt annat lika tar dessutom färre nya lån och fler väljer att amortera.
 
+De andra leden står på svagare grund. Att kronan stärks är långt ifrån säkert. Från våren 2022 till hösten 2023 höjde Riksbanken räntan från 0 till [4 procent](https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2023/styrrantan-hojs-med-025-procentenheter-till-4-procent/), och ändå var kronan [under 2023 som svagast](https://www.riksbank.se/globalassets/media/tal/svenska/seim/2025/seim-drivkrafter-bakom-kronans-utveckling.pdf), i nivå med finanskrisen. Andra centralbanker höjde visserligen också, men räntan räckte uppenbarligen inte för att styra kursen. En högre ränta gör dessutom kronor för framtida leverans billigare i förhållande till andra valutor.
+
+Förväntningarna är ett ännu osäkrare led. Jeremy Rudd, ekonom vid den amerikanska centralbanken, gick 2021 igenom teorin och forskningen och fann att tron på att förväntningar driver inflationen vilar på [”ytterst skakig grund”](https://www.federalreserve.gov/econres/feds/why-do-we-think-that-inflation-expectations-matter-for-Inflation-and-should-we.htm). Att vänta sig högre priser räcker inte för att de ska bli verklighet. Någon måste också ha kronor att betala dem med.
+
 ### Paradoxen: räntan är också inflationsdrivande
 
 Räntan har också verkningar som går åt motsatt håll. Tre av dem är särskilt viktiga.
