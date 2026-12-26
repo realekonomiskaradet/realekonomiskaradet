@@ -38,7 +38,7 @@ Räntan slår direkt igenom i priserna för framtida leverans. Den som har en va
 
 Inflation brukar i läroböckerna definieras som en fortlöpande ökning av prisnivån. En sådan ökning är just vad räntan bygger in i priserna framåt: ju längre fram leveransen ligger, desto högre är priset. Företagen möter de priserna redan i dag.
 
-Kronan själv följer samma mönster. Är räntan 4 procent här och 2 procent i euroområdet stiger priserna framåt ungefär 2 procentenheter mer i kronor än i euro. Därför är kronan också ungefär 2 procent billigare mot euron för leverans om ett år än i dag. Om de högre priserna sedan slår igenom köper kronan mindre här hemma, och på sikt talar det för en svagare krona, inte en starkare.
+Kronan själv följer samma mönster. Är räntan 4 procent här och 2 procent i euroområdet stiger priserna framåt ungefär 2 procentenheter mer i kronor än i euro. Av samma skäl är kronan ungefär 2 procent billigare mot euron för leverans om ett år än i dag. Om de högre priserna sedan slår igenom köper kronan mindre här hemma, och på sikt talar det för en svagare krona, inte en starkare.
 
 Vad saker faktiskt kommer att kosta om ett år beror också på det andra priset. När till exempel energin blir dyrare avgörs prisnivån till slut av om staten, och bankerna som ger krediter på statens uppdrag, förser ekonomin med de kronor som de högre priserna kräver. Hur det går till beskrivs i Kraftverksmetaforen, i avsnittet [Monopolistens prissättning](/publicerat/kraftverksmetaforen/#monopolistens-prissättning-och-vattnets-densitet-p).
 
