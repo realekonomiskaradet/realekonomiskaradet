@@ -12,7 +12,7 @@ delningsbild: /delning/rantevapnets-paradox.png
 
 När priserna stiger höjer Riksbanken styrräntan, oavsett om orsaken är att efterfrågan är större än vad vi kan producera eller att till exempel energin har blivit dyrare. Enligt den gängse teorin verkar en högre ränta på två sätt.
 
-Det ena går genom efterfrågan. Lån blir dyrare för företag och hushåll. Tillgångspriserna väntas falla och växelkursen väntas stärkas, vilket gör svensk export dyrare för utlandet. När efterfrågan minskar ska det bli svårare för företagen att höja priserna, och när arbetslösheten stiger ska det bli svårare att kräva högre löner.
+Det ena går genom efterfrågan. Lån blir dyrare för företag och hushåll, och det ska löna sig mer att spara än att konsumera och investera. Tillgångspriserna väntas falla, så att hushållen känner sig fattigare och får svårare att låna mot sina tillgångar. Växelkursen väntas stärkas, vilket gör svensk export dyrare för utlandet. När efterfrågan minskar ska det bli svårare för företagen att höja priserna, och när arbetslösheten stiger ska det bli svårare att kräva högre löner.
 
 Det andra går mer direkt till priserna. Om växelkursen stärks blir importen billigare. Dessutom ska räntan påverka förväntningarna. Tanken är att den som tror att inflationen blir hög höjer sina priser eller kräver högre lön redan i dag för att inte hamna efter, så att förväntningarna blir självuppfyllande. Genom att höja räntan ska Riksbanken visa att inflationen kommer att sjunka, så att företag och löntagare nöjer sig med mindre.
 
