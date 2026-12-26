@@ -6,7 +6,7 @@ tillbaka: ["/kunskapsbank/", "Kunskapsbank"]
 delningsbild: /delning/rantevapnets-paradox.png
 ---
 
-![Räntevapnets paradox. Räntan ska minska inflationen: Lån blir dyrare och sparande ger mer. I teorin stärks växelkursen medan inflationsförväntningar och tillgångspriser faller. Det ska dämpa efterfrågan, löner och priser. Men räntan driver också på den: Förutom att flera av antagandena står på skakig grund betalar staten ut mer ränta, företagens kostnader ökar och priset stiger på allt som ska levereras längre fram. Staten bekämpar inflationen med ett verktyg som självt driver på den.](/delning/rantevapnets-paradox.png)
+![Räntevapnets paradox. Räntan ska minska inflationen: Lån blir dyrare och sparande ger mer. I teorin stärks växelkursen medan inflationsförväntningar och tillgångspriser faller. Det ska dämpa efterfrågan, löner och priser. Men räntan driver också på den: Förutom att flera av antagandena står på skakig grund betalar staten ut mer ränta, företagens kostnader och avkastningskrav ökar och terminspriserna stiger. Staten bekämpar inflationen med ett verktyg som självt driver på den.](/delning/rantevapnets-paradox.png)
 
 ### Tanken: högre ränta dämpar efterfrågan, löner och priser
 
@@ -32,7 +32,9 @@ Räntan har också verkningar som går åt motsatt håll. Tre av dem är särski
 
 **Staten tillför finansiella tillgångar.** Räntan som hushåll och företag betalar till banken är redan någons inkomst i den privata sektorn och tillför inget nytt. När staten betalar ränta är det annorlunda. Räntan på statspapper och, via Riksbanken, på bankernas reserver är ett nettotillskott av finansiella tillgångar. Det är inkomster som kan spenderas, och de växer med det som kallas statsskulden.
 
-**Räntan är en kostnad.** När räntan höjs blir företagens lån dyrare, både de nya och de som redan löper med rörlig ränta. Det kostar då mer att finansiera lager, maskiner och fastigheter. Företag som kan höja sina priser för då kostnaden vidare till kunderna, och fastighetsägare kan kräva högre hyror. På så sätt kan en räntehöjning höja priserna även när efterfrågan minskar.
+**Räntan är en kostnad.** När räntan höjs blir företagens lån dyrare, både de nya och de som redan löper med rörlig ränta. Det kostar då mer att finansiera lager, maskiner och fastigheter. Även företag utan lån berörs. När pengar kan ge mer ränta utan risk måste en investering också ge mer för att löna sig, och den högre avkastningen ska till slut täckas av priserna. Investeringar som inte når dit blir inte av, och då kan vi producera mindre längre fram.
+
+Företag som kan höja sina priser för då kostnaden vidare till kunderna, och fastighetsägare kan kräva högre hyror. På så sätt kan en räntehöjning höja priserna även när efterfrågan minskar.
 
 **Räntan höjer terminspriserna.** Ett terminspris är priset i dag på något som ska levereras och betalas längre fram. Den här verkan är kanske viktigast. Den beror varken på hur stor statsskulden är eller på hur mycket företagen har lånat. Den som är ensam om att sälja en vara bestämmer själv priset på den. Staten är ensam om att ge ut kronor, och den som har monopol på en valuta sätter två priser. Det ena är priset på valutan uttryckt i valutan själv. Det är räntan, alltså hur många kronor en krona i dag ger längre fram. Det andra är priset på valutan uttryckt i allt annat, alltså hur mycket arbete, varor och tjänster staten kräver för sina kronor när den köper något.
 
