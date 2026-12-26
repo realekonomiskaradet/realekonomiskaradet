@@ -110,7 +110,7 @@ export const kort: Record<string, () => Nod> = {
       h('div', { alignItems: 'stretch' },
         halva('Räntan ska minska inflationen', 'Lån blir dyrare. Enligt den gängse teorin faller också tillgångspriserna, inflationsförväntningarna sjunker och kronan stärks. Det ska dämpa efterfrågan, löner och priser.', false, 26),
         h('div', { width: 88, alignItems: 'center', justifyContent: 'center', fontSize: 30, fontWeight: 700 }, 'men'),
-        halva('Räntan driver också på den', 'Flera av antagandena står på skakig grund. Dessutom betalar staten ut mer ränta, företagens kostnader ökar och priset stiger på allt som ska levereras längre fram.', true, 26)),
+        halva('Räntan driver också på den', 'Förutom att flera av antagandena står på skakig grund betalar staten ut mer ränta, företagens kostnader ökar och priset stiger på allt som ska levereras längre fram.', true, 26)),
       h('div', { fontSize: 31, fontWeight: 700, marginTop: 30, lineHeight: 1.25 }, 'Staten bekämpar inflationen med ett verktyg som självt driver på den.'),
     ),
 };
