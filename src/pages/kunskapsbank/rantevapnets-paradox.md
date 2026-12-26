@@ -20,13 +20,15 @@ Räntan har också verkningar som går åt motsatt håll. Tre av dem är särski
 
 **Staten tillför finansiella tillgångar.** Räntan som hushåll och företag betalar till banken är redan någons inkomst i den privata sektorn och tillför inget nytt. När staten betalar ränta är det annorlunda. Räntan på statspapper och, via Riksbanken, på bankernas reserver är ett nettotillskott av finansiella tillgångar. Det är inkomster som kan spenderas, och de växer med det som kallas statsskulden.
 
-**Räntan är en kostnad.** Många företag har lån, och när räntan höjs blir det dyrare att hålla lager, investera och äga fastigheter. Företag som kan höja sina priser för då kostnaden vidare till kunderna, och fastighetsägare kan kräva högre hyror. På så sätt kan en räntehöjning höja priserna även när efterfrågan minskar.
+**Räntan är en kostnad.** När räntan höjs blir företagens lån dyrare, både de nya och de som redan löper med rörlig ränta. Det kostar då mer att finansiera lager, maskiner och fastigheter. Företag som kan höja sina priser för då kostnaden vidare till kunderna, och fastighetsägare kan kräva högre hyror. På så sätt kan en räntehöjning höja priserna även när efterfrågan minskar.
 
-**Räntan höjer priserna framåt.** Den här verkan är kanske viktigast. Den beror varken på hur stor statsskulden är eller på hur mycket företagen har lånat. Staten är ensam om att ge ut kronor och sätter därför två priser på dem. Det ena är räntan, alltså hur många kronor en krona i dag ger längre fram. Det andra är vad staten betalar när den köper arbete, varor och tjänster.
+**Räntan höjer priserna framåt.** Den här verkan är kanske viktigast. Den beror varken på hur stor statsskulden är eller på hur mycket företagen har lånat. Den som är ensam om att sälja en vara bestämmer själv priset på den. Staten är ensam om att ge ut kronor, och den som har monopol på en valuta sätter två priser. Det ena är priset på valutan uttryckt i valutan själv. Det är räntan, alltså hur många kronor en krona i dag ger längre fram, och på engelska kallas den valutans *own rate*. Det andra är priset på valutan uttryckt i allt annat, alltså hur mycket arbete, varor och tjänster staten kräver för sina kronor när den köper något.
 
 Räntan slår direkt igenom i priserna för framtida leverans. Den som har en vara kan sälja den i dag och få ränta på pengarna. För att vänta ett år med både leverans och betalning behöver säljaren ett pris som är så mycket högre att det motsvarar räntan. Är räntan 2 procent blir priset för leverans om ett år ungefär 2 procent högre än priset i dag. Höjs räntan till 4 procent blir det ungefär 4 procent högre.
 
-Det är ingen prognos för vad saker faktiskt kommer att kosta. Hur prisnivån förändras över tid beror på det andra priset, alltså på vad staten betalar när den köper något. Men priserna för framtida leverans är priser som företag möter redan i dag, och de kan påverka vart prisnivån tar vägen.
+Inflation brukar i läroböckerna definieras som en fortlöpande ökning av prisnivån. En sådan ökning är just vad räntan bygger in i priserna framåt: ju längre fram leveransen ligger, desto högre är priset. Företagen möter de priserna redan i dag.
+
+Vad saker faktiskt kommer att kosta om ett år beror också på det andra priset. När till exempel energin blir dyrare avgörs prisnivån till slut av om staten, och bankerna som ger krediter på statens uppdrag, förser ekonomin med de kronor som de högre priserna kräver. Hur det går till beskrivs i Kraftverksmetaforen, i avsnittet [Monopolistens prissättning](/publicerat/kraftverksmetaforen/#monopolistens-prissättning-och-vattnets-densitet-p).
 
 Det är räntevapnets paradox: **staten försöker få ned inflationen med ett verktyg som självt är inflationsdrivande.**
 
@@ -40,14 +42,14 @@ I USA betalar staten ut mycket ränta, och bolånen är ofta bundna på 30 år. 
 
 I Sverige har hushållen stora lån, de flesta med rörlig ränta, och staten har gett ut förhållandevis lite statspapper. Statens ränteutgifter räknas dessutom in i budgetmålet, så de kan mötas av nedskärningar på annat håll eller höjda skatter. Därför minskar en höjd ränta efterfrågan här, och då försvinner jobb.
 
-Räntan kan alltså se ut att fungera. Men det sker genom att människor får mindre att handla för och att en del förlorar jobbet, samtidigt som räntan höjer både företagens kostnader och priserna för framtida leverans.
+### Två saker består oavsett
 
-### Priset: den som har mest får mest
+Nettoeffekten på efterfrågan skiljer sig alltså mellan länder och över tid. Men vare sig räntan till slut bromsar efterfrågan eller inte består två saker.
 
-Ränta betalas till den som har finansiella tillgångar, ungefär i förhållande till hur stora de är. Den som inte har några får ingenting, och den som har lån får betala. Finansiella tillgångar är dessutom mer ojämnt fördelade än inkomster. Därför är en höjd ränta regressiv, vilken sida som än väger tyngst.
+**Räntan är regressiv.** Ränta betalas till den som har finansiella tillgångar, ungefär i förhållande till hur stora de är. Den som inte har några får ingenting, och den som har lån får betala. Finansiella tillgångar är dessutom mer ojämnt fördelade än inkomster. När räntan bromsar efterfrågan gör den det till stor del just genom omfördelningen, från dem som har mindre till dem som har mer och som spenderar en mindre del av det de får. Statens räntebetalningar når också dem som har tillgångar, direkt eller via till exempel banker och pensionsfonder, medan de nedskärningar och skattehöjningar som kan följa även drabbar dem som inte får någon ränta.
 
-Det gäller både de privata och de statliga betalningarna. Låntagarnas räntekostnader blir inkomster för bankerna, deras ägare och dem som har sparat. Statens räntebetalningar når på samma sätt dem som har tillgångar, direkt eller via till exempel banker och pensionsfonder. De nedskärningar och skattehöjningar som kan följa drabbar däremot även dem som inte får någon ränta.
+**Räntan är inflationsdrivande.** Så länge räntan är högre än noll är priserna för framtida leverans högre än priserna i dag, och ju högre räntan är, desto större är skillnaden. Det gäller även när efterfrågan faller och människor förlorar jobbet. Riksbanken försöker alltså få ned inflationen med en ränta som bygger in stigande priser framåt.
 
-Räntan är inte heller något som marknaden tvingar på oss. Staten ger ut valutan, och vad den betalar i ränta på den är ett politiskt beslut.
+Inget av detta är något som marknaden tvingar på oss. Staten ger ut valutan, och vad den betalar i ränta på den är ett politiskt beslut.
 
 Läs mer: [Kraftverksmetaforen](/publicerat/kraftverksmetaforen/), [Räntan är ett beslut](/ramverket/) och [Det finanspolitiska ramverkets paradox](/kunskapsbank/ramverkets-paradox/)
