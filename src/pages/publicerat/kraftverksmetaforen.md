@@ -145,7 +145,7 @@ Det krävs dock inte att efterfrågan överstiger produktionskapaciteten för at
 
 Stagflation får därmed en enkel förklaring: om staten eller dess agenter accepterar att betala ett allt högre pris vid till exempel en utbudschock på energi, så går det åt mer vatten per varv även utan att generatorn går på max. Prisökningar vid massarbetslöshet behöver därmed inte förklaras bort med att marknaden plötsligt drabbats av "oankrade inflationsförväntningar", vilket ofta är ortodoxins teoretiska nödlösning.
 
-Eftersom utgivningen av valuta är ett statligt monopol, är det i slutändan staten som avgör om den nya utväxlingen blir permanent. Om staten accepterar de nya villkoren och fortsätter betala de högre priserna, har monopolisten i praktiken devalverat sin valuta.
+Eftersom utgivningen av valuta är ett statligt monopol, är det i slutändan staten som avgör om den nya utväxlingen blir permanent. Om staten accepterar de nya villkoren och fortsätter betala de högre priserna, har monopolisten i praktiken sänkt värdet på sin valuta.
 
 En vanlig invändning är att det ju oftast är hushåll och företag, inte staten, som accepterar högre priser i sin vardag. Men detta ignorerar hur systemet är designat. Kommersiella banker är licensierade agenter för valutamonopolet. När bankerna beviljar lån gör de det på statens mandat. Om staten och dess agenter förser hushållen med den likviditet som krävs för att de ska kunna acceptera högre priser, så agerar hushållen de facto som agenter för statens prissättning. Det är stater och banker som förser hushåll och företag med de medel de behöver för att kunna betala de högre priserna.
 
