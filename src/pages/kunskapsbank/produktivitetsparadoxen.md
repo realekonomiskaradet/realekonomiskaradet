@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/Sida.astro
 titel: Produktivitetsparadoxen
-ingress: Ökad produktivitet betyder att vi kan producera mer med samma arbete. Men den skapar ingen efterfrågan. Växer inte efterfrågan i samma takt gör det som borde öka vårt gemensamma välstånd i stället fler arbetslösa.
+ingress: Ökad produktivitet betyder att vi kan producera mer med samma arbete. Men den skapar ingen efterfrågan. Köps det inte mer gör det som borde öka vårt gemensamma välstånd i stället fler arbetslösa.
 tillbaka: ["/kunskapsbank/", "Kunskapsbank"]
 delningsbild: /delning/produktivitetsparadoxen.png
 ---
