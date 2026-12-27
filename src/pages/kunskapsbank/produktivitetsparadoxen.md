@@ -6,7 +6,7 @@ tillbaka: ["/kunskapsbank/", "Kunskapsbank"]
 delningsbild: /delning/produktivitetsparadoxen.png
 ---
 
-![Produktivitetsparadoxen. Vi kan producera mer: Med ny teknik och bättre arbetssätt ger varje arbetstimme mer. Vi kan få mer med samma arbete, eller lika mycket med mindre. Men efterfrågan följer inte med: Produktivitet skapar ingen efterfrågan. Köps det inte mer behövs färre arbetstimmar, och budgetmålet hindrar staten från att fylla gapet. Det som borde öka vårt gemensamma välstånd gör i stället fler arbetslösa.](/delning/produktivitetsparadoxen.png)
+![Produktivitetsparadoxen. Vi borde få det bättre: Med ny teknik och bättre arbetssätt ger varje arbetstimme mer. Det borde öka vårt gemensamma välstånd. Men fler blir arbetslösa: Produktivitet skapar ingen efterfrågan. Köps det inte mer behövs färre anställda, och budgetmålet hindrar staten från att fylla gapet. Vi blir bättre på att producera, men inte rikare.](/delning/produktivitetsparadoxen.png)
 
 ### Produktivitet: mer med samma arbete
 
