@@ -6,7 +6,7 @@ tillbaka: ["/kunskapsbank/", "Kunskapsbank"]
 delningsbild: /delning/produktivitetsparadoxen.png
 ---
 
-![Produktivitetsparadoxen. Vi borde få det bättre: Med ny teknik och bättre arbetssätt ger varje arbetstimme mer. Det borde öka vårt gemensamma välstånd. Men fler blir arbetslösa: Produktivitet skapar ingen efterfrågan. Köps det inte mer behövs färre anställda, och budgetmålet hindrar staten från att fylla gapet. Vi blir bättre på att producera, men inte rikare.](/delning/produktivitetsparadoxen.png)
+![Produktivitetsparadoxen. Vi borde få det bättre: Med ny teknik och bättre arbetssätt ger varje arbetstimme mer. Det borde öka vårt gemensamma välstånd. Men fler blir arbetslösa: Produktivitet skapar ingen efterfrågan. Köps det inte mer behövs färre anställda. Hamnar vinsten hos dem som sparar mest köps det ännu mindre. Det som borde öka vårt gemensamma välstånd gör i stället fler arbetslösa.](/delning/produktivitetsparadoxen.png)
 
 ### Produktivitet: mer med samma arbete
 
@@ -28,7 +28,9 @@ Faller bara priset på det som har effektiviserats får köparna pengar över ti
 
 ### Verkligheten: efterfrågan kan till och med minska
 
-Effektiviseringen kan dessutom dra ned efterfrågan. När tekniken köps utomlands hamnar en del av efterfrågan där i stället för här. En stor del av vinsterna går till ägare som redan sparar det mesta av sina inkomster. Och en osäkrare arbetsmarknad får fler att hålla hårdare i pengarna.
+Det som företagen sparar in på löner hamnar hos ägare och kunder. Spenderar de alltihop blir efterfrågan i stort sett oförändrad. Då produceras lika mycket som förut så länge prisnivån är densamma, men med färre anställda. Sparar de en del av pengarna minskar efterfrågan, och då produceras det till och med mindre än förut. Produktionen ökar först när vi sammanlagt spenderar mer.
+
+Flera saker talar för att efterfrågan minskar. När tekniken köps utomlands hamnar en del av efterfrågan där i stället för här. En stor del av vinsterna går till ägare som redan sparar det mesta av sina inkomster. Och en osäkrare arbetsmarknad får fler att hålla hårdare i pengarna.
 
 Vi kan alltså producera mer samtidigt som vi köper mindre av varandra, och gapet växer från två håll.
 
