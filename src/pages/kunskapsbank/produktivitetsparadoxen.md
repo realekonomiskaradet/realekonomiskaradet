@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/Sida.astro
 titel: Produktivitetsparadoxen
-ingress: Ökad produktivitet betyder att vi kan producera mer med samma arbete. Men den skapar ingen efterfrågan. Köps det inte mer gör det som borde öka vårt gemensamma välstånd i stället fler arbetslösa.
+ingress: Ökad produktivitet borde öka vårt gemensamma välstånd. Men den skapar ingen efterfrågan, och köps det inte mer blir fler arbetslösa i stället.
 tillbaka: ["/kunskapsbank/", "Kunskapsbank"]
 delningsbild: /delning/produktivitetsparadoxen.png
 ---
@@ -22,9 +22,9 @@ Det är produktivitetsparadoxen: **det som borde öka vårt gemensamma välstån
 
 ### Föreställningen: lägre priser löser problemet
 
-En vanlig uppfattning är att effektiviseringar sänker priserna och därmed ökar efterfrågan i hela ekonomin. Men då måste vi skilja mellan relativa priser och prisnivån.
+En vanlig uppfattning är att effektiviseringar sänker priserna och därmed ökar efterfrågan i hela ekonomin.
 
-Faller bara priset på det som har effektiviserats får köparna pengar över till annat, och den som har blivit av med jobbet kan, i en ideal värld, på sikt hitta ett nytt. Men det är en omfördelning av befintlig efterfrågan, inte ny efterfrågan. Först när hela prisnivån sjunker räcker samma pengar till att köpa mer av allt. Det kallas deflation, och det vill knappast någon se.
+I en ideal värld fungerar det. Om hela vinsten går till lägre priser, ingen sparar mer och de uppsagda genast får nya jobb räcker samma antal kronor till att köpa mer. Då ökar både produktionen och välståndet. Men det förutsätter att den genomsnittliga prisnivån faller, och det kallas deflation. Behåller företagen vinsten, eller stiger andra priser, räcker kronorna inte till mer än förut.
 
 ### Verkligheten: efterfrågan kan till och med minska
 
