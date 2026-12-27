@@ -16,7 +16,7 @@ Säg att det krävs hundra personer för att producera allt som köps i ett land
 
 ### Paradoxen: först behövs färre anställda
 
-Det första som händer är i regel att samma produktion klaras med färre anställda. Företagen inför ny teknik för att sänka sina kostnader, och de säljer inte mer bara för att de kan producera mer. Ökar inte efterfrågan i samma takt som produktiviteten blir några av dem som behövdes förut utan arbete, trots att landet nu kan producera mer än tidigare.
+Det första som händer är i regel att samma produktion klaras med färre anställda. Företagen inför ny teknik för att sänka sina kostnader, och de säljer inte mer bara för att de kan producera mer. Köps det inte mer än förut blir några av dem som behövdes förut utan arbete, trots att landet nu kan producera mer än tidigare.
 
 Det är produktivitetsparadoxen: **det som borde öka vårt gemensamma välstånd gör i stället fler arbetslösa.** Produktionen blir inte större, den kräver bara färre anställda. Då blir vinsten av den nya tekniken en omfördelning: några får det bättre medan andra förlorar jobbet.
 
@@ -28,7 +28,7 @@ I en ideal värld fungerar det. Om hela vinsten går till lägre priser, ingen s
 
 ### Verkligheten: efterfrågan kan till och med minska
 
-Det som företagen sparar in på löner hamnar hos ägare och kunder. Spenderar de alltihop blir efterfrågan i stort sett oförändrad. Då produceras lika mycket som förut så länge prisnivån är densamma, men med färre anställda. Sparar de en del av pengarna minskar efterfrågan, och då produceras det till och med mindre än förut. Produktionen ökar först när vi sammanlagt spenderar mer.
+Det som företagen sparar in på löner hamnar hos ägare och kunder. Spenderar de alltihop blir efterfrågan i stort sett oförändrad. Är också prisnivån densamma produceras lika mycket som förut, men med färre anställda. Sparar de en del av pengarna minskar efterfrågan, och då produceras det till och med mindre än förut. Faller inte prisnivån ökar produktionen först när vi sammanlagt spenderar mer.
 
 Flera saker talar för att efterfrågan minskar. När tekniken köps utomlands hamnar en del av efterfrågan där i stället för här. En stor del av vinsterna går till ägare som redan sparar det mesta av sina inkomster. Och en osäkrare arbetsmarknad får fler att hålla hårdare i pengarna.
 
