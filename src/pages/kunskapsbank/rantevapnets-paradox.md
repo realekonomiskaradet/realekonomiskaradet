@@ -44,7 +44,7 @@ Inflation brukar i läroböckerna definieras som en fortlöpande ökning av pris
 
 Detsamma borde på sikt synas i växelkursen. Om en högre ränta driver på inflationen ger en lägre ränta än omvärldens också ett lägre inflationstryck än omvärldens, och det talar för en starkare växelkurs, tvärtemot vad den gängse teorin säger. Att växelkursen under långa perioder kan röra sig åt ett annat håll motsäger inte det, eftersom valutor köps och säljs av många andra skäl än räntan. Terminspriserna på valutor fungerar på samma sätt. Är räntan 2 procent här och 4 procent i euroområdet kostar en euro för leverans om ett år ungefär 2 procent mindre i kronor än en euro i dag.
 
-Vad saker faktiskt kommer att kosta om ett år beror också på det andra priset. När till exempel energin blir dyrare avgörs prisnivån till slut av om staten, och bankerna som ger krediter på statens uppdrag, förser ekonomin med de kronor som de högre priserna kräver. Hur det går till beskrivs i Kraftverksmetaforen, i avsnittet [Monopolistens prissättning](/publicerat/kraftverksmetaforen/#monopolistens-prissättning-och-vattnets-densitet-p).
+Vad saker faktiskt kommer att kosta om ett år beror också på det andra priset. När till exempel energin blir dyrare avgörs prisnivån till slut av om staten, och bankerna som ger krediter på statens uppdrag, förser ekonomin med de kronor som de högre priserna kräver. Hur det går till beskrivs i Kraftverksmetaforen, i avsnittet [Monopolistens prissättning](/publicerat/kraftverksmetaforen/#monopolistens-prissättning-och-växeln-p).
 
 Det är räntevapnets paradox: **staten försöker få ned inflationen med ett verktyg som i sig självt är inflationsdrivande.**
 
