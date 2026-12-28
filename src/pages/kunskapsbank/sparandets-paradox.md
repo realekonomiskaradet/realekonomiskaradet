@@ -48,7 +48,7 @@ När många försöker spara mer och köper mindre kan det därför först se ut
 
 Bortsett från handeln med utlandet är investeringar och sparande i statistiken alltid lika stora, eftersom båda mäter det som har producerats men inte konsumerats. Det betyder inte att sparandet har betalat investeringarna. Den som läser likheten så har bytt ut det reala mot det finansiella på vägen, och tror att det måste finnas en pott med sparade pengar innan någon kan investera.
 
-Statistiken har också ett mått som heter *finansiellt sparande*. Där har investeringarna räknats bort, och med dem bageriets osålda bröd. Det är ett nettomått: det visar hur mycket de finansiella tillgångarna ökar utöver skulderna. För hela den privata sektorn ökar de bara genom offentliga underskott och överskott mot utlandet, eftersom varje banklån också är någons skuld.
+Statistiken har också ett mått som heter *finansiellt sparande*. Där har investeringarna räknats bort, och med dem bageriets osålda bröd. Det är ett nettomått: det visar hur mycket de finansiella tillgångarna ökar utöver skulderna. För hela den privata sektorn kan det bara komma från offentliga underskott och överskott mot utlandet, eftersom varje banklån också är någons skuld.
 
 *Källa: [SCB, Nationalräkenskaperna, kvalitetsdeklaration](https://www.scb.se/contentassets/66e9dae3a5d94bf8b4c299ce25294348/nr0103_kd_2018_mh_190207.pdf).*
 
