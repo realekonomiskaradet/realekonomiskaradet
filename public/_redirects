@@ -2,3 +2,4 @@
 /analys/ /publicerat/ 301
 /analys/* /publicerat/:splat 301
 /fakta/ /kunskapsbank/#fakta 301
+/bilder/publicerat/kraftverksmodellen.svg /bilder/publicerat/kraftverksmodellen-utvaxling.svg 302
