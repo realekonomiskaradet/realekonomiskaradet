@@ -34,25 +34,7 @@ För att vi tillsammans ska kunna spara mer måste det tillföras mer att spara.
 
 Tillförs nya tillgångar i takt med att vi vill spara kan efterfrågan hållas uppe. Viljan att spara behöver alltså inte leda till arbetslöshet. Det gör den när ingen tillgodoser den.
 
-### Finansiellt och realt sparande är inte samma sak
-
-Det är viktigt att skilja på finansiellt och realt sparande. Finansiellt sparande är pengar på konton och värdepapper. Realt sparande är det som har producerats men inte konsumerats: maskiner, hus och varor i lager. Båda räknas i kronor och båda kallas sparande, men ett osålt bröd går inte att betala med. Sparandets paradox handlar om det finansiella.
-
-I den gängse ekonomiska teorin blandas de ofta ihop. Där ses pengar i grunden som en neutral slöja över den reala ekonomin: de kan störa på kort sikt men påverkar i längden inte vad som produceras. Ekonomin beskrivs som ett kretslopp där produktionen skapar sin egen efterfrågan och mängden pengar antas växa som en reaktion på att produktionen växer. Då spelar det ingen större roll vilket sparande man menar. Den som avstår från att konsumera antas frigöra resurser som någon annan kan investera, och räntan antas anpassa sig så att det också sker. I Gregory Mankiws [lärobok i makroekonomi](https://digfir-published.macmillanusa.com/mankiw9e/mankiw9e_ch3_5.html) är sparandet utbudet av medel som kan lånas ut. Sparandet ser därmed ut att behöva komma först.
-
-Men pengar växer inte fram ur produktionen. De skapas när staten betalar och när bankerna lånar ut, och de försvinner när vi betalar skatt och amorterar. Att bankerna skapar pengar när de lånar ut säger även [Riksbanken](https://www.riksbank.se/globalassets/media/tal/svenska/seim/2026/seim-tal-vad-ar-pengar.pdf). Ändå byggde nästan alla nyare makroekonomiska modeller med banker på att de förmedlar sparande som redan finns, enligt [en studie från Bank of England 2015](https://www.bankofengland.co.uk/working-paper/2015/banks-are-not-intermediaries-of-loanable-funds-and-why-this-matters).
-
-Det är med pengar vi efterfrågar det som produceras, och det är efterfrågan som leder till produktion, inte tvärtom. Den som avstår från att köpa ett bröd ser därför inte till att någon bygger en ny ugn. Bagaren får ett osålt bröd och ett skäl mindre att investera, även om räntan sjunker. Mer om detta finns i Kraftverksmetaforen, i avsnittet [Kvantitetsekvationens villfarelser och myten om pengars neutralitet](/publicerat/kraftverksmetaforen/#kvantitetsekvationens-villfarelser-och-myten-om-pengars-neutralitet).
-
-Även statistiken gör det svårt att hålla isär dem. I nationalräkenskaperna är sparande den inkomst som inte har använts till konsumtion, oavsett om den har blivit pengar på kontot eller osålda varor. Säg att ett bageri bakar bröd för 1 000 kronor men bara säljer för 800. Brödet som ligger kvar räknas som en lagerinvestering på 200 kronor. Eftersom det har producerats räknas det också som inkomst, och eftersom ingen har konsumerat det räknas det som sparande. I statistiken uppstår alltså ett sparande på 200 kronor. Men ingen har fått 200 kronor mer på kontot. Bageriet har bröd som det inte blev av med.
-
-När många försöker spara mer och köper mindre kan det därför först se ut som om både sparandet och investeringarna ökar. I själva verket har företagen förlorat försäljning, och nästa steg är att de producerar mindre och behöver färre anställda.
-
-Bortsett från handeln med utlandet är investeringar och sparande i statistiken alltid lika stora, eftersom båda mäter det som har producerats men inte konsumerats. Det betyder inte att sparandet har betalat investeringarna. Den som läser likheten så har bytt ut det reala mot det finansiella på vägen, och tror att det måste finnas en pott med sparade pengar innan någon kan investera.
-
-Statistiken har också ett mått som heter *finansiellt sparande*. Där har investeringarna räknats bort, och med dem bageriets osålda bröd. Det är ett nettomått: det visar hur mycket de finansiella tillgångarna ökar utöver skulderna. För hela den privata sektorn kan det bara komma från offentliga underskott och överskott mot utlandet, eftersom varje banklån också är någons skuld.
-
-*Källa: [SCB, Nationalräkenskaperna, kvalitetsdeklaration](https://www.scb.se/contentassets/66e9dae3a5d94bf8b4c299ce25294348/nr0103_kd_2018_mh_190207.pdf).*
+Det här gäller finansiellt sparande. I nationalräkenskaperna räknas även osålda varor som sparande. När många köper mindre kan statistiken därför först visa att sparandet ökar, fast det är företagen som har blivit sittande med varor de inte fick sålda. Skillnaden förklaras i [Vad räknas som sparande?](/kunskapsbank/vad-raknas-som-sparande/)
 
 ### Behovet tar aldrig slut
 
