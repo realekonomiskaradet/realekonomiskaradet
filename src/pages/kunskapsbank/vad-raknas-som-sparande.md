@@ -3,7 +3,10 @@ layout: ../../layouts/Sida.astro
 titel: Vad räknas som sparande?
 ingress: Pengar på kontot och osålda varor i ett lager kan båda kallas sparande. Den som blandar ihop dem kan tro att vi måste spara först för att någon ska kunna investera.
 tillbaka: ["/kunskapsbank/", "Kunskapsbank"]
+delningsbild: /delning/vad-raknas-som-sparande.png
 ---
+
+![Vad räknas som sparande? En osåld stol är sparande. I statistiken är allt som har producerats men inte konsumerats sparande, även det som ingen ville köpa. Men ingen har fått mer pengar. Snickeriet har förlorat försäljning, och tillsammans har vi inte fått en krona mer på kontot. En osåld stol går inte att betala med.](/delning/vad-raknas-som-sparande.png)
 
 ### Finansiellt och realt sparande är inte samma sak
 
