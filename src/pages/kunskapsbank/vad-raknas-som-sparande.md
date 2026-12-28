@@ -12,6 +12,8 @@ delningsbild: /delning/vad-raknas-som-sparande.png
 
 Det är viktigt att skilja på finansiellt och realt sparande. Finansiellt sparande är valuta och fordringar på valuta, till exempel pengar på konton och statspapper. Realt sparande är det som har producerats men inte konsumerats: maskiner, hus och varor i lager. Båda räknas i kronor och båda kallas sparande, men en osåld stol går inte att betala med. [Sparandets paradox](/kunskapsbank/sparandets-paradox/) handlar om det finansiella.
 
+Med en fordran på valuta menar vi ett löfte från staten eller en bank om att betala ut valuta. Dit hör statspapper, pengar på bankkonton och obligationer som bankerna ger ut. Den som köper en obligation av ett vanligt företag har också en fordran, men köpet flyttar bara pengar som redan finns. De ligger kvar på ett konto, nu hos företaget.
+
 ### Stigande aktiekurser är inte sparande
 
 Många räknar också värdet på sina aktier eller sin bostad som sparande. Men en aktie är en ägarandel i ett företag, inte en fordran på valuta. Marknadsvärdet är det pris som andra betalar just nu, och det kan stiga eller falla utan att någon har sparat något.
