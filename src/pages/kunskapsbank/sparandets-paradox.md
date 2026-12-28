@@ -34,6 +34,22 @@ För att vi tillsammans ska kunna spara mer måste det tillföras mer att spara.
 
 Tillförs nya tillgångar i takt med att vi vill spara kan efterfrågan hållas uppe. Viljan att spara behöver alltså inte leda till arbetslöshet. Det gör den när ingen tillgodoser den.
 
+### Varför statistiken visar något annat
+
+I nationalräkenskaperna betyder sparande något annat än här. Där är sparande den inkomst som inte har använts till konsumtion. Det säger inget om ifall någon har fått mer pengar på kontot.
+
+Måttet blandar ihop två saker. Det ena är realt: maskiner, hus och varor i lager. Det andra är finansiellt: pengar på konton och värdepapper. Båda räknas i kronor och båda kallas sparande, men ett osålt bröd går inte att betala med.
+
+Säg att ett bageri bakar bröd för 1 000 kronor men bara säljer för 800. Brödet som ligger kvar räknas som en lagerinvestering på 200 kronor. Eftersom det har producerats räknas det också som inkomst, och eftersom ingen har konsumerat det räknas det som sparande. I statistiken har landet alltså sparat 200 kronor. Men ingen har fått 200 kronor mer på kontot. Bageriet har bröd som det inte blev av med.
+
+När många försöker spara mer och köper mindre kan det därför först se ut som om både sparandet och investeringarna ökar. I själva verket har företagen förlorat försäljning, och nästa steg är att de producerar mindre och behöver färre anställda.
+
+Bortsett från handeln med utlandet är investeringar och sparande i den här meningen alltid lika stora, eftersom båda mäter det som har producerats men inte konsumerats. Det betyder inte att sparandet har betalat investeringarna. Den som läser likheten så har bytt ut det reala mot det finansiella på vägen, och tror att det måste finnas en pott med sparade pengar innan någon kan investera.
+
+Det som i statistiken kallas *finansiellt sparande* ligger närmare det vi menar. Där har investeringarna räknats bort, och med dem bageriets osålda bröd. Kvar blir hur mycket de finansiella tillgångarna ökar utöver skulderna. För hela den privata sektorn ökar de bara genom offentliga underskott och överskott mot utlandet, eftersom varje banklån också är någons skuld.
+
+*Källa: [SCB, Nationalräkenskaperna, kvalitetsdeklaration](https://www.scb.se/contentassets/66e9dae3a5d94bf8b4c299ce25294348/nr0103_kd_2018_mh_190207.pdf).*
+
 ### Behovet tar aldrig slut
 
 Hur mycket som sparas beror också på vem som får pengarna. Hushåll med små marginaler använder nästan hela sin inkomst, medan de förmögna använder en liten del av sin. Genom vinster, avkastning och höga inkomster samlas pengarna efter hand hos dem som sparar mest. En allt större del av inkomsterna sparas då, även om ingen enskild har ändrat sitt beteende.
