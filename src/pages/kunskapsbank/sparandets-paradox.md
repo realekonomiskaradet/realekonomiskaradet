@@ -30,7 +30,7 @@ Det kan till och med bli mindre sparat. När kunderna köper mindre har företag
 
 ### Det som ökar sparandet är nya finansiella tillgångar
 
-För att vi tillsammans ska kunna spara mer måste det tillföras mer att spara. Det gäller det nominella sparandet, alltså beloppet på våra konton och i statspapper, inte vad det räcker till att köpa. [Stigande aktiekurser och bostadspriser räknas inte](/kunskapsbank/vad-raknas-som-sparande/#stigande-aktiekurser-är-inte-sparande), eftersom de inte ger oss tillsammans några nya pengar. Nya nominella finansiella tillgångar uppstår när staten betalar ut mer än den tar in i skatt, när bankerna lånar ut och när vi säljer mer till utlandet än vi köper därifrån. Lånen motsvaras alltid av en lika stor privat skuld. Det gör inte de kronor som kommer från statens underskott.
+För att vi tillsammans ska kunna spara mer måste det tillföras mer att spara. Det gäller det nominella sparandet, alltså beloppet på våra konton och i statspapper, inte vad det räcker till att köpa. [Stigande aktiekurser och bostadspriser räknas inte](/kunskapsbank/vad-raknas-som-sparande/#stigande-aktiekurser-är-inte-sparande), eftersom en prisuppgång inte i sig skapar några nya pengar. Nya nominella finansiella tillgångar uppstår när staten betalar ut mer än den tar in i skatt, när bankerna lånar ut och när vi säljer mer till utlandet än vi köper därifrån. Lånen motsvaras alltid av en lika stor privat skuld. Det gör inte de kronor som kommer från statens underskott.
 
 Tillförs nya tillgångar i takt med att vi vill spara kan efterfrågan hållas uppe. Viljan att spara behöver alltså inte leda till arbetslöshet. Det gör den när ingen tillgodoser den.
 

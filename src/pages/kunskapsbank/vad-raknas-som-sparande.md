@@ -16,9 +16,11 @@ Det är viktigt att skilja på finansiellt och realt sparande. Finansiellt spara
 
 Många räknar också värdet på sina aktier eller sin bostad som sparande. Men en aktie är en ägarandel i ett företag, inte en fordran på valuta. Marknadsvärdet är det pris som andra betalar just nu, och det kan stiga eller falla utan att någon har sparat något.
 
-Säg att en aktie stiger från 100 till 150 kronor. Den som äger aktien känner sig rikare, men ingen har betalat in de 50 kronorna någonstans. Säljs den för 150 kronor får säljaren pengar som köparen redan hade. För den enskilde kan det vara en verklig vinst, men tillsammans har vi inte fått en krona mer.
+Säg att en aktie stiger från 100 till 150 kronor. Den som äger aktien känner sig rikare, men ingen har betalat in de 50 kronorna någonstans. Säljs den för 150 kronor får säljaren pengar av köparen. För den enskilde kan det vara en verklig vinst, men försäljningen flyttar bara pengar från den ena till den andra. Skulle många vilja sälja samtidigt faller kursen, och då finns de 50 kronorna inte längre att hämta.
 
-Därför räknar vi finansiella tillgångar till det belopp som bokfördes när de skapades, inte till marknadsvärde. Även i statistiken är det betalningarna som räknas: SCB beräknar det finansiella sparandet som [transaktioner i tillgångar minus transaktioner i skulder](https://www.scb.se/contentassets/96800819c473415e8aa4c8b2f7996c2c/fm0105_kd_2025_20251117.pdf). En kursuppgång är ingen transaktion.
+Marknadsvärden har ändå betydelse. Den som känner sig rikare kan välja att använda mer av sin inkomst. Och när bostäder blir dyrare lånar köparna ofta mer, och då skapar banken nya pengar. Men det är lånet som skapar dem, inte prisuppgången, och köparen får en lika stor skuld.
+
+Därför räknar vi valuta till sitt nominella belopp och fordringar till det belopp som ska betalas, inte till marknadsvärde. Även i statistiken är det betalningarna som räknas: SCB beräknar det finansiella sparandet som [transaktioner i tillgångar minus transaktioner i skulder](https://www.scb.se/contentassets/96800819c473415e8aa4c8b2f7996c2c/fm0105_kd_2025_20251117.pdf). En kursuppgång är ingen transaktion.
 
 ### Varför de blandas ihop
 
