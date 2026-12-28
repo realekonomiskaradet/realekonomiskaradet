@@ -36,11 +36,11 @@ Tillförs nya tillgångar i takt med att vi vill spara kan efterfrågan hållas 
 
 ### Varför statistiken visar något annat
 
-I nationalräkenskaperna betyder sparande något annat än här. Där är sparande den inkomst som inte har använts till konsumtion. Det säger inget om ifall någon har fått mer pengar på kontot.
+På den här sidan handlar sparande om finansiella tillgångar, alltså pengar på konton och värdepapper. I nationalräkenskaperna, den officiella statistiken över ekonomin, betyder ordet något annat. Där är sparande den inkomst som inte har använts till konsumtion. Det säger inget om ifall någon har fått mer pengar på kontot.
 
 Måttet blandar ihop två saker. Det ena är realt: maskiner, hus och varor i lager. Det andra är finansiellt: pengar på konton och värdepapper. Båda räknas i kronor och båda kallas sparande, men ett osålt bröd går inte att betala med.
 
-Säg att ett bageri bakar bröd för 1 000 kronor men bara säljer för 800. Brödet som ligger kvar räknas som en lagerinvestering på 200 kronor. Eftersom det har producerats räknas det också som inkomst, och eftersom ingen har konsumerat det räknas det som sparande. I statistiken har landet alltså sparat 200 kronor. Men ingen har fått 200 kronor mer på kontot. Bageriet har bröd som det inte blev av med.
+Säg att ett bageri bakar bröd för 1 000 kronor men bara säljer för 800. Brödet som ligger kvar räknas som en lagerinvestering på 200 kronor. Eftersom det har producerats räknas det också som inkomst, och eftersom ingen har konsumerat det räknas det som sparande. I statistiken uppstår alltså ett sparande på 200 kronor. Men ingen har fått 200 kronor mer på kontot. Bageriet har bröd som det inte blev av med.
 
 När många försöker spara mer och köper mindre kan det därför först se ut som om både sparandet och investeringarna ökar. I själva verket har företagen förlorat försäljning, och nästa steg är att de producerar mindre och behöver färre anställda.
 
@@ -52,7 +52,9 @@ Det som i statistiken kallas *finansiellt sparande* ligger närmare det vi menar
 
 ### Behovet tar aldrig slut
 
-Hur mycket som sparas beror också på vem som får pengarna. Hushåll med små marginaler använder nästan hela sin inkomst, medan de förmögna använder en liten del av sin. Genom vinster, avkastning och höga inkomster samlas pengarna efter hand hos dem som sparar mest. En allt större del av inkomsterna sparas då, även om ingen enskild har ändrat sitt beteende.
+Hur stor efterfrågan blir beror inte bara på hur mycket pengar som finns, utan också på vem som har dem. Hushåll med små marginaler använder nästan hela sin inkomst, och pengarna går snabbt vidare som någon annans inkomst. Den som har höga inkomster använder en mindre del av dem, och resten blir liggande. Genom vinster, avkastning och höga inkomster samlas pengarna efter hand hos dem som använder minst av dem.
+
+De finansiella tillgångarna har då varken blivit större eller mindre, men de ger mindre efterfrågan. Det krävs alltså mer av dem för att hålla uppe samma efterfrågan, även om ingen enskild har ändrat sitt beteende.
 
 Ska produktionen hållas uppe måste det därför hela tiden tillföras nya finansiella tillgångar. Staten kan göra det, eftersom den ger ut valutan. Varför den låter bli, trots att den själv uppmuntrar oss att spara, beskrivs i [Det finanspolitiska ramverkets paradox](/kunskapsbank/ramverkets-paradox/).
 
