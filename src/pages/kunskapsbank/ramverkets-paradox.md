@@ -16,7 +16,7 @@ Om staten tros behöva låna ur en begränsad privat pool av sparade pengar, om 
 
 ### Verkligheten: tvärtom
 
-Staten lånar inte ur en pool av redan existerande pengar, utan statens betalningar tillför pengar som sedan kan sparas. Investeringar kräver inte tidigare sparande, utan skapar nytt sparande genom banklån och statligt spenderande. Och privat förmögenhetsuppbyggnad avlastar inte staten, tvärtom. Ju mer politiken driver fram privat sparande, desto mer sjunker efterfrågan och den framtida produktionsförmågan.
+Staten lånar inte ur en pool av redan existerande pengar, utan statens betalningar tillför pengar som sedan kan sparas. Investeringar kräver inte tidigare sparande. När de betalas med banklån eller av staten skapas nya finansiella tillgångar, och de blir någons sparande. Och privat förmögenhetsuppbyggnad avlastar inte staten, tvärtom. Ju mer politiken driver fram privat sparande, desto mer sjunker efterfrågan och den framtida produktionsförmågan.
 
 ### Paradoxen: staten vägrar tillgodose det sparande den uppmuntrar
 
