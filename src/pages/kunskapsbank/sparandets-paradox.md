@@ -34,7 +34,7 @@ För att vi tillsammans ska kunna spara mer måste det tillföras mer att spara.
 
 Tillförs nya tillgångar i takt med att vi vill spara kan efterfrågan hållas uppe. Viljan att spara behöver alltså inte leda till arbetslöshet. Det gör den när ingen tillgodoser den.
 
-Det här gäller finansiellt sparande. I nationalräkenskaperna räknas även osålda varor som sparande. När många köper mindre kan statistiken därför först visa att sparandet ökar, fast det är företagen som har blivit sittande med varor de inte fick sålda. Skillnaden förklaras i [Vad räknas som sparande?](/kunskapsbank/vad-raknas-som-sparande/)
+Det här gäller finansiellt sparande. I nationalräkenskaperna räknas även osålda varor som sparande. När många köper mindre kan statistiken därför först visa att sparandet ökar, fast det är företagen som har blivit sittande med varor de inte fick sålda. Skillnaden förklaras i [Sparandet är kvittot på investeringarna](/kunskapsbank/vad-raknas-som-sparande/).
 
 ### Behovet tar aldrig slut
 
