@@ -6,6 +6,8 @@ tillbaka: ["/kunskapsbank/", "Kunskapsbank"]
 delningsbild: /delning/vem-ansvarar.png
 ---
 
+![Vem ansvarar för sysselsättningen? Riksbankens mål är låg och stabil inflation. Finanspolitikens mål är balans över en konjunkturcykel. För sysselsättningen finns inget mål. Under tabellen står hur många arbetstimmar som går förlorade varje arbetsdag.](/delning/vem-ansvarar.png)
+
 ### Riksbanken: inflation först
 
 Riksbankslagen säger att Riksbankens överordnade mål är att upprätthålla varaktigt låg och stabil inflation. Utan att åsidosätta det målet ska Riksbanken dessutom bidra till en balanserad utveckling av produktion och sysselsättning.

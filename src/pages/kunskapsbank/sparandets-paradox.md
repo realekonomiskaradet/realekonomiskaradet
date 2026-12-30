@@ -30,13 +30,17 @@ Det kan till och med bli mindre sparat. När kunderna köper mindre har företag
 
 ### Det som ökar sparandet är nya finansiella tillgångar
 
-För att vi tillsammans ska kunna spara mer måste det tillföras mer att spara. Det gäller det nominella sparandet, alltså beloppet på våra konton och i våra värdepapper, inte vad det räcker till att köpa. Nya nominella finansiella tillgångar uppstår när staten betalar ut mer än den tar in i skatt, när bankerna lånar ut och när vi säljer mer till utlandet än vi köper därifrån. Lånen motsvaras alltid av en lika stor privat skuld. Det gör inte de kronor som kommer från statens underskott.
+För att vi tillsammans ska kunna spara mer måste det tillföras mer att spara. Det gäller det nominella sparandet, alltså beloppet på våra konton och i statspapper, inte vad det räcker till att köpa. [Stigande aktiekurser och bostadspriser räknas inte](/kunskapsbank/vad-raknas-som-sparande/#stigande-aktiekurser-är-inte-sparande), eftersom en prisuppgång inte i sig skapar några nya pengar. Nya nominella finansiella tillgångar uppstår när staten betalar ut mer än den tar in i skatt, när bankerna lånar ut och när vi säljer mer till utlandet än vi köper därifrån. Lånen motsvaras alltid av en lika stor privat skuld. Det gör inte de kronor som kommer från statens underskott.
 
 Tillförs nya tillgångar i takt med att vi vill spara kan efterfrågan hållas uppe. Viljan att spara behöver alltså inte leda till arbetslöshet. Det gör den när ingen tillgodoser den.
 
+Det här gäller finansiellt sparande. I nationalräkenskaperna räknas även osålda varor som sparande. När många köper mindre kan statistiken därför först visa att sparandet ökar, fast det är företagen som har blivit sittande med varor de inte fick sålda. Skillnaden förklaras i [Sparandet är kvittot på investeringarna](/kunskapsbank/vad-raknas-som-sparande/).
+
 ### Behovet tar aldrig slut
 
-Hur mycket som sparas beror också på vem som får pengarna. Hushåll med små marginaler använder nästan hela sin inkomst, medan de förmögna använder en liten del av sin. Genom vinster, avkastning och höga inkomster samlas pengarna efter hand hos dem som sparar mest. En allt större del av inkomsterna sparas då, även om ingen enskild har ändrat sitt beteende.
+Hur stor efterfrågan blir beror inte bara på hur mycket pengar som finns, utan också på vem som har dem. Hushåll med små marginaler använder nästan hela sin inkomst, och pengarna går snabbt vidare som någon annans inkomst. Den som har höga inkomster använder en mindre del av dem, och resten blir liggande. Genom vinster, avkastning och höga inkomster samlas pengarna efter hand hos dem som använder minst av dem.
+
+De finansiella tillgångarna har då varken blivit större eller mindre, men de ger mindre efterfrågan. Det krävs alltså mer av dem för att hålla uppe samma efterfrågan, även om ingen enskild har ändrat sitt beteende.
 
 Ska produktionen hållas uppe måste det därför hela tiden tillföras nya finansiella tillgångar. Staten kan göra det, eftersom den ger ut valutan. Varför den låter bli, trots att den själv uppmuntrar oss att spara, beskrivs i [Det finanspolitiska ramverkets paradox](/kunskapsbank/ramverkets-paradox/).
 

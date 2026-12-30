@@ -92,6 +92,15 @@ export const kort: Record<string, () => Nod> = {
       h('div', { fontSize: 27, marginTop: 24, lineHeight: 1.3 }, 'Den enes sparande är den andres förlorade inkomst.'),
       h('div', { fontSize: 36, fontWeight: 700, marginTop: 8, lineHeight: 1.2 }, 'Försöket att spara mer leder till lägre produktion, inte till mer totalt sparande.'),
     ),
+  'vad-raknas-som-sparande': () =>
+    ram(
+      h('div', { fontSize: 56, fontWeight: 700, lineHeight: 1.1, marginBottom: 26 }, 'Vad räknas som sparande?'),
+      h('div', { alignItems: 'stretch' },
+        halva('En osåld stol är sparande', 'I statistiken är allt som har producerats men inte konsumerats sparande, även det som ingen ville köpa.', false, 27),
+        h('div', { width: 88, alignItems: 'center', justifyContent: 'center', fontSize: 30, fontWeight: 700 }, 'men'),
+        halva('Ingen har fått mer pengar', 'Snickeriet har förlorat försäljning, och tillsammans har vi inte fått en krona mer på kontot.', true, 27)),
+      h('div', { fontSize: 36, fontWeight: 700, marginTop: 30, lineHeight: 1.25 }, 'En osåld stol går inte att betala med.'),
+    ),
   'ramverkets-paradox': () =>
     ram(
       h('div', { fontSize: 50, fontWeight: 700, lineHeight: 1.1, marginBottom: 24 }, 'Det finanspolitiska ramverkets paradox'),
