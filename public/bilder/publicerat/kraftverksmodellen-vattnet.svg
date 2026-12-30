@@ -23,7 +23,7 @@
 <path d="M70,250 q15,-5 30,0 q15,5 30,0 q15,-5 30,0 q15,5 30,0 q15,-5 30,0 q15,5 30,0 q15,-5 30,0 q15,5 30,0 q15,-5 30,0 q15,5 30,0 q15,-5 30,0 q15,5 30,0 q15,-5 30,0 q15,5 30,0 q15,-5 30,0 q15,5 30,0 q15,-5 30,0 q15,5 30,0 q15,-5 30,0 L640,250" fill="none" stroke="#5fb9c9" stroke-width="2"/>
 <text x="355.0" y="318" text-anchor="middle" font-family="Source Serif 4, Georgia, serif" font-style="italic" font-size="44" fill="#0c4a57">M</text>
 <text x="355" y="346" text-anchor="middle" font-family="Public Sans, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#10191c">Reservoaren</text>
-<text x="355" y="368" text-anchor="middle" font-family="Public Sans, Helvetica, Arial, sans-serif" font-size="14" fill="#4d5d62">saldon, kontanter, statspapper, bankpapper och bankernas eget kapital</text>
+<text x="355" y="368" text-anchor="middle" font-family="Public Sans, Helvetica, Arial, sans-serif" font-size="14" fill="#4d5d62">det som har kommit in genom kranarna men inte runnit ut genom avloppen</text>
 <text x="355" y="389" text-anchor="middle" font-family="Public Sans, Helvetica, Arial, sans-serif" font-size="14" fill="#4d5d62">bokfört transaktionsvärde, inga marknadsvärden</text><text x="355" y="410" text-anchor="middle" font-family="Public Sans, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#4d5d62">Allt vatten är alltid någons sparande</text>
 <line x1="140" y1="430" x2="140" y2="547" stroke="#d8442b" stroke-width="3" marker-end="url(#aA)"/>
 <path d="M129,473L151,473L129,495L151,495z" fill="#fff" stroke="#d8442b" stroke-width="2" stroke-linejoin="round"/>
