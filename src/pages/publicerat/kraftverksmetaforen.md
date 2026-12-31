@@ -77,9 +77,11 @@ Vattnet i reservoaren är det som har kommit in genom tre kranar och ännu inte 
 
 Vilken form vattnet har spelar ingen roll. Oftast är det ett saldo på ett bankkonto, men det kan också vara till exempel kontanter eller statspapper. Den som köper ett statspapper för sitt saldo byter bara form på sitt vatten. Den som köper en aktie eller en bostad lämnar däremot över vattnet till säljaren. Därför är aktien och bostaden inte vatten, vad de än är värda. Vattnet räknas till bokfört transaktionsvärde, inte till marknadsvärde.
 
+Kranen privata krediter är egentligen alla köp som bankerna gör av icke-banker. Banken betalar genom att öka säljarens saldo, och då uppstår nytt vatten. Oftast är det ett skuldebrev den köper, alltså ett banklån, men det kan också vara till exempel en företagsobligation. Säljer banken den vidare till en icke-bank försvinner vattnet igen, precis som vid en amortering. Undantaget är statspapper. De är redan vatten när banken köper dem, så köpet ändrar bara vattnets form.
+
 Även bankernas eget kapital är vatten. När vi betalar ränta på ett banklån minskar våra saldon, men lånet är lika stort som förut. Vattnet är alltså kvar i reservoaren, fast nu hos banken. Det blir vårt igen när banken betalar inlåningsränta, löner och utdelningar.
 
-Statens betalningar går via bankerna. När staten betalar får mottagarens bank reserver, alltså pengar hos Riksbanken, och banken ökar mottagarens saldo lika mycket. När vi betalar skatt minskar båda. Reserverna är avräkningen mellan staten och bankerna och räknas inte som vatten, för då skulle samma betalning räknas två gånger. Detsamma gäller de statspapper som bankerna själva äger.
+Statens betalningar går via bankerna. När staten betalar får mottagarens bank reserver, alltså pengar hos Riksbanken, och banken ökar mottagarens saldo lika mycket. När vi betalar skatt minskar båda. Reserverna är avräkningen mellan staten och bankerna och räknas inte som vatten, för då skulle samma betalning räknas två gånger. Detsamma gäller de statspapper som bankerna äger.
 
 Vattnet i reservoaren flödar genom ett rör till en turbin. Varje liter är en krona. Flödet i röret representerar den nominella efterfrågan, alltså hur många kronor som spenderas på det vi producerar. Det är den vi menar när vi i kraftverket talar om efterfrågan. Flödet bestäms av hur mycket vatten som släpps från reservoaren genom ”sparventilen”.
 
