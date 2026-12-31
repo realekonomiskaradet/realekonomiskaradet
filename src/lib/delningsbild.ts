@@ -82,6 +82,15 @@ export const kort: Record<string, () => Nod> = {
         h('div', { fontSize: 72, fontWeight: 700, color: ACC, marginRight: 20 }, glapp()),
         h('div', { fontSize: 30 }, 'arbetstimmar går förlorade varje arbetsdag')),
     ),
+  'arbetsloshet-politiskt-val': () =>
+    ram(
+      h('div', { fontSize: 56, fontWeight: 700, lineHeight: 1.1, marginBottom: 26 }, 'Arbetslösheten är ett politiskt val'),
+      h('div', { alignItems: 'stretch' },
+        halva('Vi söker arbete för att få kronor', 'till skatten, till det vi vill köpa och till det vi vill spara.', false, 27),
+        h('div', { width: 88, alignItems: 'center', justifyContent: 'center', fontSize: 30, fontWeight: 700 }, 'och'),
+        halva('Staten beslutar om skatter och utgifter', 'Är skatterna för höga i förhållande till utgifterna räcker kronorna inte till, och då blir människor utan jobb.', true, 27)),
+      h('div', { fontSize: 31, fontWeight: 700, marginTop: 34, lineHeight: 1.25 }, 'Staten kan sänka skatterna eller öka utgifterna. Att låta bli är ett val.'),
+    ),
   'sparandets-paradox': () =>
     ram(
       h('div', { fontSize: 56, fontWeight: 700, lineHeight: 1.1, marginBottom: 26 }, 'Sparandets paradox'),
