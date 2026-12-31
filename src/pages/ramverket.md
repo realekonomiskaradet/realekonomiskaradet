@@ -60,7 +60,7 @@ Hela modellen i en bild. Texten visar hur statens utgifter, skatterna, bankernas
 
 *Källa: SCB, nationalräkenskaperna, inkomster och utgifter efter institutionell sektor.*
 
-**Slutsats.** Om hushåll och företag vill spara, och vi inte har ett lika stort överskott mot omvärlden, måste staten ha ett underskott. Annars minskar utgifterna och arbetslösheten stiger.
+**Slutsats.** Om hushåll och företag vill spara, och vi inte har ett lika stort överskott mot omvärlden, måste staten ha ett underskott. Annars minskar utgifterna och arbetslösheten stiger. Se [Arbetslösheten är ett politiskt val](/kunskapsbank/arbetsloshet-politiskt-val/).
 
 ### Gränsen är verkliga resurser
 
