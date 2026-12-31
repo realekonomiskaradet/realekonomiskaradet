@@ -30,7 +30,7 @@ Förväntningarna är ett ännu osäkrare led. Det förutsätter att företag oc
 
 Räntan har också verkningar som går åt motsatt håll. Tre av dem är särskilt viktiga.
 
-**Staten tillför finansiella tillgångar.** Räntan som hushåll och företag betalar till banken är redan någons inkomst i den privata sektorn och tillför inget nytt. När staten betalar ränta är det annorlunda. Räntan på statspapper och, via Riksbanken, på bankernas reserver är ett nettotillskott av finansiella tillgångar. Det är inkomster som kan spenderas, och de växer med det som kallas statsskulden.
+**Staten tillför finansiella tillgångar.** Räntan som hushåll och företag betalar till banken är redan någons inkomst i den privata sektorn och tillför inget nytt. När staten betalar ränta är det annorlunda. Hushåll och företag som äger statspapper får mer ränta insatt på sina konton. Bankerna får mer ränta på sina reserver och kan därför betala mer i inlåningsränta, löner och utdelningar, och även då ökar saldona på våra konton. Det är inkomster som kan spenderas, och de växer med det som kallas statsskulden.
 
 **Räntan är en kostnad.** När räntan höjs blir företagens lån dyrare, både de nya och de som redan löper med rörlig ränta. Det kostar då mer att finansiera lager, maskiner och fastigheter. Även företag utan lån berörs. När pengar kan ge mer ränta utan risk måste en investering också ge mer för att löna sig, och den högre avkastningen ska till slut täckas av priserna. Investeringar som inte når dit blir inte av, och då kan vi producera mindre längre fram.
 
