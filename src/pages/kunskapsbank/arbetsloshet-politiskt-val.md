@@ -26,13 +26,9 @@ Staten kan lösa det på två sätt. Den kan öka utgifterna till 120 kronor och
 
 I verkligheten arbetar de flesta åt privata företag, men sambandet är detsamma. Lägre skatt eller högre utgifter ger oss mer att handla för, och då anställer företagen.
 
-### Banklån och export kan dölja problemet
+### Underskottet kan vara för litet
 
-Staten är inte ensam om att kunna hålla uppe efterfrågan. När hushåll och företag lånar mer av bankerna, eller när utlandet köper mer av oss än vi köper därifrån, kan det finnas jobb till fler även om staten håller igen. Efterfrågan stiger också om vi väljer att spara mindre.
-
-Men inget av det bestämmer staten över på samma sätt som över sin egen budget. Lånen ger oss skulder som ska betalas av, och med exporten skickar vi i väg det vi har producerat. När lånen och exporten inte räcker till är det staten som avgör om de som saknar jobb ska förbli arbetslösa.
-
-Därför går det inte heller att se på budgeten om politiken är lagom. Staten kan ha ett underskott som ändå är för litet. Det är arbetslösheten som visar det.
+I verkligheten kan efterfrågan också hållas uppe av att vi lånar mer av bankerna, säljer mer till utlandet eller väljer att spara mindre. Då kan det finnas jobb till fler även om staten håller igen, men till priset av växande privata skulder eller av att vi skickar i väg det vi har producerat. Mer om det finns i [Det finanspolitiska ramverkets paradox](/kunskapsbank/ramverkets-paradox/). När det inte räcker är det staten som avgör om de som saknar jobb ska förbli arbetslösa. Därför går det inte att se på budgeten om politiken är lagom. Staten kan ha ett underskott som ändå är för litet, och det är arbetslösheten som visar det.
 
 ### ”Men de arbetslösa saknar rätt utbildning”
 
@@ -54,4 +50,4 @@ Det beslutet fattas sällan öppet. [Ingen har i uppdrag](/kunskapsbank/vem-ansv
 
 *Källor: Warren Mosler, MMT White Paper (2021), avsnittet The Cause of Unemployment. Warren Mosler, Full Employment and Price Stability. [SCB, arbetskraftsundersökningarna](/fakta/arbetsloshet/), november 2026, säsongrensat. Konjunkturinstitutet, Konjunkturläget september 2026, s. 24.*
 
-Läs mer: [Det finanspolitiska ramverkets paradox](/kunskapsbank/ramverkets-paradox/), [Sparandets paradox](/kunskapsbank/sparandets-paradox/) och [Om staten använder mer](/fakta/underskott/)
+Läs mer: [Sparandets paradox](/kunskapsbank/sparandets-paradox/), [Om staten använder mer](/fakta/underskott/) och [Prova själv: sektorsbalanserna](/kunskapsbank/#arbetsloshet)

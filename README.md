@@ -8,7 +8,7 @@ Texterna är vanliga textfiler i Markdown. Du kan redigera dem direkt på GitHub
 
 | Vad | Fil |
 |---|---|
-| Stegen "Varifrån kommer arbetslösheten?" | `src/innehall/arbetsloshet-steg.md` |
+| Förklaringar i Kunskapsbanken | `src/pages/kunskapsbank/*.md` |
 | "Så betalar staten" | `src/innehall/sa-betalar-staten.md` |
 | Om RER | `src/pages/om.md` |
 | Förslag i policylabbet | `src/pages/policylab/*.md` |
